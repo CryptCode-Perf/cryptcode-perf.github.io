@@ -3,7 +3,7 @@
   "algorithm": "Garnet",
   "id": "hash-11",
   "digest_bits": 768,
-  "channel": "Garnet-1.0.0 release package (CryptoCode_Implementation, AES-NI kernel)",
+  "channel": "Garnet-2.0.0 combined CAP (CryptoCode_Implementation, AES-NI kernel); formerly standalone 1.0.0",
   "classification": "hand-written AES-NI implementation released as a versioned package; verified end to end and above the source-site record",
   "candidate_source_sha256": "6cce7c6219792341e8bf31d5ae886ca500277f1f7c0577ba539e84686fb09f24",
   "candidate_origin": "hand-written kernel authored in this workspace from the vendor reference implementation; the vendor Optimized_Implementation was not used as a generation input",
@@ -133,10 +133,10 @@
     "beats_source_record": true
   },
   "delivery": {
-    "zip": "instances/Garnet-1.0.0.zip",
-    "zip_sha256": "97fff8e68d5a2c00f96e81e43dd9d20f0540d5700dc2c5f0d10307ccd9b1b047",
-    "zip_bytes": 2004512,
-    "package_dir": "Garnet-1.0.0",
+    "zip": "instances/Garnet-2.0.0.zip",
+    "zip_sha256": "a7bfd1928f1d538da235159da8d4a9d11e0644fe142a95aeaa9d0b5e864599cc",
+    "zip_bytes": 11815165,
+    "package_dir": "Garnet-2.0.0",
     "package_files": 68,
     "layout": [
       "Reference_Implementation/Garnet-768",

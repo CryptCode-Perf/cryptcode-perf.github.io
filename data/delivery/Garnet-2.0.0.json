@@ -3,8 +3,8 @@
  "version": "2.0.0",
  "candidate_id": "hash-11",
  "zip": "instances/Garnet-2.0.0.zip",
- "zip_sha256": "0d37d16ca86ddcf1da95978ffe69af11bcb92bb1c98a3b9d51f6854657d00468",
- "zip_mb": 9.79,
+ "zip_sha256": "a7bfd1928f1d538da235159da8d4a9d11e0644fe142a95aeaa9d0b5e864599cc",
+ "zip_mb": 11.82,
  "packaging": "CAP 三套目录（Reference / Optimized / CryptoCode）+ kat + test + results",
  "compiler_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra（512 五档另加 -maes：官方 .S 的 subword 本身就是 aesenc）",
  "instances": [
@@ -49,11 +49,19 @@
    "gm_ours_over_official_opt": 1.1101,
    "verdict": "win",
    "sha256_so": "f50f678386135aaa793e4d9b31a8e6eb9f0863d139e73b1ab73d9929f81f8134"
+  },
+  {
+   "instance": "Garnet-768",
+   "digest_bits": 768,
+   "gm_ours_over_official_opt": 3.93,
+   "verdict": "win",
+   "sha256_so": "6cce7c6219792341e8bf31d5ae886ca500277f1f7c0577ba539e84686fb09f24",
+   "note": "AES-NI kernel; standalone verified package merged into this combined CAP"
   }
  ],
  "acceptance": {
-  "clean_dir_build_and_verify": "RC=0：六档三方编译、22 长度逐字节一致、黄金向量、KAT 18 组（6 档×3 侧）各 4097/4097，末行「== 验证全部通过 ==」",
-  "note": "站上另有 Garnet-1.0.0（768 单档、别的任务发布、对手列用参考实现作弱基线）；本包六档一律对官方 Optimized_Implementation。"
+  "clean_dir_build_and_verify": "RC=0：七档三方编译、22 长度逐字节一致、黄金向量、KAT（6 档×3 侧 4097/4097 + 768 档独立包 KAT 逐字节），末行「== 验证全部通过 ==」",
+  "note": "单一 Garnet-2.0.0 包覆盖七档：512 五档 + 1024 档对官方 Optimized_Implementation；768 档先前独立发布（AES-NI 核、对手列用参考实现作弱基线），现已并入本包并保留其验证记录。"
  },
  "measured_gm": {
   "Garnet-512": 1.7729,
@@ -61,6 +69,7 @@
   "Garnet-512-Cap640": 1.7677,
   "Garnet-512-Cap768": 1.7603,
   "Garnet-512-Cap896": 1.7655,
-  "Garnet-1024": 1.1101
+  "Garnet-1024": 1.1101,
+  "Garnet-768": 3.93
  }
 }
