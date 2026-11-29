@@ -16,8 +16,6 @@
     1.1155914362156842
   ],
   "site_comparison_scope": "paired standalone shared-library diagnostic; not formal guide standalone OPT score",
-  "legacy_archive": "instances/Eijen-768-legacy-pre-cap.zip",
-  "legacy_archive_sha256": "9793f1e08193fe88cb4d7b899a6fde420f96f38d216d51a1f3de740bfb258b97",
   "historical_audit": {
     "passed": true,
     "task_id": "eijen768-dsh-gate2-structural-v1",
