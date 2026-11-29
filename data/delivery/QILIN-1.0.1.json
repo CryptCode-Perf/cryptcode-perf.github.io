@@ -3,7 +3,7 @@
  "version": "1.0.1",
  "candidate_id": "hash-23",
  "zip": "instances/QILIN-1.0.1.zip",
- "zip_sha256": "2acb0e6726846090141f9d3a151c38cec3abb5e4cbbb2b7c28bc508367a7258a",
+ "zip_sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411",
  "zip_mb": 4.97,
  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
@@ -12,20 +12,20 @@
   {
    "instance": "QILIN-512",
    "digest_bits": 512,
-   "gm_ours_vs_official_opt": 1.1036,
-   "prebuilt_sha256": "c21fe02b8f64dd758a9dbe2768627215da50e3467dbeed96d7f1de082109c4d0"
+   "gm_ours_vs_official_opt": 1.209687,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
   },
   {
    "instance": "QILIN-768",
    "digest_bits": 768,
-   "gm_ours_vs_official_opt": 1.1292,
-   "prebuilt_sha256": "c21fe02b8f64dd758a9dbe2768627215da50e3467dbeed96d7f1de082109c4d0"
+   "gm_ours_vs_official_opt": 1.269953,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
   },
   {
    "instance": "QILIN-1024",
    "digest_bits": 1024,
-   "gm_ours_vs_official_opt": 1.1536,
-   "prebuilt_sha256": "c21fe02b8f64dd758a9dbe2768627215da50e3467dbeed96d7f1de082109c4d0"
+   "gm_ours_vs_official_opt": 1.230217,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
   }
  ],
  "acceptance": {
