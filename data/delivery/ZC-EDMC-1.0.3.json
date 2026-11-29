@@ -1,0 +1,65 @@
+{
+  "algorithm": "ZC-EDMC",
+  "version": "1.0.3",
+  "kind": "algorithm-group CAP package",
+  "zip": "instances/ZC-EDMC-1.0.3.zip",
+  "zip_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
+  "zip_mb": 10.05,
+  "instances": [
+    {
+      "instance": "ZC-EDMC-1536-512",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1536-768",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1536-1024",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1280-512",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1280-768",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    }
+  ],
+  "tiers_in_package_not_on_public_table": [],
+  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
+  "acceptance": {
+    "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
+    "kat_groups": "18 groups x 4097 vectors, all pass",
+    "differential": "test/differential.py passed",
+    "guard": "guard_check passed for every tier"
+  },
+  "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
+  "rebuilt_in_clean_dir": true,
+  "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+  "history": [
+    {
+      "version": "ZC-EDMC-1.0.0",
+      "archive": "instances/ZC-EDMC-1.0.0.zip",
+      "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"
+    },
+    {
+      "version": "ZC-EDMC-1.0.1",
+      "archive": "instances/ZC-EDMC-1.0.1.zip",
+      "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"
+    }
+  ],
+  "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog",
+  "audit_closure": "2026-11-29"
+}

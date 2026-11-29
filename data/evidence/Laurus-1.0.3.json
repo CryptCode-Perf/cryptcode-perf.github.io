@@ -1,0 +1,12 @@
+{
+  "package": "Laurus",
+  "archive": "instances/Laurus-1.0.3.zip",
+  "archive_sha256": "88433116c2ddc6b8b8c3e66a4c55c0b3c0e8ffeeb76c0df39a2cfe01b17805fa",
+  "archive_bytes": 7804777,
+  "evidence_path": "Laurus-1.0.3/evidence/",
+  "runlog_archive": "instances/Laurus-1.0.3.zip",
+  "runlog_archive_sha256": "88433116c2ddc6b8b8c3e66a4c55c0b3c0e8ffeeb76c0df39a2cfe01b17805fa",
+  "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

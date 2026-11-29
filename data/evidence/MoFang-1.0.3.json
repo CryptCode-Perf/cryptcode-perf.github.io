@@ -1,0 +1,12 @@
+{
+  "package": "MoFang",
+  "archive": "instances/MoFang-1.0.3.zip",
+  "archive_sha256": "e4b6ce31e771540526734b0866bb414032bd7b7bdb672346fd00bb24cc5d1fb9",
+  "archive_bytes": 9936520,
+  "evidence_path": "MoFang-1.0.3/evidence/",
+  "runlog_archive": "instances/MoFang-1.0.3.zip",
+  "runlog_archive_sha256": "e4b6ce31e771540526734b0866bb414032bd7b7bdb672346fd00bb24cc5d1fb9",
+  "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

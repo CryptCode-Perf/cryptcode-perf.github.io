@@ -1,0 +1,12 @@
+{
+  "package": "MEGASCON",
+  "archive": "instances/MEGASCON-1.0.3.zip",
+  "archive_sha256": "72f122a7659183e589850ba5f3641bfeb6bbe55920fab96a030f98cdafcec9f4",
+  "archive_bytes": 11571157,
+  "evidence_path": "MEGASCON-1.0.3/evidence/",
+  "runlog_archive": "instances/MEGASCON-1.0.3.zip",
+  "runlog_archive_sha256": "72f122a7659183e589850ba5f3641bfeb6bbe55920fab96a030f98cdafcec9f4",
+  "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

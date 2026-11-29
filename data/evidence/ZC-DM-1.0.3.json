@@ -1,0 +1,12 @@
+{
+  "package": "ZC",
+  "archive": "instances/ZC-DM-1.0.3.zip",
+  "archive_sha256": "3fb53855ac91872fff999a1dd7a422186b8b2818ceec584f99b97722035cefa8",
+  "archive_bytes": 10511719,
+  "evidence_path": "ZC-DM-1.0.3/evidence/",
+  "runlog_archive": "instances/ZC-DM-1.0.3.zip",
+  "runlog_archive_sha256": "3fb53855ac91872fff999a1dd7a422186b8b2818ceec584f99b97722035cefa8",
+  "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

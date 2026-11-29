@@ -1,0 +1,48 @@
+{
+  "algorithm": "AFS-TrEDM",
+  "version": "1.0.3",
+  "archive": "instances/AFS-TrEDM-1.0.3.zip",
+  "archive_sha256": "bc8d76365cf13e1a75f3e9a9e1845fa3457991a16f6f283fd57ddce909ab8be0",
+  "instances": {
+    "AFS-TrEDM-512": {
+      "ref": "18.633",
+      "opt": "5.434",
+      "our": "4.450",
+      "gm": "1.21",
+      "s4": "1.22",
+      "sha": "8f09e3b681795e49"
+    },
+    "AFS-TrEDM-768": {
+      "ref": "40.249",
+      "opt": "11.378",
+      "our": "9.277",
+      "gm": "1.21",
+      "s4": "1.23",
+      "sha": "0a6b5280739c7ef1"
+    },
+    "AFS-TrEDM-1024": {
+      "ref": "70.794",
+      "opt": "19.341",
+      "our": "16.183",
+      "gm": "1.19",
+      "s4": "1.20",
+      "sha": "eaf4dfd0f466e04f"
+    }
+  },
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-selected. GM is the three-round eight-size geometric mean for official-vs-selected. See ZIP results for raw data.",
+  "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
+  "history": [
+    {
+      "version": "AFS-TrEDM-1.0.0",
+      "archive": "instances/AFS-TrEDM-1.0.0.zip",
+      "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"
+    },
+    {
+      "version": "AFS-TrEDM-1.0.1",
+      "archive": "instances/AFS-TrEDM-1.0.1.zip",
+      "sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797"
+    }
+  ],
+  "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog",
+  "audit_closure": "2026-11-29"
+}

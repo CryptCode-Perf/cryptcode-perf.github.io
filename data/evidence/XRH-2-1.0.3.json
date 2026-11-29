@@ -1,0 +1,12 @@
+{
+  "package": "XRH",
+  "archive": "instances/XRH-2-1.0.3.zip",
+  "archive_sha256": "5e92c14a70c715ccc37e72f96c3c84ce6821934980f109238810a203c26442e6",
+  "archive_bytes": 3785249,
+  "evidence_path": "XRH-2-1.0.3/evidence/",
+  "runlog_archive": "instances/XRH-2-1.0.3.zip",
+  "runlog_archive_sha256": "5e92c14a70c715ccc37e72f96c3c84ce6821934980f109238810a203c26442e6",
+  "runlog_uri": "data/evidence/XRH-2-1.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

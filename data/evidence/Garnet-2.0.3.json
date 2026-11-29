@@ -1,0 +1,12 @@
+{
+  "package": "Garnet",
+  "archive": "instances/Garnet-2.0.3.zip",
+  "archive_sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599",
+  "archive_bytes": 11858249,
+  "evidence_path": "Garnet-2.0.3/evidence/",
+  "runlog_archive": "instances/Garnet-2.0.3.zip",
+  "runlog_archive_sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599",
+  "runlog_uri": "data/evidence/Garnet-2.0.3.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}
