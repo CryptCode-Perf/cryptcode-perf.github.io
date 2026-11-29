@@ -29,7 +29,7 @@
       "sha": "a62974ab7e42b46b"
     }
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptoCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
   "compatibility": "axis_core_* streaming helpers are linked from the reference implementation and are not claimed to be the optimized one-shot code.",
   "previous_website_records": [
     {

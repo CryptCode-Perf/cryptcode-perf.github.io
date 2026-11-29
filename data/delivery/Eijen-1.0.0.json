@@ -45,7 +45,7 @@
       "sha": "492a2007b7e9da72"
     }
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptoCode. GM is the three-round eight-size geometric mean for official-vs-CryptoCode. See ZIP results for raw data.",
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean for official-vs-CryptCode. See ZIP results for raw data.",
   "repair": "Eijen-384 generic public-helper domains fixed; see ZIP results/eijen-384-repair.json",
   "previous_website_records": [
     {

@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-DMC-1.0.0.zip",
-  "zip_sha256": "ab137cdc6c9116135e9150028dfcd53d9b997732d846fb27499223bd10b2864f",
-  "zip_mb": 10.39,
+  "zip_sha256": "d556aa13367c66c1cf6b348db464e8bfc4eff7b11e819fde8ad9b565c8973f2f",
+  "zip_mb": 9.91,
   "instances": [
     {
       "instance": "ZC-DMC-1536-512",
@@ -38,7 +38,7 @@
     }
   ],
   "tiers_in_package_not_on_public_table": [],
-  "packaging": "Reference / Optimized / CryptoCode implemented in separate directories; CryptoCode is built from the shipped JIR-generated assembly + glue by CryptoCode_Implementation/<width>/build.sh.",
+  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
   "acceptance": {
     "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
     "kat_groups": "18 groups x 4097 vectors, all pass",

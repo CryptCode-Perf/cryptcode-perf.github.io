@@ -29,7 +29,7 @@
       "sha": "9aee5f1a6673d60d"
     }
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptoCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
   "previous_website_records": [
     {
       "instance": "Iphe-512",

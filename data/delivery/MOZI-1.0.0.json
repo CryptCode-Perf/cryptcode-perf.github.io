@@ -3,9 +3,9 @@
  "version": "1.0.0",
  "candidate_id": null,
  "zip": "instances/Mozi-1.0.0.zip",
- "zip_sha256": "a36a5441a2a1d6c48d1502cb70bfd04d73188f5ac09e315abbae7a9128d99bd7",
+ "zip_sha256": "9a20532a9b1938b545d13b6a9bf11f309ac5bff91c08298acd5ad98eaaaef59c",
  "zip_mb": 17.33,
- "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptoCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+ "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
  "instances": [
@@ -93,5 +93,5 @@
   "sha256sums_checked": true
  },
  "gm_rows": [],
- "provenance_uri": "https://github.com/CryptoCode-Perf/cryptocode-perf.github.io"
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io"
 }

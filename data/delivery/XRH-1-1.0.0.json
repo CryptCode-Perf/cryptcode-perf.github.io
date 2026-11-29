@@ -3,9 +3,9 @@
  "version": "1.0.0",
  "candidate_id": "hash-28",
  "zip": "instances/XRH-1-1.0.0.zip",
- "zip_sha256": "62cd0a53221c799fa9f75f311c5520aea0a3449679b7f244cbbe05df472f2aaa",
- "zip_mb": 3.76,
- "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptoCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+ "zip_sha256": "45ff3afe5da70435b62a2a5b60cf5ad4b47ed4a8f1113ea0d815dfa692bf4947",
+ "zip_mb": 3.58,
+ "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
  "instances": [
@@ -35,5 +35,5 @@
   "sha256sums_checked": true
  },
  "gm_rows": [],
- "provenance_uri": "https://github.com/CryptoCode-Perf/cryptocode-perf.github.io"
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io"
 }

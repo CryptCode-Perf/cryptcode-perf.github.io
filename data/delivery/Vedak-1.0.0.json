@@ -3,9 +3,9 @@
  "version": "1.0.0",
  "candidate_id": "hash-27",
  "zip": "instances/Vedak-1.0.0.zip",
- "zip_sha256": "9081f1f76b0e8ae2fad8709f40c5cb80b6664ea31f06c1efc5fcabe456ea7d19",
- "zip_mb": 5.19,
- "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptoCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+ "zip_sha256": "431102199158621c44769c27df58f351cbcf6395e78202b8b31422d47071550b",
+ "zip_mb": 4.95,
+ "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
  "instances": [
@@ -41,11 +41,11 @@
   "sha256sums_checked": true
  },
  "gm_rows": [
-  "speedup = official_optimized_time / cryptocode_time, per grade S1..S8 (32 B .. 65536 B).",
+  "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
   "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
   "Vedak-512,1.1323",
   "Vedak-768,1.1044",
   "Vedak-1024,1.0913"
  ],
- "provenance_uri": "https://github.com/CryptoCode-Perf/cryptocode-perf.github.io"
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io"
 }

@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-DM-1.0.0.zip",
-  "zip_sha256": "3c0cd4c821c42685757d7f872800991873eaf9f9e943c4d5781ac2d98b659a3a",
-  "zip_mb": 10.37,
+  "zip_sha256": "ffed4d40b5e734789899d6eeb73537920aeace995141aadabe95f0dcbdcf7118",
+  "zip_mb": 9.89,
   "instances": [
     {
       "instance": "ZC-DM-1536-512",
@@ -38,7 +38,7 @@
     }
   ],
   "tiers_in_package_not_on_public_table": [],
-  "packaging": "Reference / Optimized / CryptoCode implemented in separate directories; CryptoCode is built from the shipped JIR-generated assembly + glue by CryptoCode_Implementation/<width>/build.sh.",
+  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
   "acceptance": {
     "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
     "kat_groups": "18 groups x 4097 vectors, all pass",

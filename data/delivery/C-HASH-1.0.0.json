@@ -21,7 +21,7 @@
       "sha": "fda0e8efa1205d88"
     }
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptoCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
   "api": "Both delivery libraries support 512 and 1024 output bits. The current report 1024 binary rejects 512 output, as documented in the ZIP.",
   "previous_website_records": [
     {

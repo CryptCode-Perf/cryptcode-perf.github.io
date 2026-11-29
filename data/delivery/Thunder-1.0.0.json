@@ -7,7 +7,7 @@
  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
  "acceptance": "clean-dir rebuild; three implementations; byte-exact KAT 4097/4097 per tier; sha256sum -c SHA256SUMS OK; build_and_verify.sh exit 0",
  "gm_rows": [],
- "provenance_uri": "https://github.com/CryptoCode-Perf/cryptocode-perf.github.io",
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
  "instances": [
   {
    "instance": "Thunder-XOF-256",
@@ -32,6 +32,6 @@
   }
  ],
  "zip": "instances/Thunder-1.0.0.zip",
- "zip_sha256": "404a3115bbaf9c3557c4b451c0ea5b7ebe81b00798935219b3057d5e4dbea539",
+ "zip_sha256": "6360c35ea2e7f119ab3136874435f0dd7eb76703240aed1820aceee519fdcc2c",
  "zip_mb": 5.65
 }

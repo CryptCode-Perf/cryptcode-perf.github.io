@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-EDMC-1.0.0.zip",
-  "zip_sha256": "0b01ee13f947ded19f50db3126f64591940df5fba65b889ae2a73908f6dc9510",
-  "zip_mb": 10.39,
+  "zip_sha256": "40077f5e13c6daf45b9c355d812e4a22364ca5c2d9c5e22e96b1e72705f638cb",
+  "zip_mb": 9.91,
   "instances": [
     {
       "instance": "ZC-EDMC-1536-512",
@@ -38,7 +38,7 @@
     }
   ],
   "tiers_in_package_not_on_public_table": [],
-  "packaging": "Reference / Optimized / CryptoCode implemented in separate directories; CryptoCode is built from the shipped JIR-generated assembly + glue by CryptoCode_Implementation/<width>/build.sh.",
+  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
   "acceptance": {
     "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
     "kat_groups": "18 groups x 4097 vectors, all pass",

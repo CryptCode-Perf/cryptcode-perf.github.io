@@ -1,4 +1,4 @@
-# CryptoCode-Perf
+# CryptCode-Perf
 
 The fastest hash implementations we currently offer, with performance comparisons,
 source downloads and reproducible verification.

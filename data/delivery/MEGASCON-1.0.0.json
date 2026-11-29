@@ -7,7 +7,7 @@
  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
  "acceptance": "clean-dir rebuild; three implementations; byte-exact KAT 4097/4097 per tier; sha256sum -c SHA256SUMS OK; build_and_verify.sh exit 0",
  "gm_rows": [],
- "provenance_uri": "https://github.com/CryptoCode-Perf/cryptocode-perf.github.io",
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
  "instances": [
   {
    "instance": "MEGASCON-384-XOF-256",
@@ -53,6 +53,6 @@
   }
  ],
  "zip": "instances/MEGASCON-1.0.0.zip",
- "zip_sha256": "15d5d11d67ed5f516b3952a482c8ec7a85803dd4888e60ae7d812cdc11acecb2",
+ "zip_sha256": "203f3a127fe6b270ba68bdeb85b4ee9b93ec6377989eed3f54f13fe8ef55fe95",
  "zip_mb": 10.88
 }
