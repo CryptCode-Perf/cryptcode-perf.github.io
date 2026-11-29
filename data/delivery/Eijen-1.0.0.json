@@ -2,7 +2,7 @@
   "algorithm": "Eijen",
   "version": "1.0.0",
   "archive": "instances/Eijen-1.0.0.zip",
-  "archive_sha256": "95a5aad2ed9e7c6523867f9989ccfbc56f85a1dca2b60f8b584f65370c9c04f8",
+  "archive_sha256": "6788c0097a039a19960da30bd60127861a80752bdc7584a88401ce54d3003541",
   "instances": {
     "Eijen-256": {
       "ref": "1.077",

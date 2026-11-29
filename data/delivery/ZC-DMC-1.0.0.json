@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-DMC-1.0.0.zip",
-  "zip_sha256": "d556aa13367c66c1cf6b348db464e8bfc4eff7b11e819fde8ad9b565c8973f2f",
-  "zip_mb": 9.91,
+  "zip_sha256": "b902f13d40bec28c67058ab5eaee5233b204a0184252b4af04d0dc1ebc3fce16",
+  "zip_mb": 9.92,
   "instances": [
     {
       "instance": "ZC-DMC-1536-512",

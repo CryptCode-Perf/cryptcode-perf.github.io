@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-EDMC-1.0.0.zip",
-  "zip_sha256": "40077f5e13c6daf45b9c355d812e4a22364ca5c2d9c5e22e96b1e72705f638cb",
-  "zip_mb": 9.91,
+  "zip_sha256": "202abe6169fb864538061d70c32de04a7398cef98e23571f5b5957f28d1007de",
+  "zip_mb": 9.92,
   "instances": [
     {
       "instance": "ZC-EDMC-1536-512",

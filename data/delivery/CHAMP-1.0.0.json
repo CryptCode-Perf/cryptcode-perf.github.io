@@ -2,7 +2,7 @@
   "algorithm": "CHAMP",
   "version": "1.0.0",
   "archive": "instances/CHAMP-1.0.0.zip",
-  "archive_sha256": "b3ec24a81e91391957802216c3f39c5e614cc235fa956398c894962c325a0f11",
+  "archive_sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a",
   "instances": {
     "CHAMP-512": {
       "ref": "102.817",

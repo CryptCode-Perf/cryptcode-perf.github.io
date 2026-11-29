@@ -2,7 +2,7 @@
   "algorithm": "Iphe",
   "version": "1.0.0",
   "archive": "instances/Iphe-1.0.0.zip",
-  "archive_sha256": "c98a0da46e2d75daa386368ceb99c109c7485422a50c5b03497d9ec4f223595e",
+  "archive_sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5",
   "instances": {
     "Iphe-512": {
       "ref": "13.358",

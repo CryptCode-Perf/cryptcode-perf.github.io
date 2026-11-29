@@ -2,7 +2,7 @@
   "algorithm": "JuziHash",
   "version": "1.0.0",
   "archive": "instances/JuziHash-1.0.0.zip",
-  "archive_sha256": "cd71cbe25da2db75dc47ad1f740f6a19ed60758431e7390183602c88db847003",
+  "archive_sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e",
   "instances": {
     "JuziHash-512": {
       "ref": "57.176",

@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "candidate_id": "hash-21",
   "zip": "instances/Neulaser-1.0.0.zip",
-  "zip_sha256": "d390ffda862ee14bd7d5495ea1e4ad3ef38bcbd531a8d52d24ca7c43fdc69f17",
+  "zip_sha256": "1af80958f2d10f9ac95277320e16a7c5811084d8fbf90dd0a3fdd9347814f5a2",
   "zip_mb": 4.97,
   "packaging": "CAP layout: Reference_/Optimized_/CryptCode_Implementation + kat + test + results",
   "acceptance": "clean-dir rebuild of the extracted zip; see results/acceptance.log: three implementations compiled; 22-boundary digest diff ref==opt==ours; golden vectors match; KAT 4097/4097 per tier per implementation; speed harness ran; sha256sum -c SHA256SUMS OK; script exit 0",

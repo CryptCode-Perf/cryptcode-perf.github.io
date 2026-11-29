@@ -3,7 +3,7 @@
  "version": "1.0.0",
  "candidate_id": "hash-29",
  "zip": "instances/XRH-2-1.0.0.zip",
- "zip_sha256": "6c5273beaca07733bb5476862b8c1e5fc4a5f371f56f5330eda65e9f27c8f916",
+ "zip_sha256": "398b566be758b32adeb24138fbd2ae13ea93e31142699446c747bfc4ef9fd115",
  "zip_mb": 3.52,
  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",

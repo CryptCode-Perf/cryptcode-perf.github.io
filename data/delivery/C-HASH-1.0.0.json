@@ -2,7 +2,7 @@
   "algorithm": "C-HASH",
   "version": "1.0.0",
   "archive": "instances/C-HASH-1.0.0.zip",
-  "archive_sha256": "849dbe9bb2866b1da26805085fc7b66a10b501bbd0ad20e38990c86aef1085fd",
+  "archive_sha256": "50ad69b53328e88b5bb7b7150bf6145fcd76afe33aedb82ab1be6858cba5a419",
   "instances": {
     "C-HASH-512": {
       "ref": "371.201",

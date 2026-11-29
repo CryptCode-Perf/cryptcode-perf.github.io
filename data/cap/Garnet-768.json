@@ -134,8 +134,8 @@
   },
   "delivery": {
     "zip": "instances/Garnet-2.0.0.zip",
-    "zip_sha256": "217a5e30a35d46a3de8a03f994f261e19632b3cd37b8a22322c763fc2fbb42e3",
-    "zip_bytes": 11815072,
+    "zip_sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b",
+    "zip_bytes": 11820341,
     "package_dir": "Garnet-2.0.0",
     "package_files": 68,
     "layout": [

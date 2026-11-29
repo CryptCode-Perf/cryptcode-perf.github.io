@@ -2,7 +2,7 @@
   "algorithm": "AFS-TrEDM",
   "version": "1.0.0",
   "archive": "instances/AFS-TrEDM-1.0.0.zip",
-  "archive_sha256": "45f6e58bb7e42a0d16c960873937b8cbb03ba19e4170b4f7da8bbcc9e9181bf1",
+  "archive_sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d",
   "instances": {
     "AFS-TrEDM-512": {
       "ref": "18.633",

@@ -2,7 +2,7 @@
   "algorithm": "AXIS",
   "version": "1.0.0",
   "archive": "instances/AXIS-1.0.0.zip",
-  "archive_sha256": "417b00f332d0590e3b5b94f4d92afb62e3b342de3a367566aa19be5c4e0a3310",
+  "archive_sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089",
   "instances": {
     "AXIS-512": {
       "ref": "19.926",
