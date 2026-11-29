@@ -1,0 +1,12 @@
+{
+  "package": "Garnet",
+  "archive": "instances/Garnet-2.0.4.zip",
+  "archive_sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913",
+  "archive_bytes": 11859148,
+  "evidence_path": "Garnet-2.0.4/evidence/",
+  "runlog_archive": "instances/Garnet-2.0.4.zip",
+  "runlog_archive_sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913",
+  "runlog_uri": "data/evidence/Garnet-2.0.4.json#runlog",
+  "runlog_note": "Audit closure: Garnet-768 static run log refreshed with three genuinely distinct fresh invocations (2026-11-29 13:23Z-13:24Z), each with its own CSV payload and exit_code=0; other rows retain 3-round reproduction logs. These are new reproductions, not the original publication-time logs.",
+  "audit_closure": "2026-11-29 (Garnet-768 distinct static runlog refresh)"
+}

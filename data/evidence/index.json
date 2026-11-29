@@ -170,10 +170,10 @@
         }
       ],
       "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Garnet-2.0.2.zip",
-      "runlog_archive_sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4",
-      "runlog_uri": "data/evidence/Garnet-2.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "runlog_archive": "instances/Garnet-2.0.4.zip",
+      "runlog_archive_sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913",
+      "runlog_uri": "data/evidence/Garnet-2.0.4.json#runlog",
+      "runlog_note": "Audit closure: Garnet-768 static run log refreshed with three genuinely distinct fresh invocations (2026-11-29 13:23Z-13:24Z), each with its own CSV payload and exit_code=0; other rows retain 3-round reproduction logs. These are new reproductions, not the original publication-time logs."
     },
     {
       "package": "Iphe-1.0.1",
