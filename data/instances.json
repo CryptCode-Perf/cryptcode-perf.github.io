@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-24",
- "n": 84,
+ "n": 104,
  "instances": [
   {
    "instance": "AFS-TrEDM-1024",
@@ -1700,6 +1700,7 @@
   },
   {
    "instance": "MOZI-384-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "256",
@@ -1719,6 +1720,7 @@
   },
   {
    "instance": "MOZI-384-XOF-1024",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "1024",
@@ -1738,6 +1740,7 @@
   },
   {
    "instance": "MOZI-384-XOF-2048",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "2048",
@@ -1757,6 +1760,7 @@
   },
   {
    "instance": "MOZI-512-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "256",
@@ -1776,6 +1780,7 @@
   },
   {
    "instance": "MOZI-512-XOF-1024",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "1024",
@@ -1795,6 +1800,7 @@
   },
   {
    "instance": "MOZI-512-XOF-2048",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MOZI",
    "id": "hash-20",
    "digest_bits": "2048",
@@ -1814,6 +1820,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "256",
@@ -1833,6 +1840,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-1024",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "1024",
@@ -1852,6 +1860,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-2048",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "2048",
@@ -1871,6 +1880,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "256",
@@ -1890,6 +1900,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-1024",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "1024",
@@ -1909,6 +1920,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-2048",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "MEGASCON",
    "id": "hash-18",
    "digest_bits": "2048",
@@ -1928,6 +1940,7 @@
   },
   {
    "instance": "Dragon-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Dragon",
    "id": "hash-07",
    "digest_bits": "1280",
@@ -1947,6 +1960,7 @@
   },
   {
    "instance": "Dragon-XOF-384",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Dragon",
    "id": "hash-07",
    "digest_bits": "1152",
@@ -1966,6 +1980,7 @@
   },
   {
    "instance": "Dragon-XOF-512",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Dragon",
    "id": "hash-07",
    "digest_bits": "1024",
@@ -1985,6 +2000,7 @@
   },
   {
    "instance": "Thunder-XOF-256",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Thunder",
    "id": "hash-33",
    "digest_bits": "1280",
@@ -2004,6 +2020,7 @@
   },
   {
    "instance": "Thunder-XOF-384",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Thunder",
    "id": "hash-33",
    "digest_bits": "1152",
@@ -2023,6 +2040,7 @@
   },
   {
    "instance": "Thunder-XOF-512",
+   "baseline_note": "baseline: no official optimized implementation for this XOF tier; OPT column is the reference implementation compiled with -O2",
    "algorithm": "Thunder",
    "id": "hash-33",
    "digest_bits": "1024",
