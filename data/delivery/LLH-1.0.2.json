@@ -1,0 +1,42 @@
+{
+  "algorithm": "LLH",
+  "version": "1.0.2",
+  "candidate_id": "hash-16",
+  "zip": "instances/LLH-1.0.2.zip",
+  "zip_sha256": "3dc0ad4229f8a765bd6213141debe126f6d28d4af727e777e81fa063f82af555",
+  "zip_mb": 3.44,
+  "packaging": "CAP layout: Reference_/Optimized_/CryptCode_Implementation + kat + test + results",
+  "acceptance": "clean-dir rebuild of the extracted zip: 3 implementations compiled; 22-boundary digest diff ref==opt==ours; golden vectors (frozen from official reference) match; KAT 4097/4097 for each of 2 tiers x 3 implementations; speed harness ran 3 reps; sha256sum -c SHA256SUMS OK; script exit 0",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "instances": [
+    {
+      "instance": "LLH-512",
+      "digest_bits": 512,
+      "speedup_gm_ours_vs_official_opt": 1.0583,
+      "prebuilt_sha256": "20df07ed42001589d78971bf1e56b40d2a3b436c9b7286547e72fe70ae5d55c5"
+    },
+    {
+      "instance": "LLH-1024",
+      "digest_bits": 1024,
+      "speedup_gm_ours_vs_official_opt": 1.187,
+      "prebuilt_sha256": "559aefde90f22d29bf4c50dd5fcb15d3dccb3678e3dfb510ad949587ab08b544"
+    }
+  ],
+  "documentation": {
+    "LLH_INSTANCES.md": "bilingual per-instance optimization notes, inside the package"
+  },
+  "evidence_uri": "data/evidence/LLH-1.0.1.json",
+  "history": [
+    {
+      "version": "LLH-1.0.0",
+      "archive": "instances/LLH-1.0.0.zip",
+      "sha256": "b3361e3a1f4817a5e5ec1bf47afee2efbae778db8caaa86fdeb47470068b564f"
+    },
+    {
+      "version": "LLH-1.0.1",
+      "archive": "instances/LLH-1.0.1.zip",
+      "sha256": "335c98411132d59dc1a1bd3496ad5a637ed05dbdc0283da13d24163cd8df2d6b"
+    }
+  ],
+  "runlog_uri": "data/evidence/LLH-1.0.2.json#runlog"
+}

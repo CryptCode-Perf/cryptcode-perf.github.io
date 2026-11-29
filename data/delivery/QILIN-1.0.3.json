@@ -1,0 +1,65 @@
+{
+  "algorithm": "QILIN",
+  "version": "1.0.3",
+  "candidate_id": "hash-23",
+  "zip": "instances/QILIN-1.0.3.zip",
+  "zip_sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4",
+  "zip_mb": 5.0,
+  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+  "instances": [
+    {
+      "instance": "QILIN-512",
+      "digest_bits": 512,
+      "gm_ours_vs_official_opt": 1.209687,
+      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
+    },
+    {
+      "instance": "QILIN-768",
+      "digest_bits": 768,
+      "gm_ours_vs_official_opt": 1.269953,
+      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
+    },
+    {
+      "instance": "QILIN-1024",
+      "digest_bits": 1024,
+      "gm_ours_vs_official_opt": 1.230217,
+      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
+    }
+  ],
+  "acceptance": {
+    "clean_dir_build_and_verify": "passed (RC=0)",
+    "steps": [
+      "three-way build with the package's own flags",
+      "22 padding-boundary lengths, byte-exact diff vs official reference",
+      "golden vectors frozen from the official reference at packaging time",
+      "4097 KAT records x 3 implementations per instance",
+      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
+    ],
+    "reverified_from_zip": true,
+    "sha256sums_checked": true
+  },
+  "gm_rows": [
+    "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
+    "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
+    "QILIN-512,1.1036",
+    "QILIN-768,1.1292",
+    "QILIN-1024,1.1536"
+  ],
+  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+  "evidence_uri": "data/evidence/QILIN-1.0.2.json",
+  "history": [
+    {
+      "version": "QILIN-1.0.1",
+      "archive": "instances/QILIN-1.0.1.zip",
+      "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"
+    },
+    {
+      "version": "QILIN-1.0.2",
+      "archive": "instances/QILIN-1.0.2.zip",
+      "sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578"
+    }
+  ],
+  "runlog_uri": "data/evidence/QILIN-1.0.3.json#runlog"
+}

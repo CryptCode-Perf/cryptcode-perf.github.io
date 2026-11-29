@@ -20,7 +20,11 @@
           "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/AFS-TrEDM-1.0.2.zip",
+      "runlog_archive_sha256": "9406ae7f9f6d6eff623934606071c1d3b8f9a76ad4af948b5576d24d97f2dd66",
+      "runlog_uri": "data/evidence/AFS-TrEDM-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "AXIS-1.0.1",
@@ -40,7 +44,11 @@
           "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/AXIS-1.0.2.zip",
+      "runlog_archive_sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109",
+      "runlog_uri": "data/evidence/AXIS-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "C-HASH-1.0.1",
@@ -59,7 +67,11 @@
           "sha256": "50ad69b53328e88b5bb7b7150bf6145fcd76afe33aedb82ab1be6858cba5a419"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/C-HASH-1.0.2.zip",
+      "runlog_archive_sha256": "cf4cb4098f612e21546aae217e250b187a2e5746bece06f0b9e69ddbab53349a",
+      "runlog_uri": "data/evidence/C-HASH-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "CHAMP-1.0.1",
@@ -78,7 +90,11 @@
           "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/CHAMP-1.0.2.zip",
+      "runlog_archive_sha256": "e3ac7cfdbc94b5bf544aad793268043790b57aea5ba47ce97064b2a10f092d99",
+      "runlog_uri": "data/evidence/CHAMP-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Dragon-1.0.1",
@@ -99,7 +115,11 @@
           "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Dragon-1.0.2.zip",
+      "runlog_archive_sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b",
+      "runlog_uri": "data/evidence/Dragon-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Eijen-1.0.1",
@@ -121,7 +141,11 @@
           "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Eijen-1.0.2.zip",
+      "runlog_archive_sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a",
+      "runlog_uri": "data/evidence/Eijen-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Garnet-2.0.1",
@@ -145,7 +169,11 @@
           "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Garnet-2.0.2.zip",
+      "runlog_archive_sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4",
+      "runlog_uri": "data/evidence/Garnet-2.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Iphe-1.0.1",
@@ -165,7 +193,11 @@
           "sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Iphe-1.0.2.zip",
+      "runlog_archive_sha256": "b2568e85f77feacc27b9bb8d32de3015c66ae3d655b1cc0a6ea95485deeba7fe",
+      "runlog_uri": "data/evidence/Iphe-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "JuziHash-1.0.1",
@@ -184,7 +216,11 @@
           "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/JuziHash-1.0.2.zip",
+      "runlog_archive_sha256": "9085f1faef8cc66b254fe9e0e8275c5774a1ae349f27cf25eec9feeebf8c0488",
+      "runlog_uri": "data/evidence/JuziHash-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "LLH-1.0.1",
@@ -203,7 +239,11 @@
           "sha256": "b3361e3a1f4817a5e5ec1bf47afee2efbae778db8caaa86fdeb47470068b564f"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/LLH-1.0.2.zip",
+      "runlog_archive_sha256": "3dc0ad4229f8a765bd6213141debe126f6d28d4af727e777e81fa063f82af555",
+      "runlog_uri": "data/evidence/LLH-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Laurus-1.0.1",
@@ -224,7 +264,11 @@
           "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Laurus-1.0.2.zip",
+      "runlog_archive_sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e",
+      "runlog_uri": "data/evidence/Laurus-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "MEGASCON-1.0.1",
@@ -247,7 +291,11 @@
           "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/MEGASCON-1.0.2.zip",
+      "runlog_archive_sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad",
+      "runlog_uri": "data/evidence/MEGASCON-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "MoFang-1.0.1",
@@ -270,7 +318,11 @@
           "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/MoFang-1.0.2.zip",
+      "runlog_archive_sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f",
+      "runlog_uri": "data/evidence/MoFang-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Mozi-1.0.1",
@@ -297,7 +349,11 @@
           "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Mozi-1.0.2.zip",
+      "runlog_archive_sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4",
+      "runlog_uri": "data/evidence/Mozi-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Neulaser-1.0.1",
@@ -317,7 +373,11 @@
           "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Neulaser-1.0.2.zip",
+      "runlog_archive_sha256": "c6ff9cf01db91b598724962d3c5a9ca7802a23265a472b383035923433af3fdb",
+      "runlog_uri": "data/evidence/Neulaser-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Pavelor-1.0.1",
@@ -337,7 +397,11 @@
           "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Pavelor-1.0.2.zip",
+      "runlog_archive_sha256": "81c30b51d97af14fbcd4fb0ab5f179dec8b9792cf0b2c6875bb9de5899af3225",
+      "runlog_uri": "data/evidence/Pavelor-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "QILIN-1.0.2",
@@ -357,7 +421,11 @@
           "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/QILIN-1.0.3.zip",
+      "runlog_archive_sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4",
+      "runlog_uri": "data/evidence/QILIN-1.0.3.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "QSH-1.0.1",
@@ -377,7 +445,11 @@
           "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/QSH-1.0.2.zip",
+      "runlog_archive_sha256": "162af6a070e278c136b892c6655e27a3de2926b374d8cbd98743f43aaedb83cb",
+      "runlog_uri": "data/evidence/QSH-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "TaiChi-1.0.1",
@@ -397,7 +469,11 @@
           "sha256": "cabdd2a6a10c7f81b04929652d7e41621348510a0231ad8dbbd746b7b6c74fbe"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/TaiChi-1.0.2.zip",
+      "runlog_archive_sha256": "ea70e248c79e12671412907cdb85644d89a99e6a62717a87d9a30fbde59a3028",
+      "runlog_uri": "data/evidence/TaiChi-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Thunder-1.0.1",
@@ -417,7 +493,11 @@
           "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Thunder-1.0.2.zip",
+      "runlog_archive_sha256": "0e17cb44a86d719c3e4702884b6a9571d19aee42c30edb057854863a73b3fe6c",
+      "runlog_uri": "data/evidence/Thunder-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Vedak-1.0.1",
@@ -437,7 +517,11 @@
           "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Vedak-1.0.2.zip",
+      "runlog_archive_sha256": "ad0c95edc827d91b63d76f0b23569a058d8307d8492248a6b325f105a4e5d01f",
+      "runlog_uri": "data/evidence/Vedak-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "Wish-1.0.1",
@@ -456,7 +540,11 @@
           "sha256": "400e0b9e53152c63b0fb482729b26668819ae2d829a44227ef274e4c65adaf9b"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/Wish-1.0.2.zip",
+      "runlog_archive_sha256": "f0af9b0fa610063b1fb38c852730b24e2c3f8a2cb15b82a2d06452ee14797760",
+      "runlog_uri": "data/evidence/Wish-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "XRH-2-1.0.1",
@@ -475,7 +563,11 @@
           "sha256": "0322479d30c131e974991f485015ab1a09ad101221fac6a8e0321b6f492f8b2d"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/XRH-2-1.0.2.zip",
+      "runlog_archive_sha256": "2f8c8657aa4bd015ec597f1856536701da22ccca854a87a9d0046af1b8b2f9eb",
+      "runlog_uri": "data/evidence/XRH-2-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "ZC-DM-1.0.1",
@@ -498,7 +590,11 @@
           "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/ZC-DM-1.0.2.zip",
+      "runlog_archive_sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b",
+      "runlog_uri": "data/evidence/ZC-DM-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "ZC-DMC-1.0.1",
@@ -521,7 +617,11 @@
           "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/ZC-DMC-1.0.2.zip",
+      "runlog_archive_sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99",
+      "runlog_uri": "data/evidence/ZC-DMC-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     },
     {
       "package": "ZC-EDMC-1.0.1",
@@ -544,7 +644,11 @@
           "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"
         }
       ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "runlog_archive": "instances/ZC-EDMC-1.0.2.zip",
+      "runlog_archive_sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d",
+      "runlog_uri": "data/evidence/ZC-EDMC-1.0.2.json#runlog",
+      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
     }
   ]
 }

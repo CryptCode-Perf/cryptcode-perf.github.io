@@ -1,0 +1,48 @@
+{
+  "algorithm": "AXIS",
+  "version": "1.0.2",
+  "archive": "instances/AXIS-1.0.2.zip",
+  "archive_sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109",
+  "instances": {
+    "AXIS-512": {
+      "ref": "19.926",
+      "opt": "10.180",
+      "our": "3.218",
+      "gm": "2.39",
+      "s4": "3.16",
+      "sha": "31151f91b94341ce"
+    },
+    "AXIS-768": {
+      "ref": "31.865",
+      "opt": "15.082",
+      "our": "5.061",
+      "gm": "2.53",
+      "s4": "2.98",
+      "sha": "31151f91b94341ce"
+    },
+    "AXIS-1024": {
+      "ref": "30.190",
+      "opt": "17.784",
+      "our": "3.683",
+      "gm": "3.81",
+      "s4": "4.83",
+      "sha": "a62974ab7e42b46b"
+    }
+  },
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "compatibility": "axis_core_* streaming helpers are linked from the reference implementation and are not claimed to be the optimized one-shot code.",
+  "evidence_uri": "data/evidence/AXIS-1.0.1.json",
+  "history": [
+    {
+      "version": "AXIS-1.0.0",
+      "archive": "instances/AXIS-1.0.0.zip",
+      "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"
+    },
+    {
+      "version": "AXIS-1.0.1",
+      "archive": "instances/AXIS-1.0.1.zip",
+      "sha256": "9094750ed70ac7e247660370219cbf5807b362011c412b72dd546e98ef1be0cb"
+    }
+  ],
+  "runlog_uri": "data/evidence/AXIS-1.0.2.json#runlog"
+}

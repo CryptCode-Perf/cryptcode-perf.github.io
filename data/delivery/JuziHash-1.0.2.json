@@ -1,0 +1,39 @@
+{
+  "algorithm": "JuziHash",
+  "version": "1.0.2",
+  "archive": "instances/JuziHash-1.0.2.zip",
+  "archive_sha256": "9085f1faef8cc66b254fe9e0e8275c5774a1ae349f27cf25eec9feeebf8c0488",
+  "instances": {
+    "JuziHash-512": {
+      "ref": "57.176",
+      "opt": "3.781",
+      "our": "2.425",
+      "gm": "1.56",
+      "s4": "1.56",
+      "sha": "7cb46cdc560d9d19"
+    },
+    "JuziHash-1024": {
+      "ref": "58.846",
+      "opt": "3.853",
+      "our": "3.168",
+      "gm": "1.21",
+      "s4": "1.22",
+      "sha": "18ade378b81f94ba"
+    }
+  },
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
+  "history": [
+    {
+      "version": "JuziHash-1.0.0",
+      "archive": "instances/JuziHash-1.0.0.zip",
+      "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"
+    },
+    {
+      "version": "JuziHash-1.0.1",
+      "archive": "instances/JuziHash-1.0.1.zip",
+      "sha256": "4ae2b40ba8a01ef0534599a184d43159fec661f47884184ba0346852a05ed0fc"
+    }
+  ],
+  "runlog_uri": "data/evidence/JuziHash-1.0.2.json#runlog"
+}

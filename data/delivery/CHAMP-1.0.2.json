@@ -1,0 +1,40 @@
+{
+  "algorithm": "CHAMP",
+  "version": "1.0.2",
+  "archive": "instances/CHAMP-1.0.2.zip",
+  "archive_sha256": "e3ac7cfdbc94b5bf544aad793268043790b57aea5ba47ce97064b2a10f092d99",
+  "instances": {
+    "CHAMP-512": {
+      "ref": "102.817",
+      "opt": "22.784",
+      "our": "17.503",
+      "gm": "1.43",
+      "s4": "1.30",
+      "sha": "d318a504d0dc2fec"
+    },
+    "CHAMP-1024": {
+      "ref": "410.226",
+      "opt": "87.662",
+      "our": "47.526",
+      "gm": "1.73",
+      "s4": "1.84",
+      "sha": "f46983e0ba7b8555"
+    }
+  },
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+  "api": "Each implementation is fixed to its named output size and ignores the digest length argument, as documented in the ZIP.",
+  "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
+  "history": [
+    {
+      "version": "CHAMP-1.0.0",
+      "archive": "instances/CHAMP-1.0.0.zip",
+      "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"
+    },
+    {
+      "version": "CHAMP-1.0.1",
+      "archive": "instances/CHAMP-1.0.1.zip",
+      "sha256": "44da1116977ac36cac6894bc5c46b6f59f3db016bb1f01f8f9e63c3d0bb045f5"
+    }
+  ],
+  "runlog_uri": "data/evidence/CHAMP-1.0.2.json#runlog"
+}

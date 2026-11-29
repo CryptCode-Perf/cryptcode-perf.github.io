@@ -1,0 +1,64 @@
+{
+  "algorithm": "Eijen",
+  "version": "1.0.2",
+  "archive": "instances/Eijen-1.0.2.zip",
+  "archive_sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a",
+  "instances": {
+    "Eijen-256": {
+      "ref": "1.077",
+      "opt": "1.025",
+      "our": "0.853",
+      "gm": "1.20",
+      "s4": "1.20",
+      "sha": "33feb84090ea4afb"
+    },
+    "Eijen-384": {
+      "ref": "1.306",
+      "opt": "1.240",
+      "our": "0.982",
+      "gm": "1.25",
+      "s4": "1.26",
+      "sha": "cd1dc50468509fd6"
+    },
+    "Eijen-512": {
+      "ref": "1.311",
+      "opt": "1.245",
+      "our": "1.030",
+      "gm": "1.22",
+      "s4": "1.21",
+      "sha": "b3b5028160388799"
+    },
+    "Eijen-768": {
+      "ref": "1.534",
+      "opt": "1.469",
+      "our": "1.058",
+      "gm": "1.39",
+      "s4": "1.39",
+      "sha": "92d05015bfd60bef"
+    },
+    "Eijen-1024": {
+      "ref": "1.967",
+      "opt": "1.899",
+      "our": "1.553",
+      "gm": "1.22",
+      "s4": "1.22",
+      "sha": "492a2007b7e9da72"
+    }
+  },
+  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean for official-vs-CryptCode. See ZIP results for raw data.",
+  "repair": "Eijen-384 generic public-helper domains fixed; see ZIP results/eijen-384-repair.json",
+  "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+  "history": [
+    {
+      "version": "Eijen-1.0.0",
+      "archive": "instances/Eijen-1.0.0.zip",
+      "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"
+    },
+    {
+      "version": "Eijen-1.0.1",
+      "archive": "instances/Eijen-1.0.1.zip",
+      "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"
+    }
+  ],
+  "runlog_uri": "data/evidence/Eijen-1.0.2.json#runlog"
+}
