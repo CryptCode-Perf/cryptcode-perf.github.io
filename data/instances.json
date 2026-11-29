@@ -1802,7 +1802,7 @@
   },
   {
    "instance": "MOZI-384-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=67ff37886ee4230a9c10f2bfa98e3840a1523a5e0c9094c2832bccdaa40a6b8f, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1823,7 +1823,7 @@
   },
   {
    "instance": "MOZI-384-XOF-1024",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=67ff37886ee4230a9c10f2bfa98e3840a1523a5e0c9094c2832bccdaa40a6b8f, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1844,7 +1844,7 @@
   },
   {
    "instance": "MOZI-384-XOF-2048",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=67ff37886ee4230a9c10f2bfa98e3840a1523a5e0c9094c2832bccdaa40a6b8f, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, opt_sha256=fb006127fa7e7e217598483c1a1c6ce4112618b6b18cacf626e3681644e0fa32, our_sha256=207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1865,7 +1865,7 @@
   },
   {
    "instance": "MOZI-512-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=012c0738574987ccd78c826ab577d5d2caaf462b7118d4b5316b3b49ffc0a805, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1886,7 +1886,7 @@
   },
   {
    "instance": "MOZI-512-XOF-1024",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=012c0738574987ccd78c826ab577d5d2caaf462b7118d4b5316b3b49ffc0a805, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1907,7 +1907,7 @@
   },
   {
    "instance": "MOZI-512-XOF-2048",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=012c0738574987ccd78c826ab577d5d2caaf462b7118d4b5316b3b49ffc0a805, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Mozi-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, opt_sha256=9bd99594924be930f6d4b2a11cd7db16a1349c8d14cc1af435e05905a8970002, our_sha256=b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MOZI",
    "id": "hash-20",
@@ -1928,7 +1928,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=ce9afb37b45e147e5a19383891da55da7a26d35f1ecb582ee7c54e8f8d032cb7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -1949,7 +1949,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-1024",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=ce9afb37b45e147e5a19383891da55da7a26d35f1ecb582ee7c54e8f8d032cb7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -1970,7 +1970,7 @@
   },
   {
    "instance": "MEGASCON-384-XOF-2048",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=ce9afb37b45e147e5a19383891da55da7a26d35f1ecb582ee7c54e8f8d032cb7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, opt_sha256=44685f8e158ef9ec9d7fea379cac746d7a47124fdcd7baa6feaecaff48b58ee7, our_sha256=6156ba41997685b9220a9b96732f6d9c290d77d40df06f61e741d90b68253ac0; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -1991,7 +1991,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=46cccfdfd5022469ac0ce31821a6a02d7afb8af8adb5d6eee66bb53d6037cd17, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -2012,7 +2012,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-1024",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=46cccfdfd5022469ac0ce31821a6a02d7afb8af8adb5d6eee66bb53d6037cd17, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -2033,7 +2033,7 @@
   },
   {
    "instance": "MEGASCON-512-XOF-2048",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=46cccfdfd5022469ac0ce31821a6a02d7afb8af8adb5d6eee66bb53d6037cd17, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=MEGASCON-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, opt_sha256=19a183b270ca0e6c911bf88199269d4c0150ec9b772dc445b6c18bda88968384, our_sha256=f7ad338946e7512901313e33e8b1e335b7cadfbf34d4f23e828c994f99fbef86; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "MEGASCON",
    "id": "hash-18",
@@ -2054,7 +2054,7 @@
   },
   {
    "instance": "Dragon-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=bcedd1782b39e8845e411e05be42ca60fe4624a16072341f6bfff910f0bcf975, opt_sha256=cdf2232c2c6ede264af9e6b464fc650dfcaa327ee5a51d7073b1ae728c0603e7, our_sha256=863bbf23be70b39763428a211718c1fed627fac125d91b587803864d2fc32680",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=bcedd1782b39e8845e411e05be42ca60fe4624a16072341f6bfff910f0bcf975, opt_sha256=bcedd1782b39e8845e411e05be42ca60fe4624a16072341f6bfff910f0bcf975, our_sha256=863bbf23be70b39763428a211718c1fed627fac125d91b587803864d2fc32680; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Dragon",
    "id": "hash-07",
@@ -2075,7 +2075,7 @@
   },
   {
    "instance": "Dragon-XOF-384",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=977a8c0090a126637df3994b1243bc3bf8e9e0d20bbaeb90008e24c133a85ce4, opt_sha256=203785e5fdf6c5c5a258f16966543386a78135169f67acc4fb06d538535315e5, our_sha256=5d8c5caa60a8552e1f657c8e1517d3eda7cd9b281ed52d88bcff53a54cd0a941",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=977a8c0090a126637df3994b1243bc3bf8e9e0d20bbaeb90008e24c133a85ce4, opt_sha256=977a8c0090a126637df3994b1243bc3bf8e9e0d20bbaeb90008e24c133a85ce4, our_sha256=5d8c5caa60a8552e1f657c8e1517d3eda7cd9b281ed52d88bcff53a54cd0a941; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Dragon",
    "id": "hash-07",
@@ -2096,7 +2096,7 @@
   },
   {
    "instance": "Dragon-XOF-512",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=b36fd576521717454c2464ae6f1fcc37b0ba438edf419d2dad0e624daba35591, opt_sha256=7ec14dbf8747ee45d0a8721bd4fc032d387e63a5872ae4ecf267fe4b52b0ae24, our_sha256=c340a74141d25aeb65f8a1540fec81c9fc4373b332471946b93fe567c9a75e39",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Dragon-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=b36fd576521717454c2464ae6f1fcc37b0ba438edf419d2dad0e624daba35591, opt_sha256=b36fd576521717454c2464ae6f1fcc37b0ba438edf419d2dad0e624daba35591, our_sha256=c340a74141d25aeb65f8a1540fec81c9fc4373b332471946b93fe567c9a75e39; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Dragon",
    "id": "hash-07",
@@ -2117,7 +2117,7 @@
   },
   {
    "instance": "Thunder-XOF-256",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=71facbc6a482c15855cc613ba1f25b8949f204be858bfaadd0b27014cfa1ca06, opt_sha256=7797370fddf9f65d12e5c9ddd2bc9f5307220e05a6f08d14b9ff1f0d0902fe53, our_sha256=709d5e4e2366cd87eb4750bdeaf7501e8d384434a51d787a28f5fe4419bf6556",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=71facbc6a482c15855cc613ba1f25b8949f204be858bfaadd0b27014cfa1ca06, opt_sha256=71facbc6a482c15855cc613ba1f25b8949f204be858bfaadd0b27014cfa1ca06, our_sha256=709d5e4e2366cd87eb4750bdeaf7501e8d384434a51d787a28f5fe4419bf6556; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Thunder",
    "id": "hash-33",
@@ -2138,7 +2138,7 @@
   },
   {
    "instance": "Thunder-XOF-384",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=e499b176ee333196820b5dcc444660d9a57966091a6810a0cb68b7a304021cc7, opt_sha256=2e38e863648a8956da50c12dc19c848ac9bf0b7b9f65d02016dd61335e0bb13f, our_sha256=8c219522768d556032c1fe2fbb57778cad0b12790031a52490c2d2bbb85f86d3",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=e499b176ee333196820b5dcc444660d9a57966091a6810a0cb68b7a304021cc7, opt_sha256=e499b176ee333196820b5dcc444660d9a57966091a6810a0cb68b7a304021cc7, our_sha256=8c219522768d556032c1fe2fbb57778cad0b12790031a52490c2d2bbb85f86d3; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Thunder",
    "id": "hash-33",
@@ -2159,7 +2159,7 @@
   },
   {
    "instance": "Thunder-XOF-512",
-      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=af4430c84f748b4d7c008db7024ffe5f783f771753755a94aba8c0c6d12c5f3f, opt_sha256=a9f070bf20644d70897c25ff0b00ebb5b11c87132dde38a6917f599700d28913, our_sha256=9ea464d915a2d6e5b6fda26ac3a18baae6f16d050d756c17d2c83348628786a3",
+      "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Thunder-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=af4430c84f748b4d7c008db7024ffe5f783f771753755a94aba8c0c6d12c5f3f, opt_sha256=af4430c84f748b4d7c008db7024ffe5f783f771753755a94aba8c0c6d12c5f3f, our_sha256=9ea464d915a2d6e5b6fda26ac3a18baae6f16d050d756c17d2c83348628786a3; audit-alignment 2026-11-29: OPT evidence sha256 corrected to the declared -O2 reference (was the site-flags -O3 build); GM/数值 unchanged",
    "baseline_note": "baseline: no official optimized implementation for this XOF tier; ngcc measured the reference variant with guide flags; OPT is that reference build (guide reference flags, -O2 base)",
    "algorithm": "Thunder",
    "id": "hash-33",
