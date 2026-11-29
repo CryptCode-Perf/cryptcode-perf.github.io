@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "kind": "algorithm-group CAP package",
   "zip": "instances/ZC-DM-1.0.0.zip",
-  "zip_sha256": "668591ee71e8e75c9668b7dd4c88e65b3f8c453cec2133eba15aae9bc9a13823",
-  "zip_mb": 9.89,
+  "zip_sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83",
+  "zip_mb": 9.99,
   "instances": [
     {
       "instance": "ZC-DM-1536-512",
