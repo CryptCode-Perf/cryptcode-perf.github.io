@@ -937,7 +937,7 @@
   },
   {
    "instance": "QILIN-512",
-      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the w10 three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); w10 source replaces base; OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); TSC proxy, not hardware core cycles; evidence: cap=QILIN-1.0.1, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), src_sha256=e9c9e0fc23c7b1961377b8ed6b860ccb29c10f76f5cb5c65fc7e98a16ca4b17d, ref_sha256=eb28a77a79a70b04d3cd9139a64e9dd99ea98d982ad2bae1bb8d66732da18b89, opt_sha256=e4880479c2f96401716463907ea60e5d71f90c9428ee2eacb72831a9a0744783, our_sha256=0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944",
+      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the w10 three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); w10 source replaces base; OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); display ref sha corrected 2026-11-29 to the per-tier reference (was copied from 1024 tier); TSC proxy, not hardware core cycles; evidence: cap=QILIN-1.0.1, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), src_sha256=e9c9e0fc23c7b1961377b8ed6b860ccb29c10f76f5cb5c65fc7e98a16ca4b17d, ref_sha256=5b97c00e8d1fae23478e184eb717fc887e35489c6dff134e7821b278ab51d245, opt_sha256=e4880479c2f96401716463907ea60e5d71f90c9428ee2eacb72831a9a0744783, our_sha256=0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944",
    "algorithm": "QILIN",
    "id": "hash-23",
    "digest_bits": "512",
@@ -957,7 +957,7 @@
   },
   {
    "instance": "QILIN-768",
-      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the w10 three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); w10 source replaces base; OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); TSC proxy, not hardware core cycles; evidence: cap=QILIN-1.0.1, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), src_sha256=e9c9e0fc23c7b1961377b8ed6b860ccb29c10f76f5cb5c65fc7e98a16ca4b17d, ref_sha256=eb28a77a79a70b04d3cd9139a64e9dd99ea98d982ad2bae1bb8d66732da18b89, opt_sha256=e4880479c2f96401716463907ea60e5d71f90c9428ee2eacb72831a9a0744783, our_sha256=0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944",
+      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the w10 three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); w10 source replaces base; OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); display ref sha corrected 2026-11-29 to the per-tier reference (was copied from 1024 tier); TSC proxy, not hardware core cycles; evidence: cap=QILIN-1.0.1, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), src_sha256=e9c9e0fc23c7b1961377b8ed6b860ccb29c10f76f5cb5c65fc7e98a16ca4b17d, ref_sha256=5b97c00e8d1fae23478e184eb717fc887e35489c6dff134e7821b278ab51d245, opt_sha256=e4880479c2f96401716463907ea60e5d71f90c9428ee2eacb72831a9a0744783, our_sha256=0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944",
    "algorithm": "QILIN",
    "id": "hash-23",
    "digest_bits": "768",
