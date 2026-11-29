@@ -1,0 +1,45 @@
+{
+  "algorithm": "Thunder",
+  "version": "1.0.1",
+  "candidate_id": "hash-33",
+  "packaging": "CAP layout",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+  "acceptance": "clean-dir rebuild; three implementations; byte-exact KAT 4097/4097 per tier; sha256sum -c SHA256SUMS OK; build_and_verify.sh exit 0",
+  "gm_rows": [],
+  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+  "instances": [
+    {
+      "instance": "Thunder-XOF-256",
+      "digest_bits": "1280",
+      "speedup_gm_ours_vs_official_opt": 1.5237,
+      "prebuilt_sha256": "709d5e4e2366cd87eb4750bdeaf7501e8d384434a51d787a28f5fe4419bf6556",
+      "verdict": "win"
+    },
+    {
+      "instance": "Thunder-XOF-384",
+      "digest_bits": "1152",
+      "speedup_gm_ours_vs_official_opt": 1.5992,
+      "prebuilt_sha256": "8c219522768d556032c1fe2fbb57778cad0b12790031a52490c2d2bbb85f86d3",
+      "verdict": "win"
+    },
+    {
+      "instance": "Thunder-XOF-512",
+      "digest_bits": "1024",
+      "speedup_gm_ours_vs_official_opt": 1.8768,
+      "prebuilt_sha256": "9ea464d915a2d6e5b6fda26ac3a18baae6f16d050d756c17d2c83348628786a3",
+      "verdict": "win"
+    }
+  ],
+  "zip": "instances/Thunder-1.0.1.zip",
+  "zip_sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276",
+  "zip_mb": 5.74,
+  "evidence_uri": "data/evidence/Thunder-1.0.1.json",
+  "history": [
+    {
+      "version": "Thunder-1.0.0",
+      "archive": "instances/Thunder-1.0.0.zip",
+      "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"
+    }
+  ]
+}

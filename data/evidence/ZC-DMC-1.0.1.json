@@ -1,0 +1,23 @@
+{
+  "package": "ZC-DMC-1.0.1",
+  "archive": "instances/ZC-DMC-1.0.1.zip",
+  "archive_sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658",
+  "archive_bytes": 10525314,
+  "evidence_path": "ZC-DMC-1.0.1/evidence/",
+  "instances": [
+    "ZC-DMC-1536-512",
+    "ZC-DMC-1536-768",
+    "ZC-DMC-1536-1024",
+    "ZC-DMC-1280-512",
+    "ZC-DMC-1280-768",
+    "ZC-DMC-1280-1024"
+  ],
+  "history": [
+    {
+      "version": "ZC-DMC-1.0.0",
+      "archive": "instances/ZC-DMC-1.0.0.zip",
+      "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}

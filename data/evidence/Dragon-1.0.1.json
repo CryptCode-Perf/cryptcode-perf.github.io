@@ -1,0 +1,21 @@
+{
+  "package": "Dragon-1.0.1",
+  "archive": "instances/Dragon-1.0.1.zip",
+  "archive_sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e",
+  "archive_bytes": 9137842,
+  "evidence_path": "Dragon-1.0.1/evidence/",
+  "instances": [
+    "Dragon-512",
+    "Dragon-XOF-256",
+    "Dragon-XOF-384",
+    "Dragon-XOF-512"
+  ],
+  "history": [
+    {
+      "version": "Dragon-1.0.0",
+      "archive": "instances/Dragon-1.0.0.zip",
+      "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}

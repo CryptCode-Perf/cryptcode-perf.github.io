@@ -1,0 +1,20 @@
+{
+  "package": "QSH-1.0.1",
+  "archive": "instances/QSH-1.0.1.zip",
+  "archive_sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b",
+  "archive_bytes": 5286738,
+  "evidence_path": "QSH-1.0.1/evidence/",
+  "instances": [
+    "QSH-512",
+    "QSH-768",
+    "QSH-1024"
+  ],
+  "history": [
+    {
+      "version": "QSH-1.0.0",
+      "archive": "instances/QSH-1.0.0.zip",
+      "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}

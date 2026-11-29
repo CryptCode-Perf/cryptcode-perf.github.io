@@ -1,0 +1,24 @@
+{
+  "package": "Garnet-2.0.1",
+  "archive": "instances/Garnet-2.0.1.zip",
+  "archive_sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e",
+  "archive_bytes": 11841923,
+  "evidence_path": "Garnet-2.0.1/evidence/",
+  "instances": [
+    "Garnet-768",
+    "Garnet-512",
+    "Garnet-512-Cap512",
+    "Garnet-512-Cap640",
+    "Garnet-512-Cap768",
+    "Garnet-512-Cap896",
+    "Garnet-1024"
+  ],
+  "history": [
+    {
+      "version": "Garnet-2.0.0",
+      "archive": "instances/Garnet-2.0.0.zip",
+      "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}

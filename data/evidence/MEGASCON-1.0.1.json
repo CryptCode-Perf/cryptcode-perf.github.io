@@ -1,0 +1,23 @@
+{
+  "package": "MEGASCON-1.0.1",
+  "archive": "instances/MEGASCON-1.0.1.zip",
+  "archive_sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb",
+  "archive_bytes": 11546898,
+  "evidence_path": "MEGASCON-1.0.1/evidence/",
+  "instances": [
+    "MEGASCON-384-XOF-256",
+    "MEGASCON-384-XOF-1024",
+    "MEGASCON-384-XOF-2048",
+    "MEGASCON-512-XOF-256",
+    "MEGASCON-512-XOF-1024",
+    "MEGASCON-512-XOF-2048"
+  ],
+  "history": [
+    {
+      "version": "MEGASCON-1.0.0",
+      "archive": "instances/MEGASCON-1.0.0.zip",
+      "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}

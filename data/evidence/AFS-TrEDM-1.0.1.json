@@ -1,0 +1,20 @@
+{
+  "package": "AFS-TrEDM-1.0.1",
+  "archive": "instances/AFS-TrEDM-1.0.1.zip",
+  "archive_sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797",
+  "archive_bytes": 6158653,
+  "evidence_path": "AFS-TrEDM-1.0.1/evidence/",
+  "instances": [
+    "AFS-TrEDM-1024",
+    "AFS-TrEDM-512",
+    "AFS-TrEDM-768"
+  ],
+  "history": [
+    {
+      "version": "AFS-TrEDM-1.0.0",
+      "archive": "instances/AFS-TrEDM-1.0.0.zip",
+      "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"
+    }
+  ],
+  "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md"
+}
