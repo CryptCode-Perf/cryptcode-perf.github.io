@@ -1,0 +1,55 @@
+{
+  "algorithm": "Pavelor",
+  "version": "1.0.4",
+  "candidate_id": "hash-22",
+  "zip": "instances/Pavelor-1.0.4.zip",
+  "zip_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
+  "zip_mb": 5.02,
+  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+  "instances": [
+    {
+      "instance": "Pavelor-512",
+      "digest_bits": 512,
+      "gm_ours_vs_official_opt": 1.1187,
+      "prebuilt_sha256": "664369379aac683ccd3f2f477fe11dbed8b19c7334b685d76d8e056cf3d49807"
+    },
+    {
+      "instance": "Pavelor-768",
+      "digest_bits": 768,
+      "gm_ours_vs_official_opt": 1.0765,
+      "prebuilt_sha256": "964d4a83b1d3d84177abb128197df1423838ddf6d7ca4ae1630c8f5c97e99470"
+    },
+    {
+      "instance": "Pavelor-1024",
+      "digest_bits": 1024,
+      "gm_ours_vs_official_opt": 1.0742,
+      "prebuilt_sha256": "6a0e744859180effa4f4aa6286a6627033cb8707a872feae31c155133e85f354"
+    }
+  ],
+  "acceptance": {
+    "clean_dir_build_and_verify": "passed (RC=0)",
+    "steps": [
+      "three-way build with the package's own flags",
+      "22 padding-boundary lengths, byte-exact diff vs official reference",
+      "golden vectors frozen from the official reference at packaging time",
+      "4097 KAT records x 3 implementations per instance",
+      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
+    ],
+    "reverified_from_zip": true,
+    "sha256sums_checked": true
+  },
+  "gm_rows": [
+    "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
+    "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
+    "Pavelor-512,1.1187",
+    "Pavelor-768,1.0765",
+    "Pavelor-1024,1.0742"
+  ],
+  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+  "evidence_uri": "data/evidence/Pavelor-1.0.1.json",
+  
+  "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
+  "audit_closure": "2026-11-29"
+}

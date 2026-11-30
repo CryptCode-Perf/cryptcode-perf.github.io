@@ -1,0 +1,13 @@
+{
+  "package": "Garnet",
+  "archive": "instances/Garnet-2.0.7.zip",
+  "archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
+  "archive_bytes": 11867280,
+  "evidence_path": "Garnet-2.0.7/evidence/",
+  "runlog_archive": "instances/Garnet-2.0.7.zip",
+  "runlog_archive_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
+  "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
+  "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29 (Garnet-768 static library/bench identity bound)",
+  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+}

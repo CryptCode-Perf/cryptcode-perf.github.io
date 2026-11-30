@@ -1,0 +1,79 @@
+{
+  "algorithm": "Garnet",
+  "version": "2.0.7",
+  "candidate_id": "hash-11",
+  "zip": "instances/Garnet-2.0.7.zip",
+  "zip_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
+  "zip_mb": 11.31,
+  "packaging": "CAP 三套目录（Reference / Optimized / CryptCode）+ kat + test + results",
+  "compiler_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra（512 五档另加 -maes：官方 .S 的 subword 本身就是 aesenc）",
+  "instances": [
+    {
+      "instance": "Garnet-512",
+      "digest_bits": 512,
+      "gm_ours_over_official_opt": 1.7729,
+      "verdict": "win",
+      "sha256_so": "75ab62cb6819b2da4a604c0e3c1a8c424de15407315fddc9e44780e2426eda1d"
+    },
+    {
+      "instance": "Garnet-512-Cap512",
+      "digest_bits": 512,
+      "gm_ours_over_official_opt": 1.7498,
+      "verdict": "win",
+      "sha256_so": "478e01863abeeca34273f1b9f7a20f5d7e0a247b3bb3561b2dbd4a5ab51da8ba"
+    },
+    {
+      "instance": "Garnet-512-Cap640",
+      "digest_bits": 512,
+      "gm_ours_over_official_opt": 1.7677,
+      "verdict": "win",
+      "sha256_so": "67a6409dcbffe5b021581c87de7768dd2ebc81ad3184386a7fe939ddc739dbad"
+    },
+    {
+      "instance": "Garnet-512-Cap768",
+      "digest_bits": 512,
+      "gm_ours_over_official_opt": 1.7603,
+      "verdict": "win",
+      "sha256_so": "160ab2e10a10039c86537a1a6c9df2c403f624e6c5ac4d61e8147e734d4084d8"
+    },
+    {
+      "instance": "Garnet-512-Cap896",
+      "digest_bits": 512,
+      "gm_ours_over_official_opt": 1.7655,
+      "verdict": "win",
+      "sha256_so": "a330cc1fd60462705c4256c48110244f0bcb2463a93380573289b6a48d166ab2"
+    },
+    {
+      "instance": "Garnet-1024",
+      "digest_bits": 1024,
+      "gm_ours_over_official_opt": 1.1101,
+      "verdict": "win",
+      "sha256_so": "f50f678386135aaa793e4d9b31a8e6eb9f0863d139e73b1ab73d9929f81f8134"
+    },
+    {
+      "instance": "Garnet-768",
+      "digest_bits": 768,
+      "gm_ours_over_official_opt": 3.93,
+      "verdict": "win",
+      "sha256_so": "6cce7c6219792341e8bf31d5ae886ca500277f1f7c0577ba539e84686fb09f24",
+      "note": "AES-NI kernel; standalone verified package merged into this combined CAP"
+    }
+  ],
+  "acceptance": {
+    "clean_dir_build_and_verify": "RC=0：七档三方编译、22 长度逐字节一致、黄金向量、KAT（6 档×3 侧 4097/4097 + 768 档独立包 KAT 逐字节），末行「== 验证全部通过 ==」",
+    "note": "单一 Garnet-2.0.0 包覆盖七档：512 五档 + 1024 档对官方 Optimized_Implementation；768 档先前独立发布（AES-NI 核、对手列用参考实现作弱基线），现已并入本包并保留其验证记录。"
+  },
+  "measured_gm": {
+    "Garnet-512": 1.7729,
+    "Garnet-512-Cap512": 1.7498,
+    "Garnet-512-Cap640": 1.7677,
+    "Garnet-512-Cap768": 1.7603,
+    "Garnet-512-Cap896": 1.7655,
+    "Garnet-1024": 1.1101,
+    "Garnet-768": 3.93
+  },
+  "evidence_uri": "data/evidence/Garnet-2.0.7.json",
+  "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
+  "audit_closure": "2026-11-29",
+  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+}

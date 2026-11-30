@@ -1,0 +1,12 @@
+{
+  "package": "Thunder",
+  "archive": "instances/Thunder-1.0.4.zip",
+  "archive_sha256": "70be568a99df6302620d1d039d4f59c3ca4a51c1c1fe7518c81de9baf97d7c4b",
+  "archive_bytes": 6032295,
+  "evidence_path": "Thunder-1.0.4/evidence/",
+  "runlog_archive": "instances/Thunder-1.0.4.zip",
+  "runlog_archive_sha256": "8df24d354c57b36e950d85d2506481a21827167feb504e7548d827dda91aaea9",
+  "runlog_uri": "data/evidence/Thunder-1.0.4.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

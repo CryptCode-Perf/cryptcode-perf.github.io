@@ -1,0 +1,13 @@
+{
+  "package": "AXIS",
+  "archive": "instances/AXIS-1.0.4.zip",
+  "archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
+  "archive_bytes": 6007177,
+  "evidence_path": "AXIS-1.0.4/evidence/",
+  "runlog_archive": "instances/AXIS-1.0.4.zip",
+  "runlog_archive_sha256": "29bff3994d5c7e9098ae21b69dd81b155d435dedffa46ef551b02c07fa2419fa",
+  "runlog_uri": "data/evidence/AXIS-1.0.4.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29",
+  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+}

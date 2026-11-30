@@ -1,0 +1,12 @@
+{
+  "package": "CHAMP",
+  "archive": "instances/CHAMP-1.0.4.zip",
+  "archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
+  "archive_bytes": 3782469,
+  "evidence_path": "CHAMP-1.0.4/evidence/",
+  "runlog_archive": "instances/CHAMP-1.0.4.zip",
+  "runlog_archive_sha256": "72782f411d293360603d230b67f8cec9d6bae245084628f525916776bbb4a21c",
+  "runlog_uri": "data/evidence/CHAMP-1.0.4.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

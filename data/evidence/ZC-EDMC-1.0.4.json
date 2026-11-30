@@ -1,0 +1,12 @@
+{
+  "package": "ZC",
+  "archive": "instances/ZC-EDMC-1.0.4.zip",
+  "archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
+  "archive_bytes": 10544425,
+  "evidence_path": "ZC-EDMC-1.0.4/evidence/",
+  "runlog_archive": "instances/ZC-EDMC-1.0.4.zip",
+  "runlog_archive_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
+  "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

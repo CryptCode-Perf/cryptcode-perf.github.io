@@ -1,0 +1,324 @@
+{
+  "generated": "2026-11-30",
+  "scope": "ASan/UBSan verification for all 26 current site packages (102 instances)",
+  "packages": [
+    {
+      "stem": "AFS-TrEDM-1.0.3",
+      "log": "runs/AFS-TrEDM-1.0.3_san.log",
+      "log_sha256": "00335e4d9533e4814ab41268c1dcc56a3dc33fabdfdf163e82a0dcebcc8b2aa4",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "AXIS-1.0.3",
+      "log": "runs/AXIS-1.0.3_san4.log",
+      "log_sha256": "598a7d2cf2d93054eb7fb44f34c8d1a9ab7dcd452fbeb146ea29448ede737b0f",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [
+        "Optimized_Implementation/AXIS-1024/axis_core.c",
+        "Optimized_Implementation/AXIS-512/axis_core.c",
+        "Optimized_Implementation/AXIS-768/axis_core.c"
+      ],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "C-HASH-1.0.3",
+      "log": "runs/C-HASH-1.0.3_san.log",
+      "log_sha256": "4358cefb1f4973f54c3e63aafb689aaabfa60df60787f55fc0b03f55308b6084",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree. C-HASH includes existing in-package san_multi_digest driver.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "CHAMP-1.0.3",
+      "log": "runs/CHAMP-1.0.3_san.log",
+      "log_sha256": "7f5fb38d0f663158faa539f307924c7c459d3cc82a9fd55ee9ba81c579bb4df3",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Dragon-1.0.3",
+      "log": "runs/Dragon-1.0.3_san.log",
+      "log_sha256": "7ea05d9d62b31bb05f6ce816a9d66b26d05e4f7adc3fa852d9a0ca0304dd8769",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Eijen-1.0.3",
+      "log": "runs/Eijen-1.0.3_san.log",
+      "log_sha256": "1c515860ce04a85db9cf2e187d2953051f8349b8eec3e67ea8727dc44c6ec054",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree. Eijen includes existing in-package sanitizer driver (san_check_384).",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Garnet-2.0.6",
+      "log": "runs/Garnet-2.0.6_san2.log",
+      "log_sha256": "0f363d1804db2a74b685b9a3fbb99d0ea8e8511dfc41136468bf04602034f274",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [
+        "Garnet-768-tier/test/kat_generator/drng.c",
+        "Reference_Implementation/Garnet-1024/drng.c",
+        "Reference_Implementation/Garnet-512-Cap512/drng.c",
+        "Reference_Implementation/Garnet-512-Cap640/drng.c",
+        "Reference_Implementation/Garnet-512-Cap768/drng.c",
+        "Reference_Implementation/Garnet-512-Cap896/drng.c",
+        "Reference_Implementation/Garnet-512/drng.c"
+      ],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Iphe-1.0.3",
+      "log": "runs/Iphe-1.0.3_san.log",
+      "log_sha256": "fe9bbddcf9d55b88688c73414469cc0ff25a19b8f377220f719f8366854d4af8",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "JuziHash-1.0.3",
+      "log": "runs/JuziHash-1.0.3_san.log",
+      "log_sha256": "61391b0171364fc71f5622efa4b8846efec2eb3f0dc246e5143f2b04b673c471",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "LLH-1.0.3",
+      "log": "runs/LLH-1.0.3_san.log",
+      "log_sha256": "4c7d224338a7537edd21591bb1a9413e884001aa86dc4c21e6e538ade7b522c5",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Laurus-1.0.3",
+      "log": "runs/Laurus-1.0.3_san.log",
+      "log_sha256": "207594247d4db7ab3ab00485c8a5163d33589ba9fe2053f9983fadd6170be97c",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "MEGASCON-1.0.3",
+      "log": "runs/MEGASCON-1.0.3_san.log",
+      "log_sha256": "2556de22329e9b8e0e6bb6517a42fc71cf9f634a6050b46f5e40864ff851b748",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "MoFang-1.0.3",
+      "log": "runs/MoFang-1.0.3_san4.log",
+      "log_sha256": "12ee753a17cd0f4f163bc9afa19c09da69f49cafd338000086e8bd07ae92ac2e",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [
+        "CryptCode_Implementation/x86_AVX2/MoFang-256-XOF/glue_mofang256xofdrv.c",
+        "CryptCode_Implementation/x86_AVX2/MoFang-256/glue_mofang256drv.c",
+        "CryptCode_Implementation/x86_AVX2/MoFang-512/glue_mofang512_drv.c",
+        "Optimized_Implementation/MoFang-256-XOF/CryptHash_AlgorithmInstance.c",
+        "Optimized_Implementation/MoFang-256/CryptHash_AlgorithmInstance.c",
+        "Optimized_Implementation/MoFang-512/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-1024/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-256-XOF/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-256/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-512/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-768-XOF/CryptHash_AlgorithmInstance.c",
+        "Reference_Implementation/MoFang-768/CryptHash_AlgorithmInstance.c"
+      ],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Mozi-1.0.3",
+      "log": "runs/mozi_csan_all.log",
+      "log_sha256": "ec8101094dc6812d97d761bcf731359c683b76aaf376c608f125feefb6f64185",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "C-only dlopen harness: sanitizer-built reference/our .so, 512 boundary/random inputs per Mozi instance (C++ frontend unavailable)",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Neulaser-1.0.3",
+      "log": "runs/Neulaser-1.0.3_san.log",
+      "log_sha256": "f324cf09696bb55ecd639ca337ff5f3278448cfa8ac14557683078cfcf6e952d",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Pavelor-1.0.3",
+      "log": "runs/Pavelor-1.0.3_san.log",
+      "log_sha256": "423f28015d9b409f1c8fe58459ded40924e153190f98e91ec23914ca4635b195",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "QILIN-1.0.4",
+      "log": "runs/QILIN-1.0.4_san2.log",
+      "log_sha256": "f6da21bff4c406ae183fab0553c2317fd73fc00a7940c72b6d9290b9eb71e1c3",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [
+        "Optimized_Implementation/QILIN-1024/CryptHash_AlgorithmInstance.h",
+        "Optimized_Implementation/QILIN-512/CryptHash_AlgorithmInstance.h",
+        "Optimized_Implementation/QILIN-768/CryptHash_AlgorithmInstance.h",
+        "Reference_Implementation/QILIN-1024/CryptHash_AlgorithmInstance.h",
+        "Reference_Implementation/QILIN-512/CryptHash_AlgorithmInstance.h",
+        "Reference_Implementation/QILIN-768/CryptHash_AlgorithmInstance.h"
+      ],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "QSH-1.0.3",
+      "log": "runs/QSH-1.0.3_san.log",
+      "log_sha256": "4efe579147e64cca03686044f95244669618de5946b882afa50319a492748310",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "TaiChi-1.0.3",
+      "log": "runs/TaiChi-1.0.3_san.log",
+      "log_sha256": "306149350bcfaab74fed00aad111c854d29afc7fdac7bf772d2e8b33091443d6",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Thunder-1.0.3",
+      "log": "runs/Thunder-1.0.3_san.log",
+      "log_sha256": "483143e25f924ee0fbf64b12baa4aaf77f64fb61b71ae3b470f2421bfab8b64f",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Vedak-1.0.3",
+      "log": "runs/Vedak-1.0.3_san.log",
+      "log_sha256": "5a32b1b7a8e49efcb082d5bdd9c291178c5c24a3d4a31540747277bc34997bfe",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "Wish-1.0.3",
+      "log": "runs/Wish-1.0.3_san.log",
+      "log_sha256": "abcdbb6c14c67fded30f540921b6dc1666b3bb0fb96bf9d78c1eb1688679d873",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "XRH-2-1.0.3",
+      "log": "runs/XRH-2-1.0.3_san.log",
+      "log_sha256": "7e71ad7f27e2cdda0618dfefc7c0a8d2992df033bcc5c0fa06b1a4e2734d3ebe",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "ZC-DM-1.0.3",
+      "log": "runs/ZC-DM-1.0.3_san.log",
+      "log_sha256": "716bafc0196b7caf40c10c1687f3d5b0bd0c35b52a851c828bf0113b7d3c4cff",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "ZC-DMC-1.0.3",
+      "log": "runs/ZC-DMC-1.0.3_san.log",
+      "log_sha256": "716bafc0196b7caf40c10c1687f3d5b0bd0c35b52a851c828bf0113b7d3c4cff",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "ZC-EDMC-1.0.3",
+      "log": "runs/ZC-EDMC-1.0.3_san.log",
+      "log_sha256": "716bafc0196b7caf40c10c1687f3d5b0bd0c35b52a851c828bf0113b7d3c4cff",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
+    }
+  ]
+}

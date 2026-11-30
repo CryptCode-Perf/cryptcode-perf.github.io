@@ -1,0 +1,43 @@
+{
+  "algorithm": "XRH-2",
+  "version": "1.0.4",
+  "candidate_id": "hash-29",
+  "zip": "instances/XRH-2-1.0.4.zip",
+  "zip_sha256": "ee220ad51144ef59d66e124010fab1e64892406b748feadd7a3e1e06d303d869",
+  "zip_mb": 3.61,
+  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+  "instances": [
+    {
+      "instance": "XRH-2-768",
+      "digest_bits": 768,
+      "gm_ours_vs_official_opt": 1.08,
+      "prebuilt_sha256": "271d77174f891db2a95217bfb95651280910f99b32b15e3e2401ef6c72641f45"
+    },
+    {
+      "instance": "XRH-2-1024",
+      "digest_bits": 1024,
+      "gm_ours_vs_official_opt": 1.13,
+      "prebuilt_sha256": "481a2ccafc6c8952883ee606ab055c956cb73274ca60e8af6ba11f62dbbc45ee"
+    }
+  ],
+  "acceptance": {
+    "clean_dir_build_and_verify": "== 验证全部通过 ==",
+    "steps": [
+      "three-way build with the package's own flags",
+      "22 padding-boundary lengths, byte-exact diff vs official reference",
+      "golden vectors frozen from the official reference at packaging time",
+      "4097 KAT records x 3 implementations per instance",
+      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
+    ],
+    "reverified_from_zip": true,
+    "sha256sums_checked": true
+  },
+  "gm_rows": [],
+  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+  "evidence_uri": "data/evidence/XRH-2-1.0.1.json",
+  
+  "runlog_uri": "data/evidence/XRH-2-1.0.4.json#runlog",
+  "audit_closure": "2026-11-29"
+}

@@ -1,0 +1,12 @@
+{
+  "package": "JuziHash",
+  "archive": "instances/JuziHash-1.0.4.zip",
+  "archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
+  "archive_bytes": 3825512,
+  "evidence_path": "JuziHash-1.0.4/evidence/",
+  "runlog_archive": "instances/JuziHash-1.0.4.zip",
+  "runlog_archive_sha256": "23d523e17fbc046166022a89426d9d9725e323bb5adf6d28bfc1f3444735a102",
+  "runlog_uri": "data/evidence/JuziHash-1.0.4.json#runlog",
+  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+  "audit_closure": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+  "algorithm": "TaiChi",
+  "version": "1.0.4",
+  "candidate_id": null,
+  "zip": "instances/TaiChi-1.0.4.zip",
+  "zip_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
+  "zip_mb": 4.97,
+  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+  "instances": [
+    {
+      "instance": "TaiChi-512",
+      "digest_bits": 512,
+      "gm_ours_vs_official_opt": 1.3058,
+      "prebuilt_sha256": "2b161fd53a4ab8cfbbfa6d2b03d55354de224a8218b41eeedd5558ced6446079"
+    },
+    {
+      "instance": "TaiChi-768",
+      "digest_bits": 768,
+      "gm_ours_vs_official_opt": 1.2393,
+      "prebuilt_sha256": "795764d9bfa6001ad5a51a8dc98286d1962c2a6a0b645a0ed8adbc2996ea9200"
+    },
+    {
+      "instance": "TaiChi-1024",
+      "digest_bits": 1024,
+      "gm_ours_vs_official_opt": 1.0965,
+      "prebuilt_sha256": "1611077ce812b5f8ff635424ffbbee5a024090d8f3662674c328cec5bc297886"
+    }
+  ],
+  "acceptance": {
+    "clean_dir_build_and_verify": "== 验证全部通过 ==",
+    "steps": [
+      "three-way build with the package's own flags",
+      "22 padding-boundary lengths, byte-exact diff vs official reference",
+      "golden vectors frozen from the official reference at packaging time",
+      "4097 KAT records x 3 implementations per instance",
+      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
+    ],
+    "reverified_from_zip": true,
+    "sha256sums_checked": true
+  },
+  "gm_rows": [],
+  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+  "evidence_uri": "data/evidence/TaiChi-1.0.1.json",
+  
+  "runlog_uri": "data/evidence/TaiChi-1.0.4.json#runlog",
+  "audit_closure": "2026-11-29"
+}

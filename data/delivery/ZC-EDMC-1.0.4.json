@@ -1,0 +1,54 @@
+{
+  "algorithm": "ZC-EDMC",
+  "version": "1.0.4",
+  "kind": "algorithm-group CAP package",
+  "zip": "instances/ZC-EDMC-1.0.4.zip",
+  "zip_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
+  "zip_mb": 10.05,
+  "instances": [
+    {
+      "instance": "ZC-EDMC-1536-512",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1536-768",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1536-1024",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1280-512",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    },
+    {
+      "instance": "ZC-EDMC-1280-768",
+      "bits": null,
+      "gm_ours_over_official_opt": null,
+      "sha256_so": null
+    }
+  ],
+  "tiers_in_package_not_on_public_table": [],
+  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
+  "acceptance": {
+    "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
+    "kat_groups": "18 groups x 4097 vectors, all pass",
+    "differential": "test/differential.py passed",
+    "guard": "guard_check passed for every tier"
+  },
+  "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
+  "rebuilt_in_clean_dir": true,
+  "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+  
+  "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
+  "audit_closure": "2026-11-29"
+}
