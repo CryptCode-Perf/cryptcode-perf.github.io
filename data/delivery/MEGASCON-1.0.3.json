@@ -56,18 +56,7 @@
   "zip_sha256": "72f122a7659183e589850ba5f3641bfeb6bbe55920fab96a030f98cdafcec9f4",
   "zip_mb": 11.04,
   "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
-  "history": [
-    {
-      "version": "MEGASCON-1.0.0",
-      "archive": "instances/MEGASCON-1.0.0.zip",
-      "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"
-    },
-    {
-      "version": "MEGASCON-1.0.1",
-      "archive": "instances/MEGASCON-1.0.1.zip",
-      "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

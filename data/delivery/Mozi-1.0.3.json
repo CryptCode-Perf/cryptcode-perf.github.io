@@ -95,18 +95,7 @@
   "gm_rows": [],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/Mozi-1.0.1.json",
-  "history": [
-    {
-      "version": "Mozi-1.0.0",
-      "archive": "instances/Mozi-1.0.0.zip",
-      "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"
-    },
-    {
-      "version": "Mozi-1.0.1",
-      "archive": "instances/Mozi-1.0.1.zip",
-      "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

@@ -48,18 +48,7 @@
   "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
   "rebuilt_in_clean_dir": true,
   "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
-  "history": [
-    {
-      "version": "ZC-DM-1.0.0",
-      "archive": "instances/ZC-DM-1.0.0.zip",
-      "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"
-    },
-    {
-      "version": "ZC-DM-1.0.1",
-      "archive": "instances/ZC-DM-1.0.1.zip",
-      "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

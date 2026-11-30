@@ -24,18 +24,7 @@
   "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
   "api": "Each implementation is fixed to its named output size and ignores the digest length argument, as documented in the ZIP.",
   "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
-  "history": [
-    {
-      "version": "CHAMP-1.0.0",
-      "archive": "instances/CHAMP-1.0.0.zip",
-      "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"
-    },
-    {
-      "version": "CHAMP-1.0.1",
-      "archive": "instances/CHAMP-1.0.1.zip",
-      "sha256": "44da1116977ac36cac6894bc5c46b6f59f3db016bb1f01f8f9e63c3d0bb045f5"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/CHAMP-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

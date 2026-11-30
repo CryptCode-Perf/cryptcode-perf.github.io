@@ -119,7 +119,7 @@
   "beats_source_record": true
  },
  "delivery": {
-  "zip": "instances/MoFang-512.zip",
+  "zip": "instances/MoFang-1.0.3.zip",
   "zip_sha256": "322914dcdcb3becf141371bf96c3fd87c5d45c0b4a9c25cf2974b89ef16d2038",
   "zip_bytes": 27019
  },

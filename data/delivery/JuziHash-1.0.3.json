@@ -23,18 +23,7 @@
   },
   "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
   "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
-  "history": [
-    {
-      "version": "JuziHash-1.0.0",
-      "archive": "instances/JuziHash-1.0.0.zip",
-      "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"
-    },
-    {
-      "version": "JuziHash-1.0.1",
-      "archive": "instances/JuziHash-1.0.1.zip",
-      "sha256": "4ae2b40ba8a01ef0534599a184d43159fec661f47884184ba0346852a05ed0fc"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/JuziHash-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

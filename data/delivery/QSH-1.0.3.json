@@ -49,18 +49,7 @@
   ],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/QSH-1.0.1.json",
-  "history": [
-    {
-      "version": "QSH-1.0.0",
-      "archive": "instances/QSH-1.0.0.zip",
-      "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"
-    },
-    {
-      "version": "QSH-1.0.1",
-      "archive": "instances/QSH-1.0.1.zip",
-      "sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/QSH-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

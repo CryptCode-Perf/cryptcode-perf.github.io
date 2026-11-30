@@ -48,18 +48,7 @@
   "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean for official-vs-CryptCode. See ZIP results for raw data.",
   "repair": "Eijen-384 generic public-helper domains fixed; see ZIP results/eijen-384-repair.json",
   "evidence_uri": "data/evidence/Eijen-1.0.1.json",
-  "history": [
-    {
-      "version": "Eijen-1.0.0",
-      "archive": "instances/Eijen-1.0.0.zip",
-      "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"
-    },
-    {
-      "version": "Eijen-1.0.1",
-      "archive": "instances/Eijen-1.0.1.zip",
-      "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

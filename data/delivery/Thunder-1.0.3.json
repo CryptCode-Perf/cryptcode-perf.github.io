@@ -35,18 +35,7 @@
   "zip_sha256": "8df24d354c57b36e950d85d2506481a21827167feb504e7548d827dda91aaea9",
   "zip_mb": 5.75,
   "evidence_uri": "data/evidence/Thunder-1.0.1.json",
-  "history": [
-    {
-      "version": "Thunder-1.0.0",
-      "archive": "instances/Thunder-1.0.0.zip",
-      "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"
-    },
-    {
-      "version": "Thunder-1.0.1",
-      "archive": "instances/Thunder-1.0.1.zip",
-      "sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Thunder-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

@@ -49,18 +49,7 @@
   ],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/Pavelor-1.0.1.json",
-  "history": [
-    {
-      "version": "Pavelor-1.0.0",
-      "archive": "instances/Pavelor-1.0.0.zip",
-      "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"
-    },
-    {
-      "version": "Pavelor-1.0.1",
-      "archive": "instances/Pavelor-1.0.1.zip",
-      "sha256": "73f9de415a0edfe91e3111f95143ef68a592e5d1d67b4a939200713c59f531a5"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Pavelor-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

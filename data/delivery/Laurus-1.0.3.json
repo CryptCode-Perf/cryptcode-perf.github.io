@@ -54,18 +54,7 @@
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "note": "Byte-aligned subset only: official Laurus glue converts bit length with inlen_bits >> 3, so non-byte-aligned messages are outside its domain.",
   "evidence_uri": "data/evidence/Laurus-1.0.1.json",
-  "history": [
-    {
-      "version": "Laurus-1.0.0",
-      "archive": "instances/Laurus-1.0.0.zip",
-      "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"
-    },
-    {
-      "version": "Laurus-1.0.1",
-      "archive": "instances/Laurus-1.0.1.zip",
-      "sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

@@ -49,18 +49,7 @@
   ],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/Vedak-1.0.1.json",
-  "history": [
-    {
-      "version": "Vedak-1.0.0",
-      "archive": "instances/Vedak-1.0.0.zip",
-      "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"
-    },
-    {
-      "version": "Vedak-1.0.1",
-      "archive": "instances/Vedak-1.0.1.zip",
-      "sha256": "dd3b4c6e2aecea65a4084925fac1a4c73c1548d45082c2d601b9f857feb7c2ae"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Vedak-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

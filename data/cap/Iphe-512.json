@@ -18,7 +18,7 @@
     "s4": "1.05",
     "gm": "1.05",
     "sha": "0acaea1a216fba3d",
-    "zip": "instances/Iphe-512.zip",
+    "zip": "instances/Iphe-1.0.3.zip",
     "mb": 1.58
   },
   "metric_basis": "TSC ticks/B; not hardware core cycles",

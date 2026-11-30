@@ -1,659 +1,498 @@
 {
-  "generated": "2026-11-29",
-  "note": "Evidence-inclusive package versions. Old versions and sha256 retained as history. Run-log gap disclosed in each evidence/README.md.",
+  "generated": "2026-11-30",
+  "note": "Current evidence-inclusive package versions only. Reproduction run logs are bundled in evidence/runlog/ inside each package; they are NOT the original publication-time logs. See each evidence/README.md for the run-log gap disclosure.",
   "packages": [
     {
-      "package": "AFS-TrEDM-1.0.1",
-      "archive": "instances/AFS-TrEDM-1.0.1.zip",
-      "archive_sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797",
-      "archive_bytes": 6158653,
-      "evidence_path": "AFS-TrEDM-1.0.1/evidence/",
+      "package": "AFS-TrEDM-1.0.3",
+      "archive": "instances/AFS-TrEDM-1.0.3.zip",
+      "archive_sha256": "bc8d76365cf13e1a75f3e9a9e1845fa3457991a16f6f283fd57ddce909ab8be0",
+      "archive_bytes": 6165945,
+      "evidence_path": "AFS-TrEDM-1.0.3/evidence/",
       "instances": [
         "AFS-TrEDM-1024",
         "AFS-TrEDM-512",
         "AFS-TrEDM-768"
       ],
-      "history": [
-        {
-          "version": "AFS-TrEDM-1.0.0",
-          "archive": "instances/AFS-TrEDM-1.0.0.zip",
-          "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/AFS-TrEDM-1.0.2.zip",
-      "runlog_archive_sha256": "9406ae7f9f6d6eff623934606071c1d3b8f9a76ad4af948b5576d24d97f2dd66",
-      "runlog_uri": "data/evidence/AFS-TrEDM-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/AFS-TrEDM-1.0.3.zip",
+      "runlog_archive_sha256": "bc8d76365cf13e1a75f3e9a9e1845fa3457991a16f6f283fd57ddce909ab8be0",
+      "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "AXIS-1.0.1",
-      "archive": "instances/AXIS-1.0.1.zip",
-      "archive_sha256": "9094750ed70ac7e247660370219cbf5807b362011c412b72dd546e98ef1be0cb",
-      "archive_bytes": 5996206,
-      "evidence_path": "AXIS-1.0.1/evidence/",
+      "package": "AXIS-1.0.3",
+      "archive": "instances/AXIS-1.0.3.zip",
+      "archive_sha256": "29bff3994d5c7e9098ae21b69dd81b155d435dedffa46ef551b02c07fa2419fa",
+      "archive_bytes": 6003490,
+      "evidence_path": "AXIS-1.0.3/evidence/",
       "instances": [
         "AXIS-1024",
         "AXIS-512",
         "AXIS-768"
       ],
-      "history": [
-        {
-          "version": "AXIS-1.0.0",
-          "archive": "instances/AXIS-1.0.0.zip",
-          "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/AXIS-1.0.2.zip",
-      "runlog_archive_sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109",
-      "runlog_uri": "data/evidence/AXIS-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/AXIS-1.0.3.zip",
+      "runlog_archive_sha256": "29bff3994d5c7e9098ae21b69dd81b155d435dedffa46ef551b02c07fa2419fa",
+      "runlog_uri": "data/evidence/AXIS-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "C-HASH-1.0.1",
-      "archive": "instances/C-HASH-1.0.1.zip",
-      "archive_sha256": "7187eda3c064596d010f7728a75e951d9b0529c7235576ef90902cabec876173",
-      "archive_bytes": 3905000,
-      "evidence_path": "C-HASH-1.0.1/evidence/",
+      "package": "C-HASH-1.0.3",
+      "archive": "instances/C-HASH-1.0.3.zip",
+      "archive_sha256": "f514757204ee753f07e725713260c71ff5f2fcd0c97deec6b8e0853d8d62c332",
+      "archive_bytes": 3910164,
+      "evidence_path": "C-HASH-1.0.3/evidence/",
       "instances": [
         "C-HASH-1024",
         "C-HASH-512"
       ],
-      "history": [
-        {
-          "version": "C-HASH-1.0.0",
-          "archive": "instances/C-HASH-1.0.0.zip",
-          "sha256": "50ad69b53328e88b5bb7b7150bf6145fcd76afe33aedb82ab1be6858cba5a419"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/C-HASH-1.0.2.zip",
-      "runlog_archive_sha256": "cf4cb4098f612e21546aae217e250b187a2e5746bece06f0b9e69ddbab53349a",
-      "runlog_uri": "data/evidence/C-HASH-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/C-HASH-1.0.3.zip",
+      "runlog_archive_sha256": "f514757204ee753f07e725713260c71ff5f2fcd0c97deec6b8e0853d8d62c332",
+      "runlog_uri": "data/evidence/C-HASH-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "CHAMP-1.0.1",
-      "archive": "instances/CHAMP-1.0.1.zip",
-      "archive_sha256": "44da1116977ac36cac6894bc5c46b6f59f3db016bb1f01f8f9e63c3d0bb045f5",
-      "archive_bytes": 3771973,
-      "evidence_path": "CHAMP-1.0.1/evidence/",
+      "package": "CHAMP-1.0.3",
+      "archive": "instances/CHAMP-1.0.3.zip",
+      "archive_sha256": "72782f411d293360603d230b67f8cec9d6bae245084628f525916776bbb4a21c",
+      "archive_bytes": 3777200,
+      "evidence_path": "CHAMP-1.0.3/evidence/",
       "instances": [
         "CHAMP-1024",
         "CHAMP-512"
       ],
-      "history": [
-        {
-          "version": "CHAMP-1.0.0",
-          "archive": "instances/CHAMP-1.0.0.zip",
-          "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/CHAMP-1.0.2.zip",
-      "runlog_archive_sha256": "e3ac7cfdbc94b5bf544aad793268043790b57aea5ba47ce97064b2a10f092d99",
-      "runlog_uri": "data/evidence/CHAMP-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/CHAMP-1.0.3.zip",
+      "runlog_archive_sha256": "72782f411d293360603d230b67f8cec9d6bae245084628f525916776bbb4a21c",
+      "runlog_uri": "data/evidence/CHAMP-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Dragon-1.0.1",
-      "archive": "instances/Dragon-1.0.1.zip",
-      "archive_sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e",
-      "archive_bytes": 9137842,
-      "evidence_path": "Dragon-1.0.1/evidence/",
+      "package": "Dragon-1.0.3",
+      "archive": "instances/Dragon-1.0.3.zip",
+      "archive_sha256": "63a1b84058315974a3a864074efb23db635ed9d646047efaf35bf1a1cb012d77",
+      "archive_bytes": 9152368,
+      "evidence_path": "Dragon-1.0.3/evidence/",
       "instances": [
         "Dragon-512",
         "Dragon-XOF-256",
         "Dragon-XOF-384",
         "Dragon-XOF-512"
       ],
-      "history": [
-        {
-          "version": "Dragon-1.0.0",
-          "archive": "instances/Dragon-1.0.0.zip",
-          "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Dragon-1.0.2.zip",
-      "runlog_archive_sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b",
-      "runlog_uri": "data/evidence/Dragon-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Dragon-1.0.3.zip",
+      "runlog_archive_sha256": "63a1b84058315974a3a864074efb23db635ed9d646047efaf35bf1a1cb012d77",
+      "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Eijen-1.0.1",
-      "archive": "instances/Eijen-1.0.1.zip",
-      "archive_sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e",
-      "archive_bytes": 10061338,
-      "evidence_path": "Eijen-1.0.1/evidence/",
+      "package": "Eijen-1.0.3",
+      "archive": "instances/Eijen-1.0.3.zip",
+      "archive_sha256": "8c41961878fdf1e7815b1748a95f4238b1e3fad1e8e92732c4db5b2074d64d04",
+      "archive_bytes": 10072406,
+      "evidence_path": "Eijen-1.0.3/evidence/",
       "instances": [
-        "Eijen-512",
+        "Eijen-1024",
         "Eijen-256",
         "Eijen-384",
-        "Eijen-768",
-        "Eijen-1024"
+        "Eijen-512",
+        "Eijen-768"
       ],
-      "history": [
-        {
-          "version": "Eijen-1.0.0",
-          "archive": "instances/Eijen-1.0.0.zip",
-          "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Eijen-1.0.2.zip",
-      "runlog_archive_sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a",
-      "runlog_uri": "data/evidence/Eijen-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Eijen-1.0.3.zip",
+      "runlog_archive_sha256": "8c41961878fdf1e7815b1748a95f4238b1e3fad1e8e92732c4db5b2074d64d04",
+      "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Garnet-2.0.1",
-      "archive": "instances/Garnet-2.0.1.zip",
-      "archive_sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e",
-      "archive_bytes": 11841923,
-      "evidence_path": "Garnet-2.0.1/evidence/",
+      "package": "Garnet-2.0.6",
+      "archive": "instances/Garnet-2.0.6.zip",
+      "archive_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
+      "archive_bytes": 11859801,
+      "evidence_path": "Garnet-2.0.6/evidence/",
       "instances": [
-        "Garnet-768",
+        "Garnet-1024",
         "Garnet-512",
         "Garnet-512-Cap512",
         "Garnet-512-Cap640",
         "Garnet-512-Cap768",
         "Garnet-512-Cap896",
-        "Garnet-1024"
+        "Garnet-768"
       ],
-      "history": [
-        {
-          "version": "Garnet-2.0.0",
-          "archive": "instances/Garnet-2.0.0.zip",
-          "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"
-        },
-        {
-          "version": "Garnet-2.0.5",
-          "archive": "instances/Garnet-2.0.5.zip",
-          "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
+      "run_log_gap": "See evidence/README.md.",
       "runlog_archive": "instances/Garnet-2.0.6.zip",
       "runlog_archive_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog",
-      "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs."
+      "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29 (Garnet-768 static library/bench identity bound)"
     },
     {
-      "package": "Iphe-1.0.1",
-      "archive": "instances/Iphe-1.0.1.zip",
-      "archive_sha256": "e5a59b2ad1397e234ff4ad1d16f2055eae4aa4f98c71edfa476fa9356f3877fb",
-      "archive_bytes": 5798596,
-      "evidence_path": "Iphe-1.0.1/evidence/",
+      "package": "Iphe-1.0.3",
+      "archive": "instances/Iphe-1.0.3.zip",
+      "archive_sha256": "648a54054016be259f5674710a93fb4018d368983558bf3fbb4b99284221534f",
+      "archive_bytes": 5805774,
+      "evidence_path": "Iphe-1.0.3/evidence/",
       "instances": [
+        "Iphe-1024",
         "Iphe-512",
-        "Iphe-768",
-        "Iphe-1024"
+        "Iphe-768"
       ],
-      "history": [
-        {
-          "version": "Iphe-1.0.0",
-          "archive": "instances/Iphe-1.0.0.zip",
-          "sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Iphe-1.0.2.zip",
-      "runlog_archive_sha256": "b2568e85f77feacc27b9bb8d32de3015c66ae3d655b1cc0a6ea95485deeba7fe",
-      "runlog_uri": "data/evidence/Iphe-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Iphe-1.0.3.zip",
+      "runlog_archive_sha256": "648a54054016be259f5674710a93fb4018d368983558bf3fbb4b99284221534f",
+      "runlog_uri": "data/evidence/Iphe-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "JuziHash-1.0.1",
-      "archive": "instances/JuziHash-1.0.1.zip",
-      "archive_sha256": "4ae2b40ba8a01ef0534599a184d43159fec661f47884184ba0346852a05ed0fc",
-      "archive_bytes": 3814727,
-      "evidence_path": "JuziHash-1.0.1/evidence/",
+      "package": "JuziHash-1.0.3",
+      "archive": "instances/JuziHash-1.0.3.zip",
+      "archive_sha256": "23d523e17fbc046166022a89426d9d9725e323bb5adf6d28bfc1f3444735a102",
+      "archive_bytes": 3819870,
+      "evidence_path": "JuziHash-1.0.3/evidence/",
       "instances": [
         "JuziHash-1024",
         "JuziHash-512"
       ],
-      "history": [
-        {
-          "version": "JuziHash-1.0.0",
-          "archive": "instances/JuziHash-1.0.0.zip",
-          "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/JuziHash-1.0.2.zip",
-      "runlog_archive_sha256": "9085f1faef8cc66b254fe9e0e8275c5774a1ae349f27cf25eec9feeebf8c0488",
-      "runlog_uri": "data/evidence/JuziHash-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/JuziHash-1.0.3.zip",
+      "runlog_archive_sha256": "23d523e17fbc046166022a89426d9d9725e323bb5adf6d28bfc1f3444735a102",
+      "runlog_uri": "data/evidence/JuziHash-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "LLH-1.0.1",
-      "archive": "instances/LLH-1.0.1.zip",
-      "archive_sha256": "335c98411132d59dc1a1bd3496ad5a637ed05dbdc0283da13d24163cd8df2d6b",
-      "archive_bytes": 3599053,
-      "evidence_path": "LLH-1.0.1/evidence/",
+      "package": "LLH-1.0.3",
+      "archive": "instances/LLH-1.0.3.zip",
+      "archive_sha256": "b7234efc19bf73f7d15fcef5940a998f68f90633f133e63904585239328f388c",
+      "archive_bytes": 3604110,
+      "evidence_path": "LLH-1.0.3/evidence/",
       "instances": [
         "LLH-1024",
         "LLH-512"
       ],
-      "history": [
-        {
-          "version": "LLH-1.0.0",
-          "archive": "instances/LLH-1.0.0.zip",
-          "sha256": "b3361e3a1f4817a5e5ec1bf47afee2efbae778db8caaa86fdeb47470068b564f"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/LLH-1.0.2.zip",
-      "runlog_archive_sha256": "3dc0ad4229f8a765bd6213141debe126f6d28d4af727e777e81fa063f82af555",
-      "runlog_uri": "data/evidence/LLH-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/LLH-1.0.3.zip",
+      "runlog_archive_sha256": "b7234efc19bf73f7d15fcef5940a998f68f90633f133e63904585239328f388c",
+      "runlog_uri": "data/evidence/LLH-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Laurus-1.0.1",
-      "archive": "instances/Laurus-1.0.1.zip",
-      "archive_sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056",
-      "archive_bytes": 7795604,
-      "evidence_path": "Laurus-1.0.1/evidence/",
+      "package": "Laurus-1.0.3",
+      "archive": "instances/Laurus-1.0.3.zip",
+      "archive_sha256": "88433116c2ddc6b8b8c3e66a4c55c0b3c0e8ffeeb76c0df39a2cfe01b17805fa",
+      "archive_bytes": 7804777,
+      "evidence_path": "Laurus-1.0.3/evidence/",
       "instances": [
+        "Laurus-1024",
         "Laurus-512",
         "Laurus-768",
-        "Laurus-1024",
         "Laurus-XOF"
       ],
-      "history": [
-        {
-          "version": "Laurus-1.0.0",
-          "archive": "instances/Laurus-1.0.0.zip",
-          "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Laurus-1.0.2.zip",
-      "runlog_archive_sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e",
-      "runlog_uri": "data/evidence/Laurus-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Laurus-1.0.3.zip",
+      "runlog_archive_sha256": "88433116c2ddc6b8b8c3e66a4c55c0b3c0e8ffeeb76c0df39a2cfe01b17805fa",
+      "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "MEGASCON-1.0.1",
-      "archive": "instances/MEGASCON-1.0.1.zip",
-      "archive_sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb",
-      "archive_bytes": 11546898,
-      "evidence_path": "MEGASCON-1.0.1/evidence/",
+      "package": "MEGASCON-1.0.3",
+      "archive": "instances/MEGASCON-1.0.3.zip",
+      "archive_sha256": "72f122a7659183e589850ba5f3641bfeb6bbe55920fab96a030f98cdafcec9f4",
+      "archive_bytes": 11571157,
+      "evidence_path": "MEGASCON-1.0.3/evidence/",
       "instances": [
-        "MEGASCON-384-XOF-256",
         "MEGASCON-384-XOF-1024",
         "MEGASCON-384-XOF-2048",
-        "MEGASCON-512-XOF-256",
+        "MEGASCON-384-XOF-256",
         "MEGASCON-512-XOF-1024",
-        "MEGASCON-512-XOF-2048"
+        "MEGASCON-512-XOF-2048",
+        "MEGASCON-512-XOF-256"
       ],
-      "history": [
-        {
-          "version": "MEGASCON-1.0.0",
-          "archive": "instances/MEGASCON-1.0.0.zip",
-          "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/MEGASCON-1.0.2.zip",
-      "runlog_archive_sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad",
-      "runlog_uri": "data/evidence/MEGASCON-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/MEGASCON-1.0.3.zip",
+      "runlog_archive_sha256": "72f122a7659183e589850ba5f3641bfeb6bbe55920fab96a030f98cdafcec9f4",
+      "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "MoFang-1.0.1",
-      "archive": "instances/MoFang-1.0.1.zip",
-      "archive_sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584",
-      "archive_bytes": 9923288,
-      "evidence_path": "MoFang-1.0.1/evidence/",
+      "package": "MoFang-1.0.3",
+      "archive": "instances/MoFang-1.0.3.zip",
+      "archive_sha256": "e4b6ce31e771540526734b0866bb414032bd7b7bdb672346fd00bb24cc5d1fb9",
+      "archive_bytes": 9936520,
+      "evidence_path": "MoFang-1.0.3/evidence/",
       "instances": [
         "MoFang-1024",
-        "MoFang-768",
-        "MoFang-512",
         "MoFang-256",
         "MoFang-256-XOF",
+        "MoFang-512",
+        "MoFang-768",
         "MoFang-768-XOF"
       ],
-      "history": [
-        {
-          "version": "MoFang-1.0.0",
-          "archive": "instances/MoFang-1.0.0.zip",
-          "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/MoFang-1.0.2.zip",
-      "runlog_archive_sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f",
-      "runlog_uri": "data/evidence/MoFang-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/MoFang-1.0.3.zip",
+      "runlog_archive_sha256": "e4b6ce31e771540526734b0866bb414032bd7b7bdb672346fd00bb24cc5d1fb9",
+      "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Mozi-1.0.1",
-      "archive": "instances/Mozi-1.0.1.zip",
-      "archive_sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6",
-      "archive_bytes": 18389596,
-      "evidence_path": "Mozi-1.0.1/evidence/",
+      "package": "Mozi-1.0.3",
+      "archive": "instances/Mozi-1.0.3.zip",
+      "archive_sha256": "96a840c000126cd5f75e36f01f32ebfcabac46c4492859f0acabc3605c48fe5a",
+      "archive_bytes": 18421596,
+      "evidence_path": "Mozi-1.0.3/evidence/",
       "instances": [
-        "MOZI-384",
-        "MOZI-512",
-        "MOZI-768",
         "MOZI-1024",
-        "MOZI-384-XOF-256",
+        "MOZI-384",
         "MOZI-384-XOF-1024",
         "MOZI-384-XOF-2048",
-        "MOZI-512-XOF-256",
+        "MOZI-384-XOF-256",
+        "MOZI-512",
         "MOZI-512-XOF-1024",
-        "MOZI-512-XOF-2048"
+        "MOZI-512-XOF-2048",
+        "MOZI-512-XOF-256",
+        "MOZI-768"
       ],
-      "history": [
-        {
-          "version": "Mozi-1.0.0",
-          "archive": "instances/Mozi-1.0.0.zip",
-          "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Mozi-1.0.2.zip",
-      "runlog_archive_sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4",
-      "runlog_uri": "data/evidence/Mozi-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Mozi-1.0.3.zip",
+      "runlog_archive_sha256": "96a840c000126cd5f75e36f01f32ebfcabac46c4492859f0acabc3605c48fe5a",
+      "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Neulaser-1.0.1",
-      "archive": "instances/Neulaser-1.0.1.zip",
-      "archive_sha256": "fe5285eba6e1d9c8c12ce4d61ecb3bf25e472d804c72c3e52e43e55261c29c7e",
-      "archive_bytes": 5277391,
-      "evidence_path": "Neulaser-1.0.1/evidence/",
+      "package": "Neulaser-1.0.3",
+      "archive": "instances/Neulaser-1.0.3.zip",
+      "archive_sha256": "732525ec10db0b7bf96aee908953ff33289d2a66bee4b01c98ce3a48e268001d",
+      "archive_bytes": 5284676,
+      "evidence_path": "Neulaser-1.0.3/evidence/",
       "instances": [
+        "Neulaser-1024",
         "Neulaser-512",
-        "Neulaser-768",
-        "Neulaser-1024"
+        "Neulaser-768"
       ],
-      "history": [
-        {
-          "version": "Neulaser-1.0.0",
-          "archive": "instances/Neulaser-1.0.0.zip",
-          "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Neulaser-1.0.2.zip",
-      "runlog_archive_sha256": "c6ff9cf01db91b598724962d3c5a9ca7802a23265a472b383035923433af3fdb",
-      "runlog_uri": "data/evidence/Neulaser-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Neulaser-1.0.3.zip",
+      "runlog_archive_sha256": "732525ec10db0b7bf96aee908953ff33289d2a66bee4b01c98ce3a48e268001d",
+      "runlog_uri": "data/evidence/Neulaser-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Pavelor-1.0.1",
-      "archive": "instances/Pavelor-1.0.1.zip",
-      "archive_sha256": "73f9de415a0edfe91e3111f95143ef68a592e5d1d67b4a939200713c59f531a5",
-      "archive_bytes": 5253366,
-      "evidence_path": "Pavelor-1.0.1/evidence/",
+      "package": "Pavelor-1.0.3",
+      "archive": "instances/Pavelor-1.0.3.zip",
+      "archive_sha256": "7f3688cf42248a5fae2a3f276cc7fdc076b4c791ba19945670ef43f63d1f093e",
+      "archive_bytes": 5260341,
+      "evidence_path": "Pavelor-1.0.3/evidence/",
       "instances": [
         "Pavelor-1024",
         "Pavelor-512",
         "Pavelor-768"
       ],
-      "history": [
-        {
-          "version": "Pavelor-1.0.0",
-          "archive": "instances/Pavelor-1.0.0.zip",
-          "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Pavelor-1.0.2.zip",
-      "runlog_archive_sha256": "81c30b51d97af14fbcd4fb0ab5f179dec8b9792cf0b2c6875bb9de5899af3225",
-      "runlog_uri": "data/evidence/Pavelor-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Pavelor-1.0.3.zip",
+      "runlog_archive_sha256": "7f3688cf42248a5fae2a3f276cc7fdc076b4c791ba19945670ef43f63d1f093e",
+      "runlog_uri": "data/evidence/Pavelor-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "QILIN-1.0.2",
-      "archive": "instances/QILIN-1.0.2.zip",
-      "archive_sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578",
-      "archive_bytes": 5233113,
-      "evidence_path": "QILIN-1.0.2/evidence/",
+      "package": "QILIN-1.0.4",
+      "archive": "instances/QILIN-1.0.4.zip",
+      "archive_sha256": "e4c033dcd3774af3d14eb4eb620e1a07d623721d2be85f3ce8a18646b8d02dfc",
+      "archive_bytes": 5240252,
+      "evidence_path": "QILIN-1.0.4/evidence/",
       "instances": [
+        "QILIN-1024",
         "QILIN-512",
-        "QILIN-768",
-        "QILIN-1024"
+        "QILIN-768"
       ],
-      "history": [
-        {
-          "version": "QILIN-1.0.1",
-          "archive": "instances/QILIN-1.0.1.zip",
-          "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/QILIN-1.0.3.zip",
-      "runlog_archive_sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4",
-      "runlog_uri": "data/evidence/QILIN-1.0.3.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/QILIN-1.0.4.zip",
+      "runlog_archive_sha256": "e4c033dcd3774af3d14eb4eb620e1a07d623721d2be85f3ce8a18646b8d02dfc",
+      "runlog_uri": "data/evidence/QILIN-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "QSH-1.0.1",
-      "archive": "instances/QSH-1.0.1.zip",
-      "archive_sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b",
-      "archive_bytes": 5286738,
-      "evidence_path": "QSH-1.0.1/evidence/",
+      "package": "QSH-1.0.3",
+      "archive": "instances/QSH-1.0.3.zip",
+      "archive_sha256": "daab8e8ba60d9d168d3945945e182cea1af947f4c4490ba1bb86d127b6e7b7f7",
+      "archive_bytes": 5293830,
+      "evidence_path": "QSH-1.0.3/evidence/",
       "instances": [
+        "QSH-1024",
         "QSH-512",
-        "QSH-768",
-        "QSH-1024"
+        "QSH-768"
       ],
-      "history": [
-        {
-          "version": "QSH-1.0.0",
-          "archive": "instances/QSH-1.0.0.zip",
-          "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/QSH-1.0.2.zip",
-      "runlog_archive_sha256": "162af6a070e278c136b892c6655e27a3de2926b374d8cbd98743f43aaedb83cb",
-      "runlog_uri": "data/evidence/QSH-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/QSH-1.0.3.zip",
+      "runlog_archive_sha256": "daab8e8ba60d9d168d3945945e182cea1af947f4c4490ba1bb86d127b6e7b7f7",
+      "runlog_uri": "data/evidence/QSH-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "TaiChi-1.0.1",
-      "archive": "instances/TaiChi-1.0.1.zip",
-      "archive_sha256": "67c796c08757c1cd1c6a5e6cf9c3e1e56a0215d6beb1b5492b4388f3f5d9ac5f",
-      "archive_bytes": 5208612,
-      "evidence_path": "TaiChi-1.0.1/evidence/",
+      "package": "TaiChi-1.0.3",
+      "archive": "instances/TaiChi-1.0.3.zip",
+      "archive_sha256": "d0c145b9a5b45bd426862328a490c4315468b76c7f5bf649cc109f933e95ca49",
+      "archive_bytes": 5215689,
+      "evidence_path": "TaiChi-1.0.3/evidence/",
       "instances": [
-        "TaiChi-512",
         "TaiChi-1024",
+        "TaiChi-512",
         "TaiChi-768"
       ],
-      "history": [
-        {
-          "version": "TaiChi-1.0.0",
-          "archive": "instances/TaiChi-1.0.0.zip",
-          "sha256": "cabdd2a6a10c7f81b04929652d7e41621348510a0231ad8dbbd746b7b6c74fbe"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/TaiChi-1.0.2.zip",
-      "runlog_archive_sha256": "ea70e248c79e12671412907cdb85644d89a99e6a62717a87d9a30fbde59a3028",
-      "runlog_uri": "data/evidence/TaiChi-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/TaiChi-1.0.3.zip",
+      "runlog_archive_sha256": "d0c145b9a5b45bd426862328a490c4315468b76c7f5bf649cc109f933e95ca49",
+      "runlog_uri": "data/evidence/TaiChi-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Thunder-1.0.1",
-      "archive": "instances/Thunder-1.0.1.zip",
-      "archive_sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276",
-      "archive_bytes": 6014427,
-      "evidence_path": "Thunder-1.0.1/evidence/",
+      "package": "Thunder-1.0.3",
+      "archive": "instances/Thunder-1.0.3.zip",
+      "archive_sha256": "8df24d354c57b36e950d85d2506481a21827167feb504e7548d827dda91aaea9",
+      "archive_bytes": 6027003,
+      "evidence_path": "Thunder-1.0.3/evidence/",
       "instances": [
         "Thunder-XOF-256",
         "Thunder-XOF-384",
         "Thunder-XOF-512"
       ],
-      "history": [
-        {
-          "version": "Thunder-1.0.0",
-          "archive": "instances/Thunder-1.0.0.zip",
-          "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Thunder-1.0.2.zip",
-      "runlog_archive_sha256": "0e17cb44a86d719c3e4702884b6a9571d19aee42c30edb057854863a73b3fe6c",
-      "runlog_uri": "data/evidence/Thunder-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Thunder-1.0.3.zip",
+      "runlog_archive_sha256": "8df24d354c57b36e950d85d2506481a21827167feb504e7548d827dda91aaea9",
+      "runlog_uri": "data/evidence/Thunder-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Vedak-1.0.1",
-      "archive": "instances/Vedak-1.0.1.zip",
-      "archive_sha256": "dd3b4c6e2aecea65a4084925fac1a4c73c1548d45082c2d601b9f857feb7c2ae",
-      "archive_bytes": 5307156,
-      "evidence_path": "Vedak-1.0.1/evidence/",
+      "package": "Vedak-1.0.3",
+      "archive": "instances/Vedak-1.0.3.zip",
+      "archive_sha256": "46371bc3f46acdae1bfbba8e9ae719debfb082ec0d169e045004901f30e24abc",
+      "archive_bytes": 5314307,
+      "evidence_path": "Vedak-1.0.3/evidence/",
       "instances": [
         "Vedak-1024",
-        "Vedak-768",
-        "Vedak-512"
+        "Vedak-512",
+        "Vedak-768"
       ],
-      "history": [
-        {
-          "version": "Vedak-1.0.0",
-          "archive": "instances/Vedak-1.0.0.zip",
-          "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Vedak-1.0.2.zip",
-      "runlog_archive_sha256": "ad0c95edc827d91b63d76f0b23569a058d8307d8492248a6b325f105a4e5d01f",
-      "runlog_uri": "data/evidence/Vedak-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Vedak-1.0.3.zip",
+      "runlog_archive_sha256": "46371bc3f46acdae1bfbba8e9ae719debfb082ec0d169e045004901f30e24abc",
+      "runlog_uri": "data/evidence/Vedak-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "Wish-1.0.1",
-      "archive": "instances/Wish-1.0.1.zip",
-      "archive_sha256": "78dafc6a1970db0f075259602a3b92aabf623db4de7399915257fbc9a522054c",
-      "archive_bytes": 6902475,
-      "evidence_path": "Wish-1.0.1/evidence/",
+      "package": "Wish-1.0.3",
+      "archive": "instances/Wish-1.0.3.zip",
+      "archive_sha256": "548b9da3ebb2e5d6cc5bf34a412092412ca1de5e78db078d96f2fb4f3514385c",
+      "archive_bytes": 6907445,
+      "evidence_path": "Wish-1.0.3/evidence/",
       "instances": [
         "Wish1024",
         "Wish512"
       ],
-      "history": [
-        {
-          "version": "Wish-1.0.0",
-          "archive": "instances/Wish-1.0.0.zip",
-          "sha256": "400e0b9e53152c63b0fb482729b26668819ae2d829a44227ef274e4c65adaf9b"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/Wish-1.0.2.zip",
-      "runlog_archive_sha256": "f0af9b0fa610063b1fb38c852730b24e2c3f8a2cb15b82a2d06452ee14797760",
-      "runlog_uri": "data/evidence/Wish-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Wish-1.0.3.zip",
+      "runlog_archive_sha256": "548b9da3ebb2e5d6cc5bf34a412092412ca1de5e78db078d96f2fb4f3514385c",
+      "runlog_uri": "data/evidence/Wish-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "XRH-2-1.0.1",
-      "archive": "instances/XRH-2-1.0.1.zip",
-      "archive_sha256": "28c711e6f95280f56e90614e74b9430a99a2563489928919650fb54fbe02a975",
-      "archive_bytes": 3780124,
-      "evidence_path": "XRH-2-1.0.1/evidence/",
+      "package": "XRH-2-1.0.3",
+      "archive": "instances/XRH-2-1.0.3.zip",
+      "archive_sha256": "5e92c14a70c715ccc37e72f96c3c84ce6821934980f109238810a203c26442e6",
+      "archive_bytes": 3785249,
+      "evidence_path": "XRH-2-1.0.3/evidence/",
       "instances": [
-        "XRH-2-768",
-        "XRH-2-1024"
+        "XRH-2-1024",
+        "XRH-2-768"
       ],
-      "history": [
-        {
-          "version": "XRH-2-1.0.0",
-          "archive": "instances/XRH-2-1.0.0.zip",
-          "sha256": "0322479d30c131e974991f485015ab1a09ad101221fac6a8e0321b6f492f8b2d"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/XRH-2-1.0.2.zip",
-      "runlog_archive_sha256": "2f8c8657aa4bd015ec597f1856536701da22ccca854a87a9d0046af1b8b2f9eb",
-      "runlog_uri": "data/evidence/XRH-2-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/XRH-2-1.0.3.zip",
+      "runlog_archive_sha256": "5e92c14a70c715ccc37e72f96c3c84ce6821934980f109238810a203c26442e6",
+      "runlog_uri": "data/evidence/XRH-2-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "ZC-DM-1.0.1",
-      "archive": "instances/ZC-DM-1.0.1.zip",
-      "archive_sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74",
-      "archive_bytes": 10498354,
-      "evidence_path": "ZC-DM-1.0.1/evidence/",
+      "package": "ZC-DM-1.0.3",
+      "archive": "instances/ZC-DM-1.0.3.zip",
+      "archive_sha256": "3fb53855ac91872fff999a1dd7a422186b8b2818ceec584f99b97722035cefa8",
+      "archive_bytes": 10511719,
+      "evidence_path": "ZC-DM-1.0.3/evidence/",
       "instances": [
-        "ZC-DM-1536-512",
-        "ZC-DM-1536-768",
-        "ZC-DM-1536-1024",
+        "ZC-DM-1280-1024",
         "ZC-DM-1280-512",
         "ZC-DM-1280-768",
-        "ZC-DM-1280-1024"
+        "ZC-DM-1536-1024",
+        "ZC-DM-1536-512",
+        "ZC-DM-1536-768"
       ],
-      "history": [
-        {
-          "version": "ZC-DM-1.0.0",
-          "archive": "instances/ZC-DM-1.0.0.zip",
-          "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/ZC-DM-1.0.2.zip",
-      "runlog_archive_sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b",
-      "runlog_uri": "data/evidence/ZC-DM-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-DM-1.0.3.zip",
+      "runlog_archive_sha256": "3fb53855ac91872fff999a1dd7a422186b8b2818ceec584f99b97722035cefa8",
+      "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "ZC-DMC-1.0.1",
-      "archive": "instances/ZC-DMC-1.0.1.zip",
-      "archive_sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658",
-      "archive_bytes": 10525314,
-      "evidence_path": "ZC-DMC-1.0.1/evidence/",
+      "package": "ZC-DMC-1.0.3",
+      "archive": "instances/ZC-DMC-1.0.3.zip",
+      "archive_sha256": "e4f373799dfc7023fc170f09ba14354848b14648a964febbc850e345e18b006c",
+      "archive_bytes": 10538858,
+      "evidence_path": "ZC-DMC-1.0.3/evidence/",
       "instances": [
-        "ZC-DMC-1536-512",
-        "ZC-DMC-1536-768",
-        "ZC-DMC-1536-1024",
+        "ZC-DMC-1280-1024",
         "ZC-DMC-1280-512",
         "ZC-DMC-1280-768",
-        "ZC-DMC-1280-1024"
+        "ZC-DMC-1536-1024",
+        "ZC-DMC-1536-512",
+        "ZC-DMC-1536-768"
       ],
-      "history": [
-        {
-          "version": "ZC-DMC-1.0.0",
-          "archive": "instances/ZC-DMC-1.0.0.zip",
-          "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/ZC-DMC-1.0.2.zip",
-      "runlog_archive_sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99",
-      "runlog_uri": "data/evidence/ZC-DMC-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-DMC-1.0.3.zip",
+      "runlog_archive_sha256": "e4f373799dfc7023fc170f09ba14354848b14648a964febbc850e345e18b006c",
+      "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     },
     {
-      "package": "ZC-EDMC-1.0.1",
-      "archive": "instances/ZC-EDMC-1.0.1.zip",
-      "archive_sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5",
-      "archive_bytes": 10525877,
-      "evidence_path": "ZC-EDMC-1.0.1/evidence/",
+      "package": "ZC-EDMC-1.0.3",
+      "archive": "instances/ZC-EDMC-1.0.3.zip",
+      "archive_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
+      "archive_bytes": 10539333,
+      "evidence_path": "ZC-EDMC-1.0.3/evidence/",
       "instances": [
-        "ZC-EDMC-1536-512",
-        "ZC-EDMC-1536-768",
-        "ZC-EDMC-1536-1024",
+        "ZC-EDMC-1280-1024",
         "ZC-EDMC-1280-512",
         "ZC-EDMC-1280-768",
-        "ZC-EDMC-1280-1024"
+        "ZC-EDMC-1536-1024",
+        "ZC-EDMC-1536-512",
+        "ZC-EDMC-1536-768"
       ],
-      "history": [
-        {
-          "version": "ZC-EDMC-1.0.0",
-          "archive": "instances/ZC-EDMC-1.0.0.zip",
-          "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"
-        }
-      ],
-      "run_log_gap": "No per-run formal log (command/env/timestamp) captured; disclosed in evidence/README.md",
-      "runlog_archive": "instances/ZC-EDMC-1.0.2.zip",
-      "runlog_archive_sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d",
-      "runlog_uri": "data/evidence/ZC-EDMC-1.0.2.json#runlog",
-      "runlog_note": "NEW reproduction run logs (2026-11-29) are bundled in evidence/runlog/ inside the runlog archive. They record command/env/sha256/LD_DEBUG paths/stdout for THIS run; they are not the original publication-time logs."
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-EDMC-1.0.3.zip",
+      "runlog_archive_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
+      "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-29"
     }
   ]
 }

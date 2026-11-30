@@ -32,18 +32,7 @@
     "Neulaser_INSTANCES.md": "bilingual per-instance optimization notes, inside the package"
   },
   "evidence_uri": "data/evidence/Neulaser-1.0.1.json",
-  "history": [
-    {
-      "version": "Neulaser-1.0.0",
-      "archive": "instances/Neulaser-1.0.0.zip",
-      "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"
-    },
-    {
-      "version": "Neulaser-1.0.1",
-      "archive": "instances/Neulaser-1.0.1.zip",
-      "sha256": "fe5285eba6e1d9c8c12ce4d61ecb3bf25e472d804c72c3e52e43e55261c29c7e"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Neulaser-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

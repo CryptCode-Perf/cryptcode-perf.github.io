@@ -3,7 +3,7 @@
   "algorithm": "Garnet",
   "id": "hash-11",
   "digest_bits": 768,
-  "channel": "Garnet-2.0.0 combined CAP (CryptCode_Implementation, AES-NI kernel); formerly standalone 1.0.0",
+  "channel": "Garnet-2.0.6 combined CAP (CryptCode_Implementation, AES-NI kernel); formerly standalone 1.0.0",
   "classification": "hand-written AES-NI implementation released as a versioned package; verified end to end and above the source-site record",
   "candidate_source_sha256": "6cce7c6219792341e8bf31d5ae886ca500277f1f7c0577ba539e84686fb09f24",
   "candidate_origin": "hand-written kernel authored in this workspace from the vendor reference implementation; the vendor Optimized_Implementation was not used as a generation input",
@@ -133,10 +133,10 @@
     "beats_source_record": true
   },
   "delivery": {
-    "zip": "instances/Garnet-2.0.0.zip",
-    "zip_sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b",
+    "zip": "instances/Garnet-2.0.6.zip",
+    "zip_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
     "zip_bytes": 11820341,
-    "package_dir": "Garnet-2.0.0",
+    "package_dir": "Garnet-2.0.6",
     "package_files": 68,
     "layout": [
       "Reference_Implementation/Garnet-768",
@@ -161,7 +161,7 @@
     "TSC ticks/byte is a TSC-derived figure, not hardware core cycles."
   ],
   "notes": [
-    "one algorithm-version package covers the accepted instance; the legacy instances/Garnet-768.zip binary remains in the tree but is no longer referenced by the table",
+    "one algorithm-version package covers the accepted instanceo longer referenced by the table",
     "builds run under WSL gcc 14.2.0 on Linux 6.18 (WSL2), Intel i7-14650HX; MinGW cannot assemble the vendor .S",
     "prebuilt libraries are hash-bound to source and flags; only freshly built libraries were measured"
   ]

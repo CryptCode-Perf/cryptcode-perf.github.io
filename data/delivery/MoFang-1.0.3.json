@@ -50,18 +50,7 @@
     "MoFang_INSTANCES.md": "bilingual per-instance optimization notes, inside the package"
   },
   "evidence_uri": "data/evidence/MoFang-1.0.1.json",
-  "history": [
-    {
-      "version": "MoFang-1.0.0",
-      "archive": "instances/MoFang-1.0.0.zip",
-      "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"
-    },
-    {
-      "version": "MoFang-1.0.1",
-      "archive": "instances/MoFang-1.0.1.zip",
-      "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

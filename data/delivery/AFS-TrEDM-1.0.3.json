@@ -31,18 +31,7 @@
   },
   "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-selected. GM is the three-round eight-size geometric mean for official-vs-selected. See ZIP results for raw data.",
   "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
-  "history": [
-    {
-      "version": "AFS-TrEDM-1.0.0",
-      "archive": "instances/AFS-TrEDM-1.0.0.zip",
-      "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"
-    },
-    {
-      "version": "AFS-TrEDM-1.0.1",
-      "archive": "instances/AFS-TrEDM-1.0.1.zip",
-      "sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

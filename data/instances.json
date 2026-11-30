@@ -20,11 +20,11 @@
    "alg": "AFS-TrEDM",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.0.json"
+   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
+      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
       "audit_closure_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
-      "archive_history": [{"version": "AFS-TrEDM-1.0.0", "zip": "instances/AFS-TrEDM-1.0.0.zip", "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"}, {"version": "AFS-TrEDM-1.0.1", "zip": "instances/AFS-TrEDM-1.0.1.zip", "sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797"}, {"version": "AFS-TrEDM-1.0.2", "zip": "instances/AFS-TrEDM-1.0.2.zip", "sha256": "9406ae7f9f6d6eff623934606071c1d3b8f9a76ad4af948b5576d24d97f2dd66"}],
+      
       "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog"},
   {
    "instance": "AFS-TrEDM-512",
@@ -44,12 +44,12 @@
    "zip": "instances/AFS-TrEDM-1.0.3.zip",
    "mb": 5.88,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.0.json",
+   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.3.json",
    "lineage": "own-history continuation"
   ,
-      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
+      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
       "audit_closure_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
-      "archive_history": [{"version": "AFS-TrEDM-1.0.0", "zip": "instances/AFS-TrEDM-1.0.0.zip", "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"}, {"version": "AFS-TrEDM-1.0.1", "zip": "instances/AFS-TrEDM-1.0.1.zip", "sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797"}, {"version": "AFS-TrEDM-1.0.2", "zip": "instances/AFS-TrEDM-1.0.2.zip", "sha256": "9406ae7f9f6d6eff623934606071c1d3b8f9a76ad4af948b5576d24d97f2dd66"}],
+      
       "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog"},
   {
    "instance": "AFS-TrEDM-768",
@@ -69,11 +69,11 @@
    "zip": "instances/AFS-TrEDM-1.0.3.zip",
    "mb": 5.88,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.0.json"
+   "provenance_uri": "data/delivery/AFS-TrEDM-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
+      "evidence_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
       "audit_closure_uri": "data/evidence/AFS-TrEDM-1.0.3.json",
-      "archive_history": [{"version": "AFS-TrEDM-1.0.0", "zip": "instances/AFS-TrEDM-1.0.0.zip", "sha256": "e55cffd41aa9f92713c01df45d35635e8fc2eecc71f5dbb03f928bd27c2a761d"}, {"version": "AFS-TrEDM-1.0.1", "zip": "instances/AFS-TrEDM-1.0.1.zip", "sha256": "8012405edb742916c04dae0f74dd45e45cb8d3c501e5cd6bd64e1d5cd0ec3797"}, {"version": "AFS-TrEDM-1.0.2", "zip": "instances/AFS-TrEDM-1.0.2.zip", "sha256": "9406ae7f9f6d6eff623934606071c1d3b8f9a76ad4af948b5576d24d97f2dd66"}],
+      
       "runlog_uri": "data/evidence/AFS-TrEDM-1.0.3.json#runlog"},
   {
    "instance": "AXIS-1024",
@@ -93,11 +93,11 @@
    "alg": "AXIS",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AXIS-1.0.0.json"
+   "provenance_uri": "data/delivery/AXIS-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/AXIS-1.0.1.json",
+      "evidence_uri": "data/evidence/AXIS-1.0.3.json",
       "audit_closure_uri": "data/evidence/AXIS-1.0.3.json",
-      "archive_history": [{"version": "AXIS-1.0.0", "zip": "instances/AXIS-1.0.0.zip", "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"}, {"version": "AXIS-1.0.1", "zip": "instances/AXIS-1.0.1.zip", "sha256": "9094750ed70ac7e247660370219cbf5807b362011c412b72dd546e98ef1be0cb"}, {"version": "AXIS-1.0.2", "zip": "instances/AXIS-1.0.2.zip", "sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109"}],
+      
       "runlog_uri": "data/evidence/AXIS-1.0.3.json#runlog"},
   {
    "instance": "AXIS-512",
@@ -117,11 +117,11 @@
    "alg": "AXIS",
    "db": "512",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AXIS-1.0.0.json"
+   "provenance_uri": "data/delivery/AXIS-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/AXIS-1.0.1.json",
+      "evidence_uri": "data/evidence/AXIS-1.0.3.json",
       "audit_closure_uri": "data/evidence/AXIS-1.0.3.json",
-      "archive_history": [{"version": "AXIS-1.0.0", "zip": "instances/AXIS-1.0.0.zip", "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"}, {"version": "AXIS-1.0.1", "zip": "instances/AXIS-1.0.1.zip", "sha256": "9094750ed70ac7e247660370219cbf5807b362011c412b72dd546e98ef1be0cb"}, {"version": "AXIS-1.0.2", "zip": "instances/AXIS-1.0.2.zip", "sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109"}],
+      
       "runlog_uri": "data/evidence/AXIS-1.0.3.json#runlog"},
   {
    "instance": "AXIS-768",
@@ -141,11 +141,11 @@
    "alg": "AXIS",
    "db": "768",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/AXIS-1.0.0.json"
+   "provenance_uri": "data/delivery/AXIS-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/AXIS-1.0.1.json",
+      "evidence_uri": "data/evidence/AXIS-1.0.3.json",
       "audit_closure_uri": "data/evidence/AXIS-1.0.3.json",
-      "archive_history": [{"version": "AXIS-1.0.0", "zip": "instances/AXIS-1.0.0.zip", "sha256": "6a5b9da2596efd96570293d75164eb37306f2ee98841802699c9132d435ff089"}, {"version": "AXIS-1.0.1", "zip": "instances/AXIS-1.0.1.zip", "sha256": "9094750ed70ac7e247660370219cbf5807b362011c412b72dd546e98ef1be0cb"}, {"version": "AXIS-1.0.2", "zip": "instances/AXIS-1.0.2.zip", "sha256": "3bea17d0cd1996510185902bc9e72f8857de7ccf1d1e3251588d482b03e86109"}],
+      
       "runlog_uri": "data/evidence/AXIS-1.0.3.json#runlog"},
   {
    "instance": "C-HASH-1024",
@@ -171,15 +171,14 @@
     "s4": "1.22",
     "gm": "1.20",
     "sha": "71a21553ebdcf9eb",
-    "zip": "instances/C-HASH-1024.zip",
     "mb": 1.86
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/C-HASH-1.0.0.json"
+   "provenance_uri": "data/delivery/C-HASH-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/C-HASH-1.0.1.json",
+      "evidence_uri": "data/evidence/C-HASH-1.0.3.json",
       "audit_closure_uri": "data/evidence/C-HASH-1.0.3.json",
-      "archive_history": [{"version": "C-HASH-1.0.0", "zip": "instances/C-HASH-1.0.0.zip", "sha256": "50ad69b53328e88b5bb7b7150bf6145fcd76afe33aedb82ab1be6858cba5a419"}, {"version": "C-HASH-1.0.1", "zip": "instances/C-HASH-1.0.1.zip", "sha256": "7187eda3c064596d010f7728a75e951d9b0529c7235576ef90902cabec876173"}, {"version": "C-HASH-1.0.2", "zip": "instances/C-HASH-1.0.2.zip", "sha256": "cf4cb4098f612e21546aae217e250b187a2e5746bece06f0b9e69ddbab53349a"}],
+      
       "runlog_uri": "data/evidence/C-HASH-1.0.3.json#runlog"},
   {
    "instance": "C-HASH-512",
@@ -199,11 +198,11 @@
    "alg": "C-HASH",
    "db": "512",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/C-HASH-1.0.0.json"
+   "provenance_uri": "data/delivery/C-HASH-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/C-HASH-1.0.1.json",
+      "evidence_uri": "data/evidence/C-HASH-1.0.3.json",
       "audit_closure_uri": "data/evidence/C-HASH-1.0.3.json",
-      "archive_history": [{"version": "C-HASH-1.0.0", "zip": "instances/C-HASH-1.0.0.zip", "sha256": "50ad69b53328e88b5bb7b7150bf6145fcd76afe33aedb82ab1be6858cba5a419"}, {"version": "C-HASH-1.0.1", "zip": "instances/C-HASH-1.0.1.zip", "sha256": "7187eda3c064596d010f7728a75e951d9b0529c7235576ef90902cabec876173"}, {"version": "C-HASH-1.0.2", "zip": "instances/C-HASH-1.0.2.zip", "sha256": "cf4cb4098f612e21546aae217e250b187a2e5746bece06f0b9e69ddbab53349a"}],
+      
       "runlog_uri": "data/evidence/C-HASH-1.0.3.json#runlog"},
   {
    "instance": "CHAMP-1024",
@@ -223,11 +222,11 @@
    "alg": "CHAMP",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/CHAMP-1.0.0.json"
+   "provenance_uri": "data/delivery/CHAMP-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
+      "evidence_uri": "data/evidence/CHAMP-1.0.3.json",
       "audit_closure_uri": "data/evidence/CHAMP-1.0.3.json",
-      "archive_history": [{"version": "CHAMP-1.0.0", "zip": "instances/CHAMP-1.0.0.zip", "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"}, {"version": "CHAMP-1.0.1", "zip": "instances/CHAMP-1.0.1.zip", "sha256": "44da1116977ac36cac6894bc5c46b6f59f3db016bb1f01f8f9e63c3d0bb045f5"}, {"version": "CHAMP-1.0.2", "zip": "instances/CHAMP-1.0.2.zip", "sha256": "e3ac7cfdbc94b5bf544aad793268043790b57aea5ba47ce97064b2a10f092d99"}],
+      
       "runlog_uri": "data/evidence/CHAMP-1.0.3.json#runlog"},
   {
    "instance": "CHAMP-512",
@@ -247,11 +246,11 @@
    "alg": "CHAMP",
    "db": "512",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/CHAMP-1.0.0.json"
+   "provenance_uri": "data/delivery/CHAMP-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
+      "evidence_uri": "data/evidence/CHAMP-1.0.3.json",
       "audit_closure_uri": "data/evidence/CHAMP-1.0.3.json",
-      "archive_history": [{"version": "CHAMP-1.0.0", "zip": "instances/CHAMP-1.0.0.zip", "sha256": "2151fbb533e9706b217ea796ec96fa0b29f861c90e3177e9ae87af325c3f6a7a"}, {"version": "CHAMP-1.0.1", "zip": "instances/CHAMP-1.0.1.zip", "sha256": "44da1116977ac36cac6894bc5c46b6f59f3db016bb1f01f8f9e63c3d0bb045f5"}, {"version": "CHAMP-1.0.2", "zip": "instances/CHAMP-1.0.2.zip", "sha256": "e3ac7cfdbc94b5bf544aad793268043790b57aea5ba47ce97064b2a10f092d99"}],
+      
       "runlog_uri": "data/evidence/CHAMP-1.0.3.json#runlog"},
   {
    "instance": "Dragon-512",
@@ -273,9 +272,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Dragon-1.0.1.json",
+      "evidence_uri": "data/evidence/Dragon-1.0.3.json",
       "audit_closure_uri": "data/evidence/Dragon-1.0.3.json",
-      "archive_history": [{"version": "Dragon-1.0.0", "zip": "instances/Dragon-1.0.0.zip", "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"}, {"version": "Dragon-1.0.1", "zip": "instances/Dragon-1.0.1.zip", "sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e"}, {"version": "Dragon-1.0.2", "zip": "instances/Dragon-1.0.2.zip", "sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b"}],
+      
       "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog"},
   {
    "instance": "Eijen-512",
@@ -301,15 +300,14 @@
     "s4": "1.06",
     "gm": "1.07",
     "sha": "420eac1809d93022",
-    "zip": "instances/Eijen-512.zip",
     "mb": 1.57
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Eijen-1.0.0.json"
+   "provenance_uri": "data/delivery/Eijen-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+      "evidence_uri": "data/evidence/Eijen-1.0.3.json",
       "audit_closure_uri": "data/evidence/Eijen-1.0.3.json",
-      "archive_history": [{"version": "Eijen-1.0.0", "zip": "instances/Eijen-1.0.0.zip", "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"}, {"version": "Eijen-1.0.1", "zip": "instances/Eijen-1.0.1.zip", "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"}, {"version": "Eijen-1.0.2", "zip": "instances/Eijen-1.0.2.zip", "sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a"}],
+      
       "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog"},
   {
    "instance": "Eijen-256",
@@ -335,15 +333,14 @@
     "s4": "1.10",
     "gm": "1.10",
     "sha": "7c8ea6880b841912",
-    "zip": "instances/Eijen-256.zip",
     "mb": 1.42
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Eijen-1.0.0.json"
+   "provenance_uri": "data/delivery/Eijen-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+      "evidence_uri": "data/evidence/Eijen-1.0.3.json",
       "audit_closure_uri": "data/evidence/Eijen-1.0.3.json",
-      "archive_history": [{"version": "Eijen-1.0.0", "zip": "instances/Eijen-1.0.0.zip", "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"}, {"version": "Eijen-1.0.1", "zip": "instances/Eijen-1.0.1.zip", "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"}, {"version": "Eijen-1.0.2", "zip": "instances/Eijen-1.0.2.zip", "sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a"}],
+      
       "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog"},
   {
    "instance": "Eijen-384",
@@ -369,15 +366,14 @@
     "s4": "1.09",
     "gm": "1.09",
     "sha": "62d8ce251d02379e",
-    "zip": "instances/Eijen-384.zip",
     "mb": 1.5
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Eijen-1.0.0.json"
+   "provenance_uri": "data/delivery/Eijen-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+      "evidence_uri": "data/evidence/Eijen-1.0.3.json",
       "audit_closure_uri": "data/evidence/Eijen-1.0.3.json",
-      "archive_history": [{"version": "Eijen-1.0.0", "zip": "instances/Eijen-1.0.0.zip", "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"}, {"version": "Eijen-1.0.1", "zip": "instances/Eijen-1.0.1.zip", "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"}, {"version": "Eijen-1.0.2", "zip": "instances/Eijen-1.0.2.zip", "sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a"}],
+      
       "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog"},
   {
    "instance": "Eijen-768",
@@ -403,15 +399,14 @@
     "s4": "1.04",
     "gm": "1.06",
     "sha": "103a3f25d75f6ca4",
-    "zip": "instances/Eijen-768.zip",
     "mb": 1.72
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Eijen-1.0.0.json"
+   "provenance_uri": "data/delivery/Eijen-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+      "evidence_uri": "data/evidence/Eijen-1.0.3.json",
       "audit_closure_uri": "data/evidence/Eijen-1.0.3.json",
-      "archive_history": [{"version": "Eijen-1.0.0", "zip": "instances/Eijen-1.0.0.zip", "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"}, {"version": "Eijen-1.0.1", "zip": "instances/Eijen-1.0.1.zip", "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"}, {"version": "Eijen-1.0.2", "zip": "instances/Eijen-1.0.2.zip", "sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a"}],
+      
       "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog"},
   {
    "instance": "Eijen-1024",
@@ -437,15 +432,14 @@
     "s4": "1.08",
     "gm": "1.08",
     "sha": "a3803c644d62fbf4",
-    "zip": "instances/Eijen-1024.zip",
     "mb": 1.87
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Eijen-1.0.0.json"
+   "provenance_uri": "data/delivery/Eijen-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Eijen-1.0.1.json",
+      "evidence_uri": "data/evidence/Eijen-1.0.3.json",
       "audit_closure_uri": "data/evidence/Eijen-1.0.3.json",
-      "archive_history": [{"version": "Eijen-1.0.0", "zip": "instances/Eijen-1.0.0.zip", "sha256": "357df206cee5c7758c4f379e5e72d28b2cc55c35a6de33ccd98eac61c6193bff"}, {"version": "Eijen-1.0.1", "zip": "instances/Eijen-1.0.1.zip", "sha256": "4b0accfe77a97b2243ab01df4352dbefe455f2e6688e34336d00da3dba29d99e"}, {"version": "Eijen-1.0.2", "zip": "instances/Eijen-1.0.2.zip", "sha256": "014b48c174d54e66074128dd4e1e7cabb145f611f3b5fd7816969b66bbce891a"}],
+      
       "runlog_uri": "data/evidence/Eijen-1.0.3.json#runlog"},
   {
    "instance": "Iphe-512",
@@ -471,15 +465,14 @@
     "s4": "1.05",
     "gm": "1.05",
     "sha": "0acaea1a216fba3d",
-    "zip": "instances/Iphe-512.zip",
     "mb": 1.58
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Iphe-1.0.0.json"
+   "provenance_uri": "data/delivery/Iphe-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Iphe-1.0.1.json",
+      "evidence_uri": "data/evidence/Iphe-1.0.3.json",
       "audit_closure_uri": "data/evidence/Iphe-1.0.3.json",
-      "archive_history": [{"version": "Iphe-1.0.0", "zip": "instances/Iphe-1.0.0.zip", "sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5"}, {"version": "Iphe-1.0.1", "zip": "instances/Iphe-1.0.1.zip", "sha256": "e5a59b2ad1397e234ff4ad1d16f2055eae4aa4f98c71edfa476fa9356f3877fb"}, {"version": "Iphe-1.0.2", "zip": "instances/Iphe-1.0.2.zip", "sha256": "b2568e85f77feacc27b9bb8d32de3015c66ae3d655b1cc0a6ea95485deeba7fe"}],
+      
       "runlog_uri": "data/evidence/Iphe-1.0.3.json#runlog"},
   {
    "instance": "Iphe-768",
@@ -499,12 +492,12 @@
    "zip": "instances/Iphe-1.0.3.zip",
    "mb": 5.54,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Iphe-1.0.0.json",
+   "provenance_uri": "data/delivery/Iphe-1.0.3.json",
    "lineage": "fresh"
   ,
-      "evidence_uri": "data/evidence/Iphe-1.0.1.json",
+      "evidence_uri": "data/evidence/Iphe-1.0.3.json",
       "audit_closure_uri": "data/evidence/Iphe-1.0.3.json",
-      "archive_history": [{"version": "Iphe-1.0.0", "zip": "instances/Iphe-1.0.0.zip", "sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5"}, {"version": "Iphe-1.0.1", "zip": "instances/Iphe-1.0.1.zip", "sha256": "e5a59b2ad1397e234ff4ad1d16f2055eae4aa4f98c71edfa476fa9356f3877fb"}, {"version": "Iphe-1.0.2", "zip": "instances/Iphe-1.0.2.zip", "sha256": "b2568e85f77feacc27b9bb8d32de3015c66ae3d655b1cc0a6ea95485deeba7fe"}],
+      
       "runlog_uri": "data/evidence/Iphe-1.0.3.json#runlog"},
   {
    "instance": "Iphe-1024",
@@ -524,12 +517,12 @@
    "zip": "instances/Iphe-1.0.3.zip",
    "mb": 5.54,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Iphe-1.0.0.json",
+   "provenance_uri": "data/delivery/Iphe-1.0.3.json",
    "lineage": "fresh"
   ,
-      "evidence_uri": "data/evidence/Iphe-1.0.1.json",
+      "evidence_uri": "data/evidence/Iphe-1.0.3.json",
       "audit_closure_uri": "data/evidence/Iphe-1.0.3.json",
-      "archive_history": [{"version": "Iphe-1.0.0", "zip": "instances/Iphe-1.0.0.zip", "sha256": "a0383ecc84d103b3805119c6e6b95317d5a889f3a5066f677d3c0e12bee3edb5"}, {"version": "Iphe-1.0.1", "zip": "instances/Iphe-1.0.1.zip", "sha256": "e5a59b2ad1397e234ff4ad1d16f2055eae4aa4f98c71edfa476fa9356f3877fb"}, {"version": "Iphe-1.0.2", "zip": "instances/Iphe-1.0.2.zip", "sha256": "b2568e85f77feacc27b9bb8d32de3015c66ae3d655b1cc0a6ea95485deeba7fe"}],
+      
       "runlog_uri": "data/evidence/Iphe-1.0.3.json#runlog"},
   {
    "instance": "JuziHash-1024",
@@ -549,11 +542,11 @@
    "alg": "JuziHash",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/JuziHash-1.0.0.json"
+   "provenance_uri": "data/delivery/JuziHash-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
+      "evidence_uri": "data/evidence/JuziHash-1.0.3.json",
       "audit_closure_uri": "data/evidence/JuziHash-1.0.3.json",
-      "archive_history": [{"version": "JuziHash-1.0.0", "zip": "instances/JuziHash-1.0.0.zip", "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"}, {"version": "JuziHash-1.0.1", "zip": "instances/JuziHash-1.0.1.zip", "sha256": "4ae2b40ba8a01ef0534599a184d43159fec661f47884184ba0346852a05ed0fc"}, {"version": "JuziHash-1.0.2", "zip": "instances/JuziHash-1.0.2.zip", "sha256": "9085f1faef8cc66b254fe9e0e8275c5774a1ae349f27cf25eec9feeebf8c0488"}],
+      
       "runlog_uri": "data/evidence/JuziHash-1.0.3.json#runlog"},
   {
    "instance": "JuziHash-512",
@@ -579,15 +572,14 @@
     "s4": "1.22",
     "gm": "1.22",
     "sha": "21a72d5ba224b8d9",
-    "zip": "instances/JuziHash-512.zip",
     "mb": 1.56
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/JuziHash-1.0.0.json"
+   "provenance_uri": "data/delivery/JuziHash-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
+      "evidence_uri": "data/evidence/JuziHash-1.0.3.json",
       "audit_closure_uri": "data/evidence/JuziHash-1.0.3.json",
-      "archive_history": [{"version": "JuziHash-1.0.0", "zip": "instances/JuziHash-1.0.0.zip", "sha256": "8839a657c93d8e47e996d04813a377223518fe165ff18c8b595c3da090cb300e"}, {"version": "JuziHash-1.0.1", "zip": "instances/JuziHash-1.0.1.zip", "sha256": "4ae2b40ba8a01ef0534599a184d43159fec661f47884184ba0346852a05ed0fc"}, {"version": "JuziHash-1.0.2", "zip": "instances/JuziHash-1.0.2.zip", "sha256": "9085f1faef8cc66b254fe9e0e8275c5774a1ae349f27cf25eec9feeebf8c0488"}],
+      
       "runlog_uri": "data/evidence/JuziHash-1.0.3.json#runlog"},
   {
    "instance": "Laurus-512",
@@ -609,9 +601,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Laurus-1.0.1.json",
+      "evidence_uri": "data/evidence/Laurus-1.0.3.json",
       "audit_closure_uri": "data/evidence/Laurus-1.0.3.json",
-      "archive_history": [{"version": "Laurus-1.0.0", "zip": "instances/Laurus-1.0.0.zip", "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"}, {"version": "Laurus-1.0.1", "zip": "instances/Laurus-1.0.1.zip", "sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056"}, {"version": "Laurus-1.0.2", "zip": "instances/Laurus-1.0.2.zip", "sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e"}],
+      
       "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog"},
   {
    "instance": "Laurus-768",
@@ -633,9 +625,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Laurus-1.0.1.json",
+      "evidence_uri": "data/evidence/Laurus-1.0.3.json",
       "audit_closure_uri": "data/evidence/Laurus-1.0.3.json",
-      "archive_history": [{"version": "Laurus-1.0.0", "zip": "instances/Laurus-1.0.0.zip", "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"}, {"version": "Laurus-1.0.1", "zip": "instances/Laurus-1.0.1.zip", "sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056"}, {"version": "Laurus-1.0.2", "zip": "instances/Laurus-1.0.2.zip", "sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e"}],
+      
       "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog"},
   {
    "instance": "Laurus-1024",
@@ -657,9 +649,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Laurus-1.0.1.json",
+      "evidence_uri": "data/evidence/Laurus-1.0.3.json",
       "audit_closure_uri": "data/evidence/Laurus-1.0.3.json",
-      "archive_history": [{"version": "Laurus-1.0.0", "zip": "instances/Laurus-1.0.0.zip", "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"}, {"version": "Laurus-1.0.1", "zip": "instances/Laurus-1.0.1.zip", "sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056"}, {"version": "Laurus-1.0.2", "zip": "instances/Laurus-1.0.2.zip", "sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e"}],
+      
       "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog"},
   {
    "instance": "LLH-1024",
@@ -681,9 +673,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/LLH-1.0.1.json",
+      "evidence_uri": "data/evidence/LLH-1.0.3.json",
       "audit_closure_uri": "data/evidence/LLH-1.0.3.json",
-      "archive_history": [{"version": "LLH-1.0.0", "zip": "instances/LLH-1.0.0.zip", "sha256": "b3361e3a1f4817a5e5ec1bf47afee2efbae778db8caaa86fdeb47470068b564f"}, {"version": "LLH-1.0.1", "zip": "instances/LLH-1.0.1.zip", "sha256": "335c98411132d59dc1a1bd3496ad5a637ed05dbdc0283da13d24163cd8df2d6b"}, {"version": "LLH-1.0.2", "zip": "instances/LLH-1.0.2.zip", "sha256": "3dc0ad4229f8a765bd6213141debe126f6d28d4af727e777e81fa063f82af555"}],
+      
       "runlog_uri": "data/evidence/LLH-1.0.3.json#runlog"},
   {
    "instance": "LLH-512",
@@ -705,9 +697,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/LLH-1.0.1.json",
+      "evidence_uri": "data/evidence/LLH-1.0.3.json",
       "audit_closure_uri": "data/evidence/LLH-1.0.3.json",
-      "archive_history": [{"version": "LLH-1.0.0", "zip": "instances/LLH-1.0.0.zip", "sha256": "b3361e3a1f4817a5e5ec1bf47afee2efbae778db8caaa86fdeb47470068b564f"}, {"version": "LLH-1.0.1", "zip": "instances/LLH-1.0.1.zip", "sha256": "335c98411132d59dc1a1bd3496ad5a637ed05dbdc0283da13d24163cd8df2d6b"}, {"version": "LLH-1.0.2", "zip": "instances/LLH-1.0.2.zip", "sha256": "3dc0ad4229f8a765bd6213141debe126f6d28d4af727e777e81fa063f82af555"}],
+      
       "runlog_uri": "data/evidence/LLH-1.0.3.json#runlog"},
   {
    "instance": "MoFang-1024",
@@ -729,9 +721,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MoFang-768",
@@ -753,9 +745,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MoFang-512",
@@ -787,9 +779,9 @@
     "sha": "3b5e5a69703c2758"
    }
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MoFang-256",
@@ -811,9 +803,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MoFang-256-XOF",
@@ -835,9 +827,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MoFang-768-XOF",
@@ -859,9 +851,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/MoFang-1.0.1.json",
+      "evidence_uri": "data/evidence/MoFang-1.0.3.json",
       "audit_closure_uri": "data/evidence/MoFang-1.0.3.json",
-      "archive_history": [{"version": "MoFang-1.0.0", "zip": "instances/MoFang-1.0.0.zip", "sha256": "361aa82f79d63ee06b5c1be38fe5c26e5f8b9ce162685ab4b69ea2492f2a7704"}, {"version": "MoFang-1.0.1", "zip": "instances/MoFang-1.0.1.zip", "sha256": "79b18cfd4b6edda737a38cd51ffb2d955b872bbbb067c6dedb480d46c96aa584"}, {"version": "MoFang-1.0.2", "zip": "instances/MoFang-1.0.2.zip", "sha256": "fb16a0ec59e4b6a2483ed55c0412f16c3a5c8ebc3a309bc6641e8e2fe69bae2f"}],
+      
       "runlog_uri": "data/evidence/MoFang-1.0.3.json#runlog"},
   {
    "instance": "MOZI-384",
@@ -883,9 +875,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-512",
@@ -907,9 +899,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-768",
@@ -931,9 +923,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-1024",
@@ -955,9 +947,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "Neulaser-512",
@@ -979,9 +971,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Neulaser-1.0.1.json",
+      "evidence_uri": "data/evidence/Neulaser-1.0.3.json",
       "audit_closure_uri": "data/evidence/Neulaser-1.0.3.json",
-      "archive_history": [{"version": "Neulaser-1.0.0", "zip": "instances/Neulaser-1.0.0.zip", "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"}, {"version": "Neulaser-1.0.1", "zip": "instances/Neulaser-1.0.1.zip", "sha256": "fe5285eba6e1d9c8c12ce4d61ecb3bf25e472d804c72c3e52e43e55261c29c7e"}, {"version": "Neulaser-1.0.2", "zip": "instances/Neulaser-1.0.2.zip", "sha256": "c6ff9cf01db91b598724962d3c5a9ca7802a23265a472b383035923433af3fdb"}],
+      
       "runlog_uri": "data/evidence/Neulaser-1.0.3.json#runlog"},
   {
    "instance": "Neulaser-768",
@@ -1003,9 +995,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Neulaser-1.0.1.json",
+      "evidence_uri": "data/evidence/Neulaser-1.0.3.json",
       "audit_closure_uri": "data/evidence/Neulaser-1.0.3.json",
-      "archive_history": [{"version": "Neulaser-1.0.0", "zip": "instances/Neulaser-1.0.0.zip", "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"}, {"version": "Neulaser-1.0.1", "zip": "instances/Neulaser-1.0.1.zip", "sha256": "fe5285eba6e1d9c8c12ce4d61ecb3bf25e472d804c72c3e52e43e55261c29c7e"}, {"version": "Neulaser-1.0.2", "zip": "instances/Neulaser-1.0.2.zip", "sha256": "c6ff9cf01db91b598724962d3c5a9ca7802a23265a472b383035923433af3fdb"}],
+      
       "runlog_uri": "data/evidence/Neulaser-1.0.3.json#runlog"},
   {
    "instance": "Neulaser-1024",
@@ -1027,9 +1019,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Neulaser-1.0.1.json",
+      "evidence_uri": "data/evidence/Neulaser-1.0.3.json",
       "audit_closure_uri": "data/evidence/Neulaser-1.0.3.json",
-      "archive_history": [{"version": "Neulaser-1.0.0", "zip": "instances/Neulaser-1.0.0.zip", "sha256": "c2f9dacb875a50abbfa9152d26bd50e8114fb697feddb953a6b54cba3ed4780e"}, {"version": "Neulaser-1.0.1", "zip": "instances/Neulaser-1.0.1.zip", "sha256": "fe5285eba6e1d9c8c12ce4d61ecb3bf25e472d804c72c3e52e43e55261c29c7e"}, {"version": "Neulaser-1.0.2", "zip": "instances/Neulaser-1.0.2.zip", "sha256": "c6ff9cf01db91b598724962d3c5a9ca7802a23265a472b383035923433af3fdb"}],
+      
       "runlog_uri": "data/evidence/Neulaser-1.0.3.json#runlog"},
   {
    "instance": "Pavelor-1024",
@@ -1051,9 +1043,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Pavelor-1.0.1.json",
+      "evidence_uri": "data/evidence/Pavelor-1.0.3.json",
       "audit_closure_uri": "data/evidence/Pavelor-1.0.3.json",
-      "archive_history": [{"version": "Pavelor-1.0.0", "zip": "instances/Pavelor-1.0.0.zip", "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"}, {"version": "Pavelor-1.0.1", "zip": "instances/Pavelor-1.0.1.zip", "sha256": "73f9de415a0edfe91e3111f95143ef68a592e5d1d67b4a939200713c59f531a5"}, {"version": "Pavelor-1.0.2", "zip": "instances/Pavelor-1.0.2.zip", "sha256": "81c30b51d97af14fbcd4fb0ab5f179dec8b9792cf0b2c6875bb9de5899af3225"}],
+      
       "runlog_uri": "data/evidence/Pavelor-1.0.3.json#runlog"},
   {
    "instance": "Pavelor-512",
@@ -1075,9 +1067,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Pavelor-1.0.1.json",
+      "evidence_uri": "data/evidence/Pavelor-1.0.3.json",
       "audit_closure_uri": "data/evidence/Pavelor-1.0.3.json",
-      "archive_history": [{"version": "Pavelor-1.0.0", "zip": "instances/Pavelor-1.0.0.zip", "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"}, {"version": "Pavelor-1.0.1", "zip": "instances/Pavelor-1.0.1.zip", "sha256": "73f9de415a0edfe91e3111f95143ef68a592e5d1d67b4a939200713c59f531a5"}, {"version": "Pavelor-1.0.2", "zip": "instances/Pavelor-1.0.2.zip", "sha256": "81c30b51d97af14fbcd4fb0ab5f179dec8b9792cf0b2c6875bb9de5899af3225"}],
+      
       "runlog_uri": "data/evidence/Pavelor-1.0.3.json#runlog"},
   {
    "instance": "Pavelor-768",
@@ -1099,9 +1091,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Pavelor-1.0.1.json",
+      "evidence_uri": "data/evidence/Pavelor-1.0.3.json",
       "audit_closure_uri": "data/evidence/Pavelor-1.0.3.json",
-      "archive_history": [{"version": "Pavelor-1.0.0", "zip": "instances/Pavelor-1.0.0.zip", "sha256": "88666173ccfe64a8f77d109242905fba2ea8d628e3ac59d8e226be548c6d7a85"}, {"version": "Pavelor-1.0.1", "zip": "instances/Pavelor-1.0.1.zip", "sha256": "73f9de415a0edfe91e3111f95143ef68a592e5d1d67b4a939200713c59f531a5"}, {"version": "Pavelor-1.0.2", "zip": "instances/Pavelor-1.0.2.zip", "sha256": "81c30b51d97af14fbcd4fb0ab5f179dec8b9792cf0b2c6875bb9de5899af3225"}],
+      
       "runlog_uri": "data/evidence/Pavelor-1.0.3.json#runlog"},
   {
    "instance": "QILIN-512",
@@ -1123,9 +1115,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QILIN-1.0.2.json",
+      "evidence_uri": "data/evidence/QILIN-1.0.4.json",
       "audit_closure_uri": "data/evidence/QILIN-1.0.4.json",
-      "archive_history": [{"version": "QILIN-1.0.1", "zip": "instances/QILIN-1.0.1.zip", "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"}, {"version": "QILIN-1.0.2", "zip": "instances/QILIN-1.0.2.zip", "sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578"}, {"version": "QILIN-1.0.3", "zip": "instances/QILIN-1.0.3.zip", "sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4"}],
+      
       "runlog_uri": "data/evidence/QILIN-1.0.4.json#runlog"},
   {
    "instance": "QILIN-768",
@@ -1147,9 +1139,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QILIN-1.0.2.json",
+      "evidence_uri": "data/evidence/QILIN-1.0.4.json",
       "audit_closure_uri": "data/evidence/QILIN-1.0.4.json",
-      "archive_history": [{"version": "QILIN-1.0.1", "zip": "instances/QILIN-1.0.1.zip", "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"}, {"version": "QILIN-1.0.2", "zip": "instances/QILIN-1.0.2.zip", "sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578"}, {"version": "QILIN-1.0.3", "zip": "instances/QILIN-1.0.3.zip", "sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4"}],
+      
       "runlog_uri": "data/evidence/QILIN-1.0.4.json#runlog"},
   {
    "instance": "QILIN-1024",
@@ -1171,9 +1163,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QILIN-1.0.2.json",
+      "evidence_uri": "data/evidence/QILIN-1.0.4.json",
       "audit_closure_uri": "data/evidence/QILIN-1.0.4.json",
-      "archive_history": [{"version": "QILIN-1.0.1", "zip": "instances/QILIN-1.0.1.zip", "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"}, {"version": "QILIN-1.0.2", "zip": "instances/QILIN-1.0.2.zip", "sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578"}, {"version": "QILIN-1.0.3", "zip": "instances/QILIN-1.0.3.zip", "sha256": "94f61eb93644cf28daccc8368e453fd44b6cd177963b9350e9d9a053a54301a4"}],
+      
       "runlog_uri": "data/evidence/QILIN-1.0.4.json#runlog"},
   {
    "instance": "QSH-512",
@@ -1195,9 +1187,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QSH-1.0.1.json",
+      "evidence_uri": "data/evidence/QSH-1.0.3.json",
       "audit_closure_uri": "data/evidence/QSH-1.0.3.json",
-      "archive_history": [{"version": "QSH-1.0.0", "zip": "instances/QSH-1.0.0.zip", "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"}, {"version": "QSH-1.0.1", "zip": "instances/QSH-1.0.1.zip", "sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b"}, {"version": "QSH-1.0.2", "zip": "instances/QSH-1.0.2.zip", "sha256": "162af6a070e278c136b892c6655e27a3de2926b374d8cbd98743f43aaedb83cb"}],
+      
       "runlog_uri": "data/evidence/QSH-1.0.3.json#runlog"},
   {
    "instance": "QSH-768",
@@ -1219,9 +1211,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QSH-1.0.1.json",
+      "evidence_uri": "data/evidence/QSH-1.0.3.json",
       "audit_closure_uri": "data/evidence/QSH-1.0.3.json",
-      "archive_history": [{"version": "QSH-1.0.0", "zip": "instances/QSH-1.0.0.zip", "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"}, {"version": "QSH-1.0.1", "zip": "instances/QSH-1.0.1.zip", "sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b"}, {"version": "QSH-1.0.2", "zip": "instances/QSH-1.0.2.zip", "sha256": "162af6a070e278c136b892c6655e27a3de2926b374d8cbd98743f43aaedb83cb"}],
+      
       "runlog_uri": "data/evidence/QSH-1.0.3.json#runlog"},
   {
    "instance": "QSH-1024",
@@ -1243,9 +1235,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/QSH-1.0.1.json",
+      "evidence_uri": "data/evidence/QSH-1.0.3.json",
       "audit_closure_uri": "data/evidence/QSH-1.0.3.json",
-      "archive_history": [{"version": "QSH-1.0.0", "zip": "instances/QSH-1.0.0.zip", "sha256": "70ff2b760a88ca135e3b6e03089d710da6fd569089a77db83f93db48581d01d3"}, {"version": "QSH-1.0.1", "zip": "instances/QSH-1.0.1.zip", "sha256": "34012029b87c0350d356e167f8446b24b26629608298c12060ecf74676cea30b"}, {"version": "QSH-1.0.2", "zip": "instances/QSH-1.0.2.zip", "sha256": "162af6a070e278c136b892c6655e27a3de2926b374d8cbd98743f43aaedb83cb"}],
+      
       "runlog_uri": "data/evidence/QSH-1.0.3.json#runlog"},
   {
    "instance": "TaiChi-512",
@@ -1267,9 +1259,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/TaiChi-1.0.1.json",
+      "evidence_uri": "data/evidence/TaiChi-1.0.3.json",
       "audit_closure_uri": "data/evidence/TaiChi-1.0.3.json",
-      "archive_history": [{"version": "TaiChi-1.0.0", "zip": "instances/TaiChi-1.0.0.zip", "sha256": "cabdd2a6a10c7f81b04929652d7e41621348510a0231ad8dbbd746b7b6c74fbe"}, {"version": "TaiChi-1.0.1", "zip": "instances/TaiChi-1.0.1.zip", "sha256": "67c796c08757c1cd1c6a5e6cf9c3e1e56a0215d6beb1b5492b4388f3f5d9ac5f"}, {"version": "TaiChi-1.0.2", "zip": "instances/TaiChi-1.0.2.zip", "sha256": "ea70e248c79e12671412907cdb85644d89a99e6a62717a87d9a30fbde59a3028"}],
+      
       "runlog_uri": "data/evidence/TaiChi-1.0.3.json#runlog"},
   {
    "instance": "TaiChi-1024",
@@ -1291,9 +1283,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/TaiChi-1.0.1.json",
+      "evidence_uri": "data/evidence/TaiChi-1.0.3.json",
       "audit_closure_uri": "data/evidence/TaiChi-1.0.3.json",
-      "archive_history": [{"version": "TaiChi-1.0.0", "zip": "instances/TaiChi-1.0.0.zip", "sha256": "cabdd2a6a10c7f81b04929652d7e41621348510a0231ad8dbbd746b7b6c74fbe"}, {"version": "TaiChi-1.0.1", "zip": "instances/TaiChi-1.0.1.zip", "sha256": "67c796c08757c1cd1c6a5e6cf9c3e1e56a0215d6beb1b5492b4388f3f5d9ac5f"}, {"version": "TaiChi-1.0.2", "zip": "instances/TaiChi-1.0.2.zip", "sha256": "ea70e248c79e12671412907cdb85644d89a99e6a62717a87d9a30fbde59a3028"}],
+      
       "runlog_uri": "data/evidence/TaiChi-1.0.3.json#runlog"},
   {
    "instance": "TaiChi-768",
@@ -1315,9 +1307,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/TaiChi-1.0.1.json",
+      "evidence_uri": "data/evidence/TaiChi-1.0.3.json",
       "audit_closure_uri": "data/evidence/TaiChi-1.0.3.json",
-      "archive_history": [{"version": "TaiChi-1.0.0", "zip": "instances/TaiChi-1.0.0.zip", "sha256": "cabdd2a6a10c7f81b04929652d7e41621348510a0231ad8dbbd746b7b6c74fbe"}, {"version": "TaiChi-1.0.1", "zip": "instances/TaiChi-1.0.1.zip", "sha256": "67c796c08757c1cd1c6a5e6cf9c3e1e56a0215d6beb1b5492b4388f3f5d9ac5f"}, {"version": "TaiChi-1.0.2", "zip": "instances/TaiChi-1.0.2.zip", "sha256": "ea70e248c79e12671412907cdb85644d89a99e6a62717a87d9a30fbde59a3028"}],
+      
       "runlog_uri": "data/evidence/TaiChi-1.0.3.json#runlog"},
   {
    "instance": "Vedak-1024",
@@ -1339,9 +1331,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Vedak-1.0.1.json",
+      "evidence_uri": "data/evidence/Vedak-1.0.3.json",
       "audit_closure_uri": "data/evidence/Vedak-1.0.3.json",
-      "archive_history": [{"version": "Vedak-1.0.0", "zip": "instances/Vedak-1.0.0.zip", "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"}, {"version": "Vedak-1.0.1", "zip": "instances/Vedak-1.0.1.zip", "sha256": "dd3b4c6e2aecea65a4084925fac1a4c73c1548d45082c2d601b9f857feb7c2ae"}, {"version": "Vedak-1.0.2", "zip": "instances/Vedak-1.0.2.zip", "sha256": "ad0c95edc827d91b63d76f0b23569a058d8307d8492248a6b325f105a4e5d01f"}],
+      
       "runlog_uri": "data/evidence/Vedak-1.0.3.json#runlog"},
   {
    "instance": "Vedak-768",
@@ -1368,17 +1360,16 @@
     "s4": "1.09",
     "gm": "1.10",
     "sha": "b6be104e76805ba2",
-    "zip": "instances/Vedak-768.zip",
     "mb": 1.73
    },
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "generation_label": "REF+KAT-only",
-   "provenance_uri": "data/cap/Vedak-768.json",
+   "provenance_uri": "data/delivery/Vedak-1.0.3.json",
    "cap_batch": "20261125-01"
   ,
-      "evidence_uri": "data/evidence/Vedak-1.0.1.json",
+      "evidence_uri": "data/evidence/Vedak-1.0.3.json",
       "audit_closure_uri": "data/evidence/Vedak-1.0.3.json",
-      "archive_history": [{"version": "Vedak-1.0.0", "zip": "instances/Vedak-1.0.0.zip", "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"}, {"version": "Vedak-1.0.1", "zip": "instances/Vedak-1.0.1.zip", "sha256": "dd3b4c6e2aecea65a4084925fac1a4c73c1548d45082c2d601b9f857feb7c2ae"}, {"version": "Vedak-1.0.2", "zip": "instances/Vedak-1.0.2.zip", "sha256": "ad0c95edc827d91b63d76f0b23569a058d8307d8492248a6b325f105a4e5d01f"}],
+      
       "runlog_uri": "data/evidence/Vedak-1.0.3.json#runlog"},
   {
    "instance": "Vedak-512",
@@ -1400,9 +1391,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/Vedak-1.0.1.json",
+      "evidence_uri": "data/evidence/Vedak-1.0.3.json",
       "audit_closure_uri": "data/evidence/Vedak-1.0.3.json",
-      "archive_history": [{"version": "Vedak-1.0.0", "zip": "instances/Vedak-1.0.0.zip", "sha256": "22d2478d65ea761cb2daaeb66a722792526e6dba7f4d3097e3c30d00d08d6046"}, {"version": "Vedak-1.0.1", "zip": "instances/Vedak-1.0.1.zip", "sha256": "dd3b4c6e2aecea65a4084925fac1a4c73c1548d45082c2d601b9f857feb7c2ae"}, {"version": "Vedak-1.0.2", "zip": "instances/Vedak-1.0.2.zip", "sha256": "ad0c95edc827d91b63d76f0b23569a058d8307d8492248a6b325f105a4e5d01f"}],
+      
       "runlog_uri": "data/evidence/Vedak-1.0.3.json#runlog"},
   {
    "instance": "XRH-2-768",
@@ -1424,9 +1415,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/XRH-2-1.0.1.json",
+      "evidence_uri": "data/evidence/XRH-2-1.0.3.json",
       "audit_closure_uri": "data/evidence/XRH-2-1.0.3.json",
-      "archive_history": [{"version": "XRH-2-1.0.0", "zip": "instances/XRH-2-1.0.0.zip", "sha256": "0322479d30c131e974991f485015ab1a09ad101221fac6a8e0321b6f492f8b2d"}, {"version": "XRH-2-1.0.1", "zip": "instances/XRH-2-1.0.1.zip", "sha256": "28c711e6f95280f56e90614e74b9430a99a2563489928919650fb54fbe02a975"}, {"version": "XRH-2-1.0.2", "zip": "instances/XRH-2-1.0.2.zip", "sha256": "2f8c8657aa4bd015ec597f1856536701da22ccca854a87a9d0046af1b8b2f9eb"}],
+      
       "runlog_uri": "data/evidence/XRH-2-1.0.3.json#runlog"},
   {
    "instance": "XRH-2-1024",
@@ -1448,9 +1439,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/XRH-2-1.0.1.json",
+      "evidence_uri": "data/evidence/XRH-2-1.0.3.json",
       "audit_closure_uri": "data/evidence/XRH-2-1.0.3.json",
-      "archive_history": [{"version": "XRH-2-1.0.0", "zip": "instances/XRH-2-1.0.0.zip", "sha256": "0322479d30c131e974991f485015ab1a09ad101221fac6a8e0321b6f492f8b2d"}, {"version": "XRH-2-1.0.1", "zip": "instances/XRH-2-1.0.1.zip", "sha256": "28c711e6f95280f56e90614e74b9430a99a2563489928919650fb54fbe02a975"}, {"version": "XRH-2-1.0.2", "zip": "instances/XRH-2-1.0.2.zip", "sha256": "2f8c8657aa4bd015ec597f1856536701da22ccca854a87a9d0046af1b8b2f9eb"}],
+      
       "runlog_uri": "data/evidence/XRH-2-1.0.3.json#runlog"},
   {
    "instance": "Garnet-768",
@@ -1480,13 +1471,12 @@
     "s4": "1.16",
     "gm": "1.15",
     "sha": "54aab183816ca3b8",
-    "zip": "instances/Garnet-768.zip",
     "mb": 1.72
    }
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-512",
@@ -1506,11 +1496,11 @@
    "alg": "Garnet",
    "db": 512,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-512-Cap512",
@@ -1530,11 +1520,11 @@
    "alg": "Garnet",
    "db": 512,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-512-Cap640",
@@ -1554,11 +1544,11 @@
    "alg": "Garnet",
    "db": 512,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-512-Cap768",
@@ -1578,11 +1568,11 @@
    "alg": "Garnet",
    "db": 512,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-512-Cap896",
@@ -1602,11 +1592,11 @@
    "alg": "Garnet",
    "db": 512,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "Garnet-1024",
@@ -1626,11 +1616,11 @@
    "alg": "Garnet",
    "db": 1024,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Garnet-2.0.0.json"
+   "provenance_uri": "data/delivery/Garnet-2.0.6.json"
   ,
-      "evidence_uri": "data/evidence/Garnet-2.0.1.json",
+      "evidence_uri": "data/evidence/Garnet-2.0.6.json",
       "audit_closure_uri": "data/evidence/Garnet-2.0.6.json",
-      "archive_history": [{"version": "Garnet-2.0.0", "zip": "instances/Garnet-2.0.0.zip", "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"}, {"version": "Garnet-2.0.1", "zip": "instances/Garnet-2.0.1.zip", "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"}, {"version": "Garnet-2.0.2", "zip": "instances/Garnet-2.0.2.zip", "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"}, {"version": "Garnet-2.0.3", "zip": "instances/Garnet-2.0.3.zip", "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"}, {"version": "Garnet-2.0.4", "zip": "instances/Garnet-2.0.4.zip", "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"}, {"version": "Garnet-2.0.5", "zip": "instances/Garnet-2.0.5.zip", "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"}],
+      
       "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog"},
   {
    "instance": "ZC-DMC-1536-512",
@@ -1652,9 +1642,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DMC-1536-768",
@@ -1676,9 +1666,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DMC-1536-1024",
@@ -1700,9 +1690,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DMC-1280-512",
@@ -1724,9 +1714,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DMC-1280-768",
@@ -1748,9 +1738,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DMC-1280-1024",
@@ -1772,9 +1762,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-DMC-1.0.0", "zip": "instances/ZC-DMC-1.0.0.zip", "sha256": "2f289c7c6ba47b876afd1c5dce5215817baee877fe9df926ce9fdb233c72f88d"}, {"version": "ZC-DMC-1.0.1", "zip": "instances/ZC-DMC-1.0.1.zip", "sha256": "2456c9a95b9f2e2007dc824094089a804d1a9afb3078656e246baa8e96a3f658"}, {"version": "ZC-DMC-1.0.2", "zip": "instances/ZC-DMC-1.0.2.zip", "sha256": "dd690f4c5f7f54ef61c46daf54e765fe0658d573dde07a98c60a6d47e508da99"}],
+      
       "runlog_uri": "data/evidence/ZC-DMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1536-512",
@@ -1796,9 +1786,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1536-768",
@@ -1820,9 +1810,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1536-1024",
@@ -1844,9 +1834,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1280-512",
@@ -1868,9 +1858,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1280-768",
@@ -1892,9 +1882,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-EDMC-1280-1024",
@@ -1916,9 +1906,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-EDMC-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-EDMC-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-EDMC-1.0.3.json",
-      "archive_history": [{"version": "ZC-EDMC-1.0.0", "zip": "instances/ZC-EDMC-1.0.0.zip", "sha256": "f86baabefd5fa3008db17e46565a8fd2e8142c01277e0fa13797dc6424175d6a"}, {"version": "ZC-EDMC-1.0.1", "zip": "instances/ZC-EDMC-1.0.1.zip", "sha256": "b1ec1b7e59f5253a159c015704dea830973e8612d202a500c6b556543f8a78b5"}, {"version": "ZC-EDMC-1.0.2", "zip": "instances/ZC-EDMC-1.0.2.zip", "sha256": "34c9ce16462b3d129715e251b1e650c0d1bbc8336775a2fecd416277b1c0682d"}],
+      
       "runlog_uri": "data/evidence/ZC-EDMC-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1536-512",
@@ -1940,9 +1930,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1536-768",
@@ -1964,9 +1954,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1536-1024",
@@ -1988,9 +1978,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1280-512",
@@ -2012,9 +2002,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1280-768",
@@ -2036,9 +2026,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "ZC-DM-1280-1024",
@@ -2060,9 +2050,9 @@
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
    "audit_n": 4
   ,
-      "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+      "evidence_uri": "data/evidence/ZC-DM-1.0.3.json",
       "audit_closure_uri": "data/evidence/ZC-DM-1.0.3.json",
-      "archive_history": [{"version": "ZC-DM-1.0.0", "zip": "instances/ZC-DM-1.0.0.zip", "sha256": "50d2e959a6fd03a8b2cdaf07b282b5ce89ac3d5b8526604fad6787febfa58a83"}, {"version": "ZC-DM-1.0.1", "zip": "instances/ZC-DM-1.0.1.zip", "sha256": "9622a06d8fa7991f9a71dbad9c8bdeaebb80aa49e1bf49ae98a0fc69d7f2dd74"}, {"version": "ZC-DM-1.0.2", "zip": "instances/ZC-DM-1.0.2.zip", "sha256": "8c2de33c85ecd91d8270625973fd4d335295b2dc49b7bdf92a53df8accad0f7b"}],
+      
       "runlog_uri": "data/evidence/ZC-DM-1.0.3.json#runlog"},
   {
    "instance": "Wish1024",
@@ -2082,11 +2072,11 @@
    "alg": "Wish",
    "db": 1024,
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Wish-1.0.0.json"
+   "provenance_uri": "data/delivery/Wish-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Wish-1.0.1.json",
+      "evidence_uri": "data/evidence/Wish-1.0.3.json",
       "audit_closure_uri": "data/evidence/Wish-1.0.3.json",
-      "archive_history": [{"version": "Wish-1.0.0", "zip": "instances/Wish-1.0.0.zip", "sha256": "400e0b9e53152c63b0fb482729b26668819ae2d829a44227ef274e4c65adaf9b"}, {"version": "Wish-1.0.1", "zip": "instances/Wish-1.0.1.zip", "sha256": "78dafc6a1970db0f075259602a3b92aabf623db4de7399915257fbc9a522054c"}, {"version": "Wish-1.0.2", "zip": "instances/Wish-1.0.2.zip", "sha256": "f0af9b0fa610063b1fb38c852730b24e2c3f8a2cb15b82a2d06452ee14797760"}],
+      
       "runlog_uri": "data/evidence/Wish-1.0.3.json#runlog"},
   {
    "instance": "Wish512",
@@ -2106,11 +2096,11 @@
    "alg": "Wish",
    "db": "512",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Wish-1.0.0.json"
+   "provenance_uri": "data/delivery/Wish-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Wish-1.0.1.json",
+      "evidence_uri": "data/evidence/Wish-1.0.3.json",
       "audit_closure_uri": "data/evidence/Wish-1.0.3.json",
-      "archive_history": [{"version": "Wish-1.0.0", "zip": "instances/Wish-1.0.0.zip", "sha256": "400e0b9e53152c63b0fb482729b26668819ae2d829a44227ef274e4c65adaf9b"}, {"version": "Wish-1.0.1", "zip": "instances/Wish-1.0.1.zip", "sha256": "78dafc6a1970db0f075259602a3b92aabf623db4de7399915257fbc9a522054c"}, {"version": "Wish-1.0.2", "zip": "instances/Wish-1.0.2.zip", "sha256": "f0af9b0fa610063b1fb38c852730b24e2c3f8a2cb15b82a2d06452ee14797760"}],
+      
       "runlog_uri": "data/evidence/Wish-1.0.3.json#runlog"},
   {
    "instance": "Laurus-XOF",
@@ -2130,11 +2120,11 @@
    "alg": "Laurus",
    "db": "2048",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Laurus-1.0.0.json"
+   "provenance_uri": "data/delivery/Laurus-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Laurus-1.0.1.json",
+      "evidence_uri": "data/evidence/Laurus-1.0.3.json",
       "audit_closure_uri": "data/evidence/Laurus-1.0.3.json",
-      "archive_history": [{"version": "Laurus-1.0.0", "zip": "instances/Laurus-1.0.0.zip", "sha256": "d55fff1491f07b09b677b2b99d976ab3d640893554c45d509ceb6f119b6c9f02"}, {"version": "Laurus-1.0.1", "zip": "instances/Laurus-1.0.1.zip", "sha256": "70c77e9869a5035231d36c03a161af9e24b9c682a0d421e031937fd760459056"}, {"version": "Laurus-1.0.2", "zip": "instances/Laurus-1.0.2.zip", "sha256": "efc8031e5811e60a296e444a8d53e27ec84b72da547b66f7ef2a22f205fa0c8e"}],
+      
       "runlog_uri": "data/evidence/Laurus-1.0.3.json#runlog"},
   {
    "instance": "MOZI-384-XOF-256",
@@ -2155,11 +2145,11 @@
    "alg": "MOZI",
    "db": "256",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-384-XOF-1024",
@@ -2180,11 +2170,11 @@
    "alg": "MOZI",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-384-XOF-2048",
@@ -2205,11 +2195,11 @@
    "alg": "MOZI",
    "db": "2048",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-512-XOF-256",
@@ -2230,11 +2220,11 @@
    "alg": "MOZI",
    "db": "256",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-512-XOF-1024",
@@ -2255,11 +2245,11 @@
    "alg": "MOZI",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MOZI-512-XOF-2048",
@@ -2280,11 +2270,11 @@
    "alg": "MOZI",
    "db": "2048",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MOZI-1.0.0.json"
+   "provenance_uri": "data/delivery/Mozi-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Mozi-1.0.1.json",
+      "evidence_uri": "data/evidence/Mozi-1.0.3.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.3.json",
-      "archive_history": [{"version": "Mozi-1.0.0", "zip": "instances/Mozi-1.0.0.zip", "sha256": "7e8e63c0aef4a6799d23a551faeab79cf59c97fe21396c48de23797f605f4e62"}, {"version": "Mozi-1.0.1", "zip": "instances/Mozi-1.0.1.zip", "sha256": "1c5c661c570306f1802572ebdf8f44bb8f107791209cc652e9b75995794a34e6"}, {"version": "Mozi-1.0.2", "zip": "instances/Mozi-1.0.2.zip", "sha256": "4c883861a439e11b9845d230465f367246e540f4e47111fcb9ca228f3e1a90f4"}],
+      
       "runlog_uri": "data/evidence/Mozi-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-384-XOF-256",
@@ -2305,11 +2295,11 @@
    "alg": "MEGASCON",
    "db": "256",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-384-XOF-1024",
@@ -2330,11 +2320,11 @@
    "alg": "MEGASCON",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-384-XOF-2048",
@@ -2355,11 +2345,11 @@
    "alg": "MEGASCON",
    "db": "2048",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-512-XOF-256",
@@ -2380,11 +2370,11 @@
    "alg": "MEGASCON",
    "db": "256",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-512-XOF-1024",
@@ -2405,11 +2395,11 @@
    "alg": "MEGASCON",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "MEGASCON-512-XOF-2048",
@@ -2430,11 +2420,11 @@
    "alg": "MEGASCON",
    "db": "2048",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/MEGASCON-1.0.0.json"
+   "provenance_uri": "data/delivery/MEGASCON-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
+      "evidence_uri": "data/evidence/MEGASCON-1.0.3.json",
       "audit_closure_uri": "data/evidence/MEGASCON-1.0.3.json",
-      "archive_history": [{"version": "MEGASCON-1.0.0", "zip": "instances/MEGASCON-1.0.0.zip", "sha256": "59ec352128d1261049a1f744806245a1792ce5cb2298fb5ace9e8f3012eaa757"}, {"version": "MEGASCON-1.0.1", "zip": "instances/MEGASCON-1.0.1.zip", "sha256": "95088d20d4b9822451fb5a0a901fb55764e8fc5babe7d0489abd43d4020734eb"}, {"version": "MEGASCON-1.0.2", "zip": "instances/MEGASCON-1.0.2.zip", "sha256": "218e5b6b359c4a5527785612038b717601ced67512f69daa3715098e6a8879ad"}],
+      
       "runlog_uri": "data/evidence/MEGASCON-1.0.3.json#runlog"},
   {
    "instance": "Dragon-XOF-256",
@@ -2455,11 +2445,11 @@
    "alg": "Dragon",
    "db": "1280",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Dragon-1.0.0.json"
+   "provenance_uri": "data/delivery/Dragon-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Dragon-1.0.1.json",
+      "evidence_uri": "data/evidence/Dragon-1.0.3.json",
       "audit_closure_uri": "data/evidence/Dragon-1.0.3.json",
-      "archive_history": [{"version": "Dragon-1.0.0", "zip": "instances/Dragon-1.0.0.zip", "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"}, {"version": "Dragon-1.0.1", "zip": "instances/Dragon-1.0.1.zip", "sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e"}, {"version": "Dragon-1.0.2", "zip": "instances/Dragon-1.0.2.zip", "sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b"}],
+      
       "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog"},
   {
    "instance": "Dragon-XOF-384",
@@ -2480,11 +2470,11 @@
    "alg": "Dragon",
    "db": "1152",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Dragon-1.0.0.json"
+   "provenance_uri": "data/delivery/Dragon-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Dragon-1.0.1.json",
+      "evidence_uri": "data/evidence/Dragon-1.0.3.json",
       "audit_closure_uri": "data/evidence/Dragon-1.0.3.json",
-      "archive_history": [{"version": "Dragon-1.0.0", "zip": "instances/Dragon-1.0.0.zip", "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"}, {"version": "Dragon-1.0.1", "zip": "instances/Dragon-1.0.1.zip", "sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e"}, {"version": "Dragon-1.0.2", "zip": "instances/Dragon-1.0.2.zip", "sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b"}],
+      
       "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog"},
   {
    "instance": "Dragon-XOF-512",
@@ -2505,11 +2495,11 @@
    "alg": "Dragon",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Dragon-1.0.0.json"
+   "provenance_uri": "data/delivery/Dragon-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Dragon-1.0.1.json",
+      "evidence_uri": "data/evidence/Dragon-1.0.3.json",
       "audit_closure_uri": "data/evidence/Dragon-1.0.3.json",
-      "archive_history": [{"version": "Dragon-1.0.0", "zip": "instances/Dragon-1.0.0.zip", "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"}, {"version": "Dragon-1.0.1", "zip": "instances/Dragon-1.0.1.zip", "sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e"}, {"version": "Dragon-1.0.2", "zip": "instances/Dragon-1.0.2.zip", "sha256": "882d1ec9d04c6e2a3da6eef331cfcb6ca652dab0a8ef13480f8301f575f5089b"}],
+      
       "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog"},
   {
    "instance": "Thunder-XOF-256",
@@ -2530,11 +2520,11 @@
    "alg": "Thunder",
    "db": "1280",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Thunder-1.0.0.json"
+   "provenance_uri": "data/delivery/Thunder-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Thunder-1.0.1.json",
+      "evidence_uri": "data/evidence/Thunder-1.0.3.json",
       "audit_closure_uri": "data/evidence/Thunder-1.0.3.json",
-      "archive_history": [{"version": "Thunder-1.0.0", "zip": "instances/Thunder-1.0.0.zip", "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"}, {"version": "Thunder-1.0.1", "zip": "instances/Thunder-1.0.1.zip", "sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276"}, {"version": "Thunder-1.0.2", "zip": "instances/Thunder-1.0.2.zip", "sha256": "0e17cb44a86d719c3e4702884b6a9571d19aee42c30edb057854863a73b3fe6c"}],
+      
       "runlog_uri": "data/evidence/Thunder-1.0.3.json#runlog"},
   {
    "instance": "Thunder-XOF-384",
@@ -2555,11 +2545,11 @@
    "alg": "Thunder",
    "db": "1152",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Thunder-1.0.0.json"
+   "provenance_uri": "data/delivery/Thunder-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Thunder-1.0.1.json",
+      "evidence_uri": "data/evidence/Thunder-1.0.3.json",
       "audit_closure_uri": "data/evidence/Thunder-1.0.3.json",
-      "archive_history": [{"version": "Thunder-1.0.0", "zip": "instances/Thunder-1.0.0.zip", "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"}, {"version": "Thunder-1.0.1", "zip": "instances/Thunder-1.0.1.zip", "sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276"}, {"version": "Thunder-1.0.2", "zip": "instances/Thunder-1.0.2.zip", "sha256": "0e17cb44a86d719c3e4702884b6a9571d19aee42c30edb057854863a73b3fe6c"}],
+      
       "runlog_uri": "data/evidence/Thunder-1.0.3.json#runlog"},
   {
    "instance": "Thunder-XOF-512",
@@ -2580,11 +2570,11 @@
    "alg": "Thunder",
    "db": "1024",
    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
-   "provenance_uri": "data/delivery/Thunder-1.0.0.json"
+   "provenance_uri": "data/delivery/Thunder-1.0.3.json"
   ,
-      "evidence_uri": "data/evidence/Thunder-1.0.1.json",
+      "evidence_uri": "data/evidence/Thunder-1.0.3.json",
       "audit_closure_uri": "data/evidence/Thunder-1.0.3.json",
-      "archive_history": [{"version": "Thunder-1.0.0", "zip": "instances/Thunder-1.0.0.zip", "sha256": "3ce49341184f90af631ff6bff897d61cec38fa3db9f6403001c9366588dccbb6"}, {"version": "Thunder-1.0.1", "zip": "instances/Thunder-1.0.1.zip", "sha256": "49e3ebb6105f24e9b25dd087defefd8f814fa32568750b5b855df5632e4c7276"}, {"version": "Thunder-1.0.2", "zip": "instances/Thunder-1.0.2.zip", "sha256": "0e17cb44a86d719c3e4702884b6a9571d19aee42c30edb057854863a73b3fe6c"}],
+      
       "runlog_uri": "data/evidence/Thunder-1.0.3.json#runlog"}
  ]
 }

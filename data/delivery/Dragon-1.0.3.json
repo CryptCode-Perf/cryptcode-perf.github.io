@@ -53,18 +53,7 @@
   "gm_rows": [],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/Dragon-1.0.1.json",
-  "history": [
-    {
-      "version": "Dragon-1.0.0",
-      "archive": "instances/Dragon-1.0.0.zip",
-      "sha256": "bcf6faf8a53e50eb6c768d230869539b535c4a6ec190bdb9afd886fa01d3365f"
-    },
-    {
-      "version": "Dragon-1.0.1",
-      "archive": "instances/Dragon-1.0.1.zip",
-      "sha256": "200e7691584ee5189ac279bf5608d829acca6a5e5ae26f191e3a9e1a25c7d37e"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Dragon-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

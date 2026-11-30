@@ -37,18 +37,7 @@
   "gm_rows": [],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/XRH-2-1.0.1.json",
-  "history": [
-    {
-      "version": "XRH-2-1.0.0",
-      "archive": "instances/XRH-2-1.0.0.zip",
-      "sha256": "0322479d30c131e974991f485015ab1a09ad101221fac6a8e0321b6f492f8b2d"
-    },
-    {
-      "version": "XRH-2-1.0.1",
-      "archive": "instances/XRH-2-1.0.1.zip",
-      "sha256": "28c711e6f95280f56e90614e74b9430a99a2563489928919650fb54fbe02a975"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/XRH-2-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }

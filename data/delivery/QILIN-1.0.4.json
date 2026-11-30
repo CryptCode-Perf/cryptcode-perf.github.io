@@ -49,18 +49,7 @@
   ],
   "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
   "evidence_uri": "data/evidence/QILIN-1.0.2.json",
-  "history": [
-    {
-      "version": "QILIN-1.0.1",
-      "archive": "instances/QILIN-1.0.1.zip",
-      "sha256": "142d71f1b987f07254ca8dc185d9b109c819ff5370b4ced0aa5362eeb7bee411"
-    },
-    {
-      "version": "QILIN-1.0.2",
-      "archive": "instances/QILIN-1.0.2.zip",
-      "sha256": "72fadaa9ad3f78a7cbd923bfd9b9cbc3724e4bdd8a43e6ac6f94443a311da578"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/QILIN-1.0.4.json#runlog",
   "audit_closure": "2026-11-29"
 }

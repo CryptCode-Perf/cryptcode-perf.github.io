@@ -73,38 +73,7 @@
     "Garnet-768": 3.93
   },
   "evidence_uri": "data/evidence/Garnet-2.0.6.json",
-  "history": [
-    {
-      "version": "Garnet-2.0.0",
-      "archive": "instances/Garnet-2.0.0.zip",
-      "sha256": "447fd4f5b032aa270fd2dd0953365a4bab44aad1f86bce2e4a98fa2f9270638b"
-    },
-    {
-      "version": "Garnet-2.0.1",
-      "archive": "instances/Garnet-2.0.1.zip",
-      "sha256": "e6ed3cfc857c986a3e9283dc6ba18b6f72846566fce12e4204dd970ebdf7aa4e"
-    },
-    {
-      "version": "Garnet-2.0.2",
-      "archive": "instances/Garnet-2.0.2.zip",
-      "sha256": "f4f74778c0dbfd36e0a58b875eb46ab555bbcaca77b08625f3173adb35cef2c4"
-    },
-    {
-      "version": "Garnet-2.0.3",
-      "archive": "instances/Garnet-2.0.3.zip",
-      "sha256": "46a947c7e43dbf9780f8f9303b7cab78b17873a935a80a719bc00a0bc9d08599"
-    },
-    {
-      "version": "Garnet-2.0.4",
-      "archive": "instances/Garnet-2.0.4.zip",
-      "sha256": "b9929022d9df3adaed8a00777f57b138e1fd1c470d6522472665633d05378913"
-    },
-    {
-      "version": "Garnet-2.0.5",
-      "archive": "instances/Garnet-2.0.5.zip",
-      "sha256": "acc914bb98ca8b575ebf287f6a32cfd959251d63ca971e1eb69cc2a72bd394bd"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Garnet-2.0.6.json#runlog",
   "audit_closure": "2026-11-29"
 }

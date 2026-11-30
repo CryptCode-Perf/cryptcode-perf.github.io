@@ -29,18 +29,7 @@
     "isa": "未含超出 AVX2 的指令（AES-NI 属官方 recipe 自带，已在 README 声明为例外）"
   },
   "evidence_uri": "data/evidence/Wish-1.0.1.json",
-  "history": [
-    {
-      "version": "Wish-1.0.0",
-      "archive": "instances/Wish-1.0.0.zip",
-      "sha256": "400e0b9e53152c63b0fb482729b26668819ae2d829a44227ef274e4c65adaf9b"
-    },
-    {
-      "version": "Wish-1.0.1",
-      "archive": "instances/Wish-1.0.1.zip",
-      "sha256": "78dafc6a1970db0f075259602a3b92aabf623db4de7399915257fbc9a522054c"
-    }
-  ],
+  
   "runlog_uri": "data/evidence/Wish-1.0.3.json#runlog",
   "audit_closure": "2026-11-29"
 }
