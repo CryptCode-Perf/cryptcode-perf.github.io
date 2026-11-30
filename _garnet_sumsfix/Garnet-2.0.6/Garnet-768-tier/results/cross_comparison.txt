@@ -1,4 +1,0 @@
-# cross-implementation digest comparison over one shared input matrix
-cases: 103
-reference_vs_official: identical
-reference_vs_cryptcode: identical
