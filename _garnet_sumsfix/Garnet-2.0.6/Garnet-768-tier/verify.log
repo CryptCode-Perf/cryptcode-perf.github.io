@@ -1,0 +1,7 @@
+package: Garnet-1.0.0
+instances: Garnet-768
+build_all_three: ok
+kat_byte_identical_to_published: yes
+cross_implementation_digests: 2/2 identical
+performance_source: results/perf_raw.csv (3 rounds x 8 sizes, pinned to one CPU)
+verdict: PASS

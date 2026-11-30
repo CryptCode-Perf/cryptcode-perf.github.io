@@ -1,0 +1,456 @@
+== [Garnet-512] 1/4 编译三方 ==
+built build/ref_Garnet-512.so
+built build/off_Garnet-512.so (renamed: garnet_512
+pad_message)
+built build/our_Garnet-512.so
+== [Garnet-512] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-512] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-512] 4/4 完成 ==
+== [Garnet-512-Cap512] 1/4 编译三方 ==
+built build/ref_Garnet-512-Cap512.so
+built build/off_Garnet-512-Cap512.so (renamed: garnet_512
+pad_message)
+built build/our_Garnet-512-Cap512.so
+== [Garnet-512-Cap512] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-512-Cap512] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-512-Cap512] 4/4 完成 ==
+== [Garnet-512-Cap640] 1/4 编译三方 ==
+built build/ref_Garnet-512-Cap640.so
+built build/off_Garnet-512-Cap640.so (renamed: garnet_512
+pad_message)
+built build/our_Garnet-512-Cap640.so
+== [Garnet-512-Cap640] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-512-Cap640] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-512-Cap640] 4/4 完成 ==
+== [Garnet-512-Cap768] 1/4 编译三方 ==
+built build/ref_Garnet-512-Cap768.so
+built build/off_Garnet-512-Cap768.so (renamed: garnet_512
+pad_message)
+built build/our_Garnet-512-Cap768.so
+== [Garnet-512-Cap768] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-512-Cap768] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-512-Cap768] 4/4 完成 ==
+== [Garnet-512-Cap896] 1/4 编译三方 ==
+built build/ref_Garnet-512-Cap896.so
+built build/off_Garnet-512-Cap896.so (renamed: garnet_512
+pad_message)
+built build/our_Garnet-512-Cap896.so
+== [Garnet-512-Cap896] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-512-Cap896] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-512-Cap896] 4/4 完成 ==
+== [Garnet-1024] 1/4 编译三方 ==
+Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MC4_st’:
+Garnet_1024.c:330:38: warning: missing braces around initializer [-Wmissing-braces]
+  330 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+Garnet_1024.c:331:36: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                     {  }
+Garnet_1024.c:331:53: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                     ^
+      |                                                       {   }
+Garnet_1024.c:331:70: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                      ^
+      |                                                                        {   }
+Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MD4_st’:
+Garnet_1024.c:369:38: warning: missing braces around initializer [-Wmissing-braces]
+  369 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+Garnet_1024.c:370:36: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                      {   }
+Garnet_1024.c:370:55: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                       ^
+      |                                                         {   }
+Garnet_1024.c:370:72: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                        ^
+      |                                                                          {   }
+Garnet_1024.c: In function ‘xor128’:
+Garnet_1024.c:408:30: warning: missing braces around initializer [-Wmissing-braces]
+  408 |     struct garnet_u128_t z = { 0,0 };
+      |                              ^
+      |                                {   }
+Garnet_1024.c: In function ‘mix_column_4x4_st’:
+Garnet_1024.c:424:9: warning: unused variable ‘col’ [-Wunused-variable]
+  424 |     int col, ind0, ind1, ind2, ind3;
+      |         ^~~
+Garnet_1024.c: In function ‘mix_diagonal_4x4_st’:
+Garnet_1024.c:473:9: warning: unused variable ‘col’ [-Wunused-variable]
+  473 |     int col;
+      |         ^~~
+Garnet_1024.c: In function ‘add_constant_4x4_st’:
+Garnet_1024.c:642:32: warning: missing braces around initializer [-Wmissing-braces]
+  642 |     struct  garnet_u128_t c0 = {Fibonacci_4x4[round][0], 0 };
+      |                                ^
+      |                                 {                          }
+Garnet_1024.c:643:32: warning: missing braces around initializer [-Wmissing-braces]
+  643 |     struct  garnet_u128_t c1 = { Fibonacci_4x4[round][1], 0 };
+      |                                ^
+      |                                  {                          }
+Garnet_1024.c:644:32: warning: missing braces around initializer [-Wmissing-braces]
+  644 |     struct  garnet_u128_t c2 = { Fibonacci_4x4[round][2], 0 };
+      |                                ^
+      |                                  {                          }
+Garnet_1024.c: In function ‘pad_message’:
+Garnet_1024.c:689:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  689 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+Garnet_1024.c:688:12: warning: unused variable ‘j’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+Garnet_1024.c:688:9: warning: unused variable ‘i’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+Garnet_1024.c: In function ‘pad_message2’:
+Garnet_1024.c:746:26: warning: unused variable ‘mask1’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |                          ^~~~~
+Garnet_1024.c:746:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+Garnet_1024.c:745:12: warning: unused variable ‘j’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+Garnet_1024.c:745:9: warning: unused variable ‘i’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+Garnet_1024.c: In function ‘Garnet_1024’:
+Garnet_1024.c:786:39: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                       ^
+      |                                         {    }
+Garnet_1024.c:786:59: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                           ^
+      |                                                             {   }
+Garnet_1024.c:786:78: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                                              ^
+      |                                                                                {   }
+Garnet_1024.c:814:28: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  814 |      for (i = 0; (i + 112) <= byte_num; i += 112)
+      |                            ^~
+Garnet_1024.c:836:22: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  836 |      while ((i + 16) <= byte_num)
+      |                      ^~
+Garnet_1024.c:783:16: warning: unused variable ‘k’ [-Wunused-variable]
+  783 |      int i, j, k;
+      |                ^
+Garnet_1024.c: At top level:
+Garnet_1024.c:743:13: warning: ‘pad_message2’ defined but not used [-Wunused-function]
+  743 | static void pad_message2(unsigned char* msg, u64 bit_len)//如果输入的是一个字节序列，或者是一个已经清零过的比特序列
+      |             ^~~~~~~~~~~~
+built build/ref_Garnet-1024.so
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MC4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:330:38: warning: missing braces around initializer [-Wmissing-braces]
+  330 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:36: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                     {  }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:53: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                     ^
+      |                                                       {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:70: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                      ^
+      |                                                                        {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MD4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:369:38: warning: missing braces around initializer [-Wmissing-braces]
+  369 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:36: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                      {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:55: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                       ^
+      |                                                         {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:72: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                        ^
+      |                                                                          {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘xor128’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:408:30: warning: missing braces around initializer [-Wmissing-braces]
+  408 |     struct garnet_u128_t z = { 0,0 };
+      |                              ^
+      |                                {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘mix_column_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:424:9: warning: unused variable ‘col’ [-Wunused-variable]
+  424 |     int col, ind0, ind1, ind2, ind3;
+      |         ^~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘mix_diagonal_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:473:9: warning: unused variable ‘col’ [-Wunused-variable]
+  473 |     int col;
+      |         ^~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘add_constant_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:642:32: warning: missing braces around initializer [-Wmissing-braces]
+  642 |     struct  garnet_u128_t c0 = {Fibonacci_4x4[round][0], 0 };
+      |                                ^
+      |                                 {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:643:32: warning: missing braces around initializer [-Wmissing-braces]
+  643 |     struct  garnet_u128_t c1 = { Fibonacci_4x4[round][1], 0 };
+      |                                ^
+      |                                  {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:644:32: warning: missing braces around initializer [-Wmissing-braces]
+  644 |     struct  garnet_u128_t c2 = { Fibonacci_4x4[round][2], 0 };
+      |                                ^
+      |                                  {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘pad_message’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:689:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  689 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:688:12: warning: unused variable ‘j’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:688:9: warning: unused variable ‘i’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘pad_message2’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:746:26: warning: unused variable ‘mask1’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |                          ^~~~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:746:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:745:12: warning: unused variable ‘j’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:745:9: warning: unused variable ‘i’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘Garnet_1024’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:39: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                       ^
+      |                                         {    }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:59: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                           ^
+      |                                                             {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:78: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                                              ^
+      |                                                                                {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:814:28: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  814 |      for (i = 0; (i + 112) <= byte_num; i += 112)
+      |                            ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:836:22: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  836 |      while ((i + 16) <= byte_num)
+      |                      ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:783:16: warning: unused variable ‘k’ [-Wunused-variable]
+  783 |      int i, j, k;
+      |                ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: At top level:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:743:13: warning: ‘pad_message2’ defined but not used [-Wunused-function]
+  743 | static void pad_message2(unsigned char* msg, u64 bit_len)//如果输入的是一个字节序列，或者是一个已经清零过的比特序列
+      |             ^~~~~~~~~~~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MC4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:330:38: warning: missing braces around initializer [-Wmissing-braces]
+  330 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:36: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                     {  }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:53: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                     ^
+      |                                                       {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:331:70: warning: missing braces around initializer [-Wmissing-braces]
+  331 |     struct  garnet_u128_t result = {0,0}, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                      ^
+      |                                                                        {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘gf128_mul_alpha_aa_MD4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:369:38: warning: missing braces around initializer [-Wmissing-braces]
+  369 |     struct  garnet_u128_t mask_low = { 0x0, 0xFFFFFFFFFFFFFFFF };//高64位全为1
+      |                                      ^
+      |                                        {                       }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:36: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                    ^
+      |                                      {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:55: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                       ^
+      |                                                         {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:370:72: warning: missing braces around initializer [-Wmissing-braces]
+  370 |     struct  garnet_u128_t result = { 0,0 }, reducer = { 0,0 }, carry = { 0,0 };
+      |                                                                        ^
+      |                                                                          {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘xor128’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:408:30: warning: missing braces around initializer [-Wmissing-braces]
+  408 |     struct garnet_u128_t z = { 0,0 };
+      |                              ^
+      |                                {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘mix_column_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:424:9: warning: unused variable ‘col’ [-Wunused-variable]
+  424 |     int col, ind0, ind1, ind2, ind3;
+      |         ^~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘mix_diagonal_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:473:9: warning: unused variable ‘col’ [-Wunused-variable]
+  473 |     int col;
+      |         ^~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘add_constant_4x4_st’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:642:32: warning: missing braces around initializer [-Wmissing-braces]
+  642 |     struct  garnet_u128_t c0 = {Fibonacci_4x4[round][0], 0 };
+      |                                ^
+      |                                 {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:643:32: warning: missing braces around initializer [-Wmissing-braces]
+  643 |     struct  garnet_u128_t c1 = { Fibonacci_4x4[round][1], 0 };
+      |                                ^
+      |                                  {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:644:32: warning: missing braces around initializer [-Wmissing-braces]
+  644 |     struct  garnet_u128_t c2 = { Fibonacci_4x4[round][2], 0 };
+      |                                ^
+      |                                  {                          }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘pad_message’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:689:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  689 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:688:12: warning: unused variable ‘j’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:688:9: warning: unused variable ‘i’ [-Wunused-variable]
+  688 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘pad_message2’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:746:26: warning: unused variable ‘mask1’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |                          ^~~~~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:746:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  746 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:745:12: warning: unused variable ‘j’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:745:9: warning: unused variable ‘i’ [-Wunused-variable]
+  745 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: In function ‘Garnet_1024’:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:39: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                       ^
+      |                                         {    }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:59: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                           ^
+      |                                                             {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:786:78: warning: missing braces around initializer [-Wmissing-braces]
+  786 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                                              ^
+      |                                                                                {   }
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:814:28: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  814 |      for (i = 0; (i + 112) <= byte_num; i += 112)
+      |                            ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:836:22: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  836 |      while ((i + 16) <= byte_num)
+      |                      ^~
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:783:16: warning: unused variable ‘k’ [-Wunused-variable]
+  783 |      int i, j, k;
+      |                ^
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c: At top level:
+../../Reference_Implementation/Garnet-1024/Garnet_1024.c:743:13: warning: ‘pad_message2’ defined but not used [-Wunused-function]
+  743 | static void pad_message2(unsigned char* msg, u64 bit_len)//如果输入的是一个字节序列，或者是一个已经清零过的比特序列
+      |             ^~~~~~~~~~~~
+built build/off_Garnet-1024.so (renamed: )
+garnet1024_core_scalar.c: In function ‘xor128’:
+garnet1024_core_scalar.c:42:30: warning: missing braces around initializer [-Wmissing-braces]
+   42 |     struct garnet_u128_t z = { 0,0 };
+      |                              ^
+      |                                {   }
+garnet1024_core_scalar.c: In function ‘pad_message’:
+garnet1024_core_scalar.c:673:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  673 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+garnet1024_core_scalar.c:672:12: warning: unused variable ‘j’ [-Wunused-variable]
+  672 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+garnet1024_core_scalar.c:672:9: warning: unused variable ‘i’ [-Wunused-variable]
+  672 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+garnet1024_core_scalar.c: In function ‘pad_message2’:
+garnet1024_core_scalar.c:730:26: warning: unused variable ‘mask1’ [-Wunused-variable]
+  730 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |                          ^~~~~
+garnet1024_core_scalar.c:730:8: warning: unused variable ‘tt’ [-Wunused-variable]
+  730 |     u8 tt = 0, mask = 0, mask1 = 0;
+      |        ^~
+garnet1024_core_scalar.c:729:12: warning: unused variable ‘j’ [-Wunused-variable]
+  729 |     int i, j, byte_num = 0, bit_idx = 0;
+      |            ^
+garnet1024_core_scalar.c:729:9: warning: unused variable ‘i’ [-Wunused-variable]
+  729 |     int i, j, byte_num = 0, bit_idx = 0;
+      |         ^
+garnet1024_core_scalar.c: In function ‘Garnet_1024’:
+garnet1024_core_scalar.c:768:39: warning: missing braces around initializer [-Wmissing-braces]
+  768 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                       ^
+      |                                         {    }
+garnet1024_core_scalar.c:768:59: warning: missing braces around initializer [-Wmissing-braces]
+  768 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                           ^
+      |                                                             {   }
+garnet1024_core_scalar.c:768:78: warning: missing braces around initializer [-Wmissing-braces]
+  768 |      struct  garnet_u128_t zero_key = { 0, 0 }, one_key = { 7,0 }, two_key = { 8,0 };
+      |                                                                              ^
+      |                                                                                {   }
+garnet1024_core_scalar.c:796:28: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  796 |      for (i = 0; (i + 112) <= byte_num; i += 112)
+      |                            ^~
+garnet1024_core_scalar.c:818:22: warning: comparison of integer expressions of different signedness: ‘int’ and ‘u64’ {aka ‘long long unsigned int’} [-Wsign-compare]
+  818 |      while ((i + 16) <= byte_num)
+      |                      ^~
+garnet1024_core_scalar.c:765:16: warning: unused variable ‘k’ [-Wunused-variable]
+  765 |      int i, j, k;
+      |                ^
+garnet1024_core_scalar.c: At top level:
+garnet1024_core_scalar.c:727:13: warning: ‘pad_message2’ defined but not used [-Wunused-function]
+  727 | static void pad_message2(unsigned char* msg, u64 bit_len)//如果输入的是一个字节序列，或者是一个已经清零过的比特序列
+      |             ^~~~~~~~~~~~
+built build/our_Garnet-1024.so
+== [Garnet-1024] 2/4 交叉差分（22 个长度，逐字节） ==
+== [Garnet-1024] 3/4 KAT 全量（4097 条 × 三方） ==
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+KAT: checked=4097 match=4097 total_records=4097 pass=True
+== [Garnet-1024] 4/4 完成 ==
+== 验证全部通过 ==
+
+== [Garnet-768] standalone package verify (sh build_and_verify.sh --skip-2-33) ==
+package: Garnet-1.0.0
+instances: Garnet-768
+build_all_three: ok
+kat_byte_identical_to_published: yes
+cross_implementation_digests: 2/2 identical
+verdict: PASS
+== [Garnet-768] 7-tier combined CAP: all tiers verified ==

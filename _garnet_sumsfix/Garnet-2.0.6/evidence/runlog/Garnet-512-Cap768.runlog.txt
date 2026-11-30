@@ -1,0 +1,88 @@
+=== REPRODUCTION RUN LOG (NOT the original publication-time run) ===
+instance=Garnet-512-Cap768
+baseline_label=official optimized
+utc_start=2026-11-29T12:32:07Z
+cwd=/mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28
+harness=/mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig66_runs/speed
+harness_sha256=c82ae01f58e8cee2c1784df6547af09317c808d806a51ee5bf41f2f64f75c7a5
+command=/mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig66_runs/speed <OUR> <BASELINE> 512   (3 independent invocations)
+uname=Linux DESKTOP-8NUE20A 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+cpu=model name	: Intel(R) Core(TM) i7-14650HX
+flags=flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid tsc_known_freq pni pclmulqdq vmx ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves avx_vnni vnmi umip waitpkg gfni vaes vpclmulqdq rdpid movdiri movdir64b fsrm md_clear serialize ibt flush_l1d arch_capabilities
+gcc=gcc (Debian 14.2.0-19) 14.2.0
+our_so=/mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig_test/Garnet-2.0.0/Garnet-2.0.0/build/our_Garnet-512-Cap768.so
+baseline_so=/mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig_test/Garnet-2.0.0/Garnet-2.0.0/build/off_Garnet-512-Cap768.so
+our_sha256_before=160ab2e10a10039c86537a1a6c9df2c403f624e6c5ac4d61e8147e734d4084d8
+baseline_sha256_before=0118a3a65447d2d62d6ae04866fe36aa5d9f87fa6489470100554378c8515da4
+--- dlopen paths (LD_DEBUG=libs, filtered; representative invocation) ---
+LD_DEBUG:       3814:	calling init: /mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig_test/Garnet-2.0.0/Garnet-2.0.0/build/our_Garnet-512-Cap768.so
+LD_DEBUG:       3814:	calling init: /mnt/c/Users/von/WorkBuddy/2026-10-30-16-05-28/_orig_test/Garnet-2.0.0/Garnet-2.0.0/build/off_Garnet-512-Cap768.so
+--- ROUND 1 / 3 : stdout ---
+-- baseline (official optimized) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           5293.0          165.406
+       128           6807.0           53.180
+       512          13016.0           25.422
+      1024          20299.0           19.823
+      4096          69335.0           16.927
+      8192         132436.0           16.167
+     16384         264601.0           16.150
+     65536        1057593.0           16.138
+-- ours (CryptoCode AVX2) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           2918.0           91.188
+       128           3829.0           29.914
+       512           7152.0           13.969
+      1024          11526.0           11.256
+      4096          39147.0            9.557
+      8192          76218.0            9.304
+     16384         146678.0            8.953
+     65536         593345.0            9.054
+round_1_exit_code=0
+--- ROUND 2 / 3 : stdout ---
+-- baseline (official optimized) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           5224.0          163.250
+       128           6951.0           54.305
+       512          13010.0           25.410
+      1024          18837.0           18.396
+      4096          70683.0           17.257
+      8192         134298.0           16.394
+     16384         259119.0           15.815
+     65536        1069479.0           16.319
+-- ours (CryptoCode AVX2) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           2904.0           90.750
+       128           3924.0           30.656
+       512           7320.0           14.297
+      1024          10888.0           10.633
+      4096          38415.0            9.379
+      8192          73854.0            9.015
+     16384         143839.0            8.779
+     65536         584900.0            8.925
+round_2_exit_code=0
+--- ROUND 3 / 3 : stdout ---
+-- baseline (official optimized) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           5247.0          163.969
+       128           6761.0           52.820
+       512          12924.0           25.242
+      1024          19668.0           19.207
+      4096          68526.0           16.730
+      8192         127563.0           15.572
+     16384         257083.0           15.691
+     65536        1043681.0           15.925
+-- ours (CryptoCode AVX2) --
+digest=512  size_bytes  tsc_ticks_per_iter  tsc_ticks_per_byte
+        32           2866.0           89.562
+       128           3824.0           29.875
+       512           7382.0           14.418
+      1024          11035.0           10.776
+      4096          39288.0            9.592
+      8192          74184.0            9.056
+     16384         147621.0            9.010
+     65536         580229.0            8.854
+round_3_exit_code=0
+our_sha256_after=160ab2e10a10039c86537a1a6c9df2c403f624e6c5ac4d61e8147e734d4084d8
+baseline_sha256_after=0118a3a65447d2d62d6ae04866fe36aa5d9f87fa6489470100554378c8515da4
+utc_end=2026-11-29T12:32:18Z
