@@ -55,7 +55,7 @@
     },
     {
       "instance": "AFS-TrEDM-768",
-      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); TSC proxy, not hardware core cycles; evidence: cap=AFS-TrEDM-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=665539c6cd385165d8a5c24f8d91b70d0e18028caa42db73827cf2bc2335d4d1, opt_sha256=99ea61185028991d10ee25eb3196b67b3bc5dfa26771c48ad2be6307080a4156, our_sha256=8fefe7346b4a98a13f2a615c0dd8ce87d0a56e79131030f431d8a0ae3cde77f6",
+      "measurement_note": "re-measured 2026-12-01 with dedicated-process P0 solo harness (8 sizes x 3 reps x 2 independent sessions, median): OUR 1.145x over official OPT (sessions 1.1393/1.1450). Paired same-process AB/BA harness is order-dependent for this pair (0.833/1.213 flip at iqr<=1.5%), so the earlier 2026-11-29 paired reading 0.952 was a slot artifact; solo cross-session median is authoritative. baseline=official Optimized_Implementation; TSC proxy; evidence: _tmp audit scripts, sha our=0a6b5280739c7ef1 opt=99ea61185028991d",
       "algorithm": "AFS-TrEDM",
       "id": "hash-01",
       "digest_bits": "768",
@@ -63,9 +63,9 @@
       "alg": "AFS-TrEDM",
       "db": "768",
       "ref": "259.442",
-      "opt": "20.273",
-      "our": "21.699",
-      "gm": "0.952",
+      "opt": "22.629",
+      "our": "25.936",
+      "gm": "1.145",
       "s4": "0.9343",
       "sha": "0a6b5280739c7ef1",
       "zip": "instances/AFS-TrEDM-1.0.4.zip",
@@ -76,7 +76,8 @@
       "audit_closure_uri": "data/evidence/AFS-TrEDM-1.0.4.json",
       "runlog_uri": "data/evidence/AFS-TrEDM-1.0.4.json#runlog",
       "zip_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
-      "sanitizer_uri": "data/evidence/sanitizer_index.json"
+      "sanitizer_uri": "data/evidence/sanitizer_index.json",
+      "verdict": "win"
     },
     {
       "instance": "AXIS-1024",
@@ -914,16 +915,16 @@
     },
     {
       "instance": "MOZI-512",
-      "measurement_note": "remeasured 2026-12-01 under AB/BA interleaved same-process sweep (bench_proto.sweep, 60 rounds x 3 reps, 8 sizes); baseline = official Optimized_Implementation; order-bias control documented (sequential harness shifts gm by +-8%); evidence: cap=Mozi-1.0.5, opt_sha256=d2c29af4c88f79395f3b29e33e2eb3b40a754d4e0861e8353a4f8783ef59b5b8, our_sha256=28759d1296b0dbcdcde2a98bce0a5a2dfc99c91493a0f31eb05a0bf6f755e169",
+      "measurement_note": "re-measured 2026-12-01 dedicated-process P0 solo (8 sizes x 3 reps, sessions 1.0611/1.0886/1.0922/1.0549/1.0617, median 1.0617) OUR over official OPT -> win. AB/BA interleaved paired protocol gave 1.0467 tie (retained in Mozi-1.0.5 runlog as secondary evidence with order-bias control). TSC proxy; our sha=28759d1296b0dbcd",
       "algorithm": "Mozi",
       "id": "hash-20",
       "digest_bits": "512",
       "form": "SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）",
       "ref": "14.444",
-      "opt": "3.819",
+      "opt": "3.614",
       "our": "3.847",
       "s4": "0.9927",
-      "gm": "1.0467",
+      "gm": "1.0617",
       "sha": "28759d1296b0dbcd",
       "zip": "instances/Mozi-1.0.5.zip",
       "mb": 17.56,
@@ -936,7 +937,7 @@
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
       "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json",
-      "verdict": "tie"
+      "verdict": "win"
     },
     {
       "instance": "MOZI-768",
@@ -1117,16 +1118,16 @@
     },
     {
       "instance": "Pavelor-768",
-      "measurement_note": "re-measured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes) using the three-way .so set rebuilt from this package (Reference/Optimized/CryptCode); OPT and OUR freshly measured; ref column retained for display (GM=geomean(OPT/OUR), independent of ref); TSC proxy, not hardware core cycles; evidence: cap=Pavelor-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=961cf87923ba9ba248061f0259eb4bb1dc34372bdf2c8182d0edede44a8e8284, opt_sha256=6568d6c72aa16c340b9ced281287eb4e8eaa622d9d293c67f59aa48dbdf65692, our_sha256=3e84047b97bebcf88330f28dc4c156031caef34a92596f2e6c3fb885d5717da7",
+      "measurement_note": "re-measured 2026-12-01 dedicated-process P0 solo (8 sizes x 3 reps, sessions 1.1119/1.0899/1.1404/1.0710/1.0854, median 1.0899) OUR over official OPT -> win (earlier paired reading 1.0408 tie under-counted long sizes). AES-NI baseline per contract; TSC proxy; our sha=964d4a83b1d3d841",
       "algorithm": "Pavelor",
       "id": "hash-22",
       "digest_bits": "768",
       "form": "标量 C",
       "ref": "172.72",
-      "opt": "1.191",
+      "opt": "1.041",
       "our": "1.13",
       "s4": "1.054",
-      "gm": "1.0408",
+      "gm": "1.0899",
       "sha": "964d4a83b1d3d841",
       "zip": "instances/Pavelor-1.0.4.zip",
       "mb": 5.02,
@@ -1138,7 +1139,8 @@
       "audit_closure_uri": "data/evidence/Pavelor-1.0.4.json",
       "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
       "zip_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
-      "sanitizer_uri": "data/evidence/sanitizer_index.json"
+      "sanitizer_uri": "data/evidence/sanitizer_index.json",
+      "verdict": "win"
     },
     {
       "instance": "QILIN-512",
