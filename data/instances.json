@@ -901,8 +901,8 @@
       "s4": "1.0483",
       "gm": "1.0842",
       "sha": "43c7de96ef495007",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "Mozi",
       "db": "384",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -910,7 +910,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2229,8 +2229,8 @@
       "s4": "4.4129",
       "gm": "4.2562",
       "sha": "207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "256",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2238,7 +2238,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2255,8 +2255,8 @@
       "s4": "4.4169",
       "gm": "4.2578",
       "sha": "207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "1024",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2264,7 +2264,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2281,8 +2281,8 @@
       "s4": "4.2506",
       "gm": "4.056",
       "sha": "207103b1997a0f5e2a51daa6dcb0a99c6e48a6a30491cca44c2b5b7c3603b592",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "2048",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2290,7 +2290,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2307,8 +2307,8 @@
       "s4": "4.2719",
       "gm": "4.1462",
       "sha": "b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "256",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2316,7 +2316,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2333,8 +2333,8 @@
       "s4": "4.1072",
       "gm": "4.087",
       "sha": "b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "1024",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2342,7 +2342,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
@@ -2359,8 +2359,8 @@
       "s4": "4.0944",
       "gm": "4.0677",
       "sha": "b4bbc74d77c37c4a191bfe328a2e5397da55161b317da5481b13d52f35f54229",
-      "zip": "instances/Mozi-1.0.4.zip",
-      "mb": 17.57,
+      "zip": "instances/Mozi-1.0.5.zip",
+      "mb": 18.41,
       "alg": "MOZI",
       "db": "2048",
       "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
@@ -2368,7 +2368,7 @@
       "evidence_uri": "data/evidence/Mozi-1.0.5.json",
       "audit_closure_uri": "data/evidence/Mozi-1.0.5.json",
       "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-      "zip_sha256": "0c4abc77aa190768424b095ca292a219384f0be3b7b9ab2574ae0b6c4a0b60ec",
+      "zip_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
       "sanitizer_uri": "data/evidence/sanitizer_index.json"
     },
     {
