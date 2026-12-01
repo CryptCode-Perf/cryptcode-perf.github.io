@@ -8,8 +8,8 @@
 <h2 id="env"><span class="h2n">01</span><span class="zh">构建与测量环境</span><span class="en">Build &amp; measurement environment</span></h2>
 <div class="cols">
  <div class="card"><h3><span class="zh">构建环境</span><span class="en">Build environment</span></h3><p>
- <span class="zh">GCC 14.2，统一编译参数 <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code>（参考侧 <code>-O2</code>），WSL2 / x86-64 AVX2。</span>
- <span class="en">GCC 14.2 with <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code> (reference side <code>-O2</code>), under WSL2 / x86-64 AVX2.</span></p></div>
+ <span class="zh">GCC 14.2，统一编译参数 <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code>（参考侧 <code>-O2</code>）；主机 Intel Core i7-14650HX（24 核 / 16 GB），WSL2 / x86-64 AVX2。</span>
+ <span class="en">GCC 14.2 with <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code> (reference side <code>-O2</code>); host Intel Core i7-14650HX (24 cores / 16 GB), WSL2 / x86-64 AVX2.</span></p></div>
  <div class="card" id="rigor"><h3><span class="zh">测量策略</span><span class="en">Measurement strategy</span></h3><p>
  <span class="zh">加速比为 8 档消息长度（32 B–64 KB）的几何平均；rdtsc（TSC 代理）计时，我方与基线独立进程分别测量，多次会话取中位后判定；全部实例通过官方 KAT（4097 向量）。</span>
  <span class="en">Speedup is the geometric mean over eight message sizes (32 B&ndash;64 KB); rdtsc (TSC proxy) timing, ours and baseline measured in separate processes, verdicts set by median across repeated sessions; all instances pass the official KAT (4097 vectors).</span></p></div>
