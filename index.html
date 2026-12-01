@@ -7,12 +7,12 @@
 
 <h2 id="env"><span class="h2n">01</span><span class="zh">构建与测量环境</span><span class="en">Build &amp; measurement environment</span></h2>
 <div class="cols">
- <div class="card"><h3><span class="zh">构建与工具链</span><span class="en">Build &amp; toolchain</span></h3><p>
- <span class="zh">x86-64 AVX2 目标；GCC 14.2；各实现的 WSL2 环境与编译参数见包内文档。统一 ABI：<code>CryptHash(int, const unsigned char*, unsigned long long, unsigned char*)</code>。</span>
- <span class="en">x86-64 AVX2 target; GCC 14.2; consult each result for its WSL2 distribution and method. Common ABI: <code>CryptHash(int, const unsigned char*, unsigned long long, unsigned char*)</code>.</span></p></div>
- <div class="card" id="rigor"><h3><span class="zh">测量装置</span><span class="en">Measurement apparatus</span></h3><p>
- <span class="zh">性能结果对应各实现记录的测试环境与方法，详情见包内文档。实际性能受处理器、编译选项和消息长度影响。</span>
- <span class="en">Results reflect the environment and methodology documented for each implementation. Performance varies with processor, compiler options and message length.</span></p></div>
+ <div class="card"><h3><span class="zh">构建环境</span><span class="en">Build environment</span></h3><p>
+ <span class="zh">GCC 14.2，统一编译参数 <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code>（参考侧 <code>-O2</code>），WSL2 / x86-64 AVX2。</span>
+ <span class="en">GCC 14.2 with <code>-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra</code> (reference side <code>-O2</code>), under WSL2 / x86-64 AVX2.</span></p></div>
+ <div class="card" id="rigor"><h3><span class="zh">测量策略</span><span class="en">Measurement strategy</span></h3><p>
+ <span class="zh">加速比为 8 档消息长度（32 B–64 KB）的几何平均；rdtsc（TSC 代理）计时，我方与基线独立进程分别测量，多次会话取中位后判定；全部实例通过官方 KAT（4097 向量）。</span>
+ <span class="en">Speedup is the geometric mean over eight message sizes (32 B&ndash;64 KB); rdtsc (TSC proxy) timing, ours and baseline measured in separate processes, verdicts set by median across repeated sessions; all instances pass the official KAT (4097 vectors).</span></p></div>
  <div class="card" id="audit"><h3><span class="zh">独立复核</span><span class="en">Independent audit</span></h3><p>
  <span class="zh">2026-12-01 对全部 102 行做过一次独立进程复核（每档 3 次重复 × 2 个独立会话取中位；我方件与对比基线各自独占进程），并与站表逐行对照：<b>两种口径下 0 负档</b>；102 行中 95 行 solo ≥1.05×、7 行 1.00–1.05×。7 行判决口径差异已在数据文件中逐行注明（XOF 行站表基线为 -O2 参考，属口径不同而非矛盾）。KAT 全量复跑 120 实例 × 4097 向量全部通过；26 个包 zip 完整性校验全部通过。逐行数据：<a href="data/audit.csv">audit.csv</a> / <a href="data/audit.json">audit.json</a>。</span>
  <span class="en">On 2026-12-01 all 102 rows were re-audited in dedicated processes (3 reps × 2 independent sessions per size, median; ours and baseline each alone in its own process) and compared row-by-row with the table: <b>0 losses under both protocols</b>; 95/102 rows &ge;1.05&times; and 7 rows 1.00&ndash;1.05&times; solo. The 7 verdict protocol differences are annotated row-by-row in the data files (XOF rows use the -O2 reference baseline on-site &mdash; a protocol difference, not a contradiction). Full KAT re-run: 120 instances &times; 4097 vectors, ALL PASS; all 26 package zips pass integrity checks. Per-row data: <a href="data/audit.csv">audit.csv</a> / <a href="data/audit.json">audit.json</a>.</span></p></div>
