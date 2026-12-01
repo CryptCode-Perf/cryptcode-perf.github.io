@@ -1,0 +1,875 @@
+{
+ "rows": {
+  "Dragon-512": {
+   "site_gm": 1.0343,
+   "solo_gm": 1.0507,
+   "solo_sessions": [
+    "1.0964",
+    "1.0051"
+   ]
+  },
+  "Laurus-512": {
+   "site_gm": 1.0909,
+   "solo_gm": 1.0547,
+   "solo_sessions": [
+    "1.0529",
+    "1.0565"
+   ]
+  },
+  "Laurus-768": {
+   "site_gm": 1.0674,
+   "solo_gm": 1.0406,
+   "solo_sessions": [
+    "1.1129",
+    "0.9682"
+   ]
+  },
+  "Laurus-1024": {
+   "site_gm": 1.0237,
+   "solo_gm": 1.0054,
+   "solo_sessions": [
+    "0.9892",
+    "1.0216"
+   ]
+  },
+  "LLH-1024": {
+   "site_gm": 1.2048,
+   "solo_gm": 1.1905,
+   "solo_sessions": [
+    "1.1864",
+    "1.1946"
+   ]
+  },
+  "LLH-512": {
+   "site_gm": 1.0568,
+   "solo_gm": 1.0574,
+   "solo_sessions": [
+    "1.0771",
+    "1.0377"
+   ]
+  },
+  "MoFang-1024": {
+   "site_gm": 1.9664,
+   "solo_gm": 1.8467,
+   "solo_sessions": [
+    "1.8166",
+    "1.8769"
+   ]
+  },
+  "MoFang-768": {
+   "site_gm": 1.9443,
+   "solo_gm": 1.9065,
+   "solo_sessions": [
+    "1.9223",
+    "1.8906"
+   ]
+  },
+  "MoFang-512": {
+   "site_gm": 2.821,
+   "solo_gm": 2.503,
+   "solo_sessions": [
+    "2.4590",
+    "2.5469"
+   ]
+  },
+  "MoFang-256": {
+   "site_gm": 2.7986,
+   "solo_gm": 2.5742,
+   "solo_sessions": [
+    "2.6475",
+    "2.5009"
+   ]
+  },
+  "MoFang-256-XOF": {
+   "site_gm": 2.9363,
+   "solo_gm": 2.4555,
+   "solo_sessions": [
+    "2.5229",
+    "2.3882"
+   ]
+  },
+  "MoFang-768-XOF": {
+   "site_gm": 1.8296,
+   "solo_gm": 1.7428,
+   "solo_sessions": [
+    "1.7463",
+    "1.7393"
+   ]
+  },
+  "MOZI-384": {
+   "site_gm": 1.0842,
+   "solo_gm": 1.1157,
+   "solo_sessions": [
+    "1.1250",
+    "1.1063"
+   ]
+  },
+  "MOZI-512": {
+   "site_gm": 1.0617,
+   "solo_gm": 1.0719,
+   "solo_sessions": [
+    "1.0803",
+    "1.0635"
+   ]
+  },
+  "MOZI-768": {
+   "site_gm": 1.0683,
+   "solo_gm": 1.0931,
+   "solo_sessions": [
+    "1.0871",
+    "1.0992"
+   ]
+  },
+  "MOZI-1024": {
+   "site_gm": 1.0688,
+   "solo_gm": 1.0972,
+   "solo_sessions": [
+    "1.1143",
+    "1.0802"
+   ]
+  },
+  "Neulaser-512": {
+   "site_gm": 1.3216,
+   "solo_gm": 1.3109,
+   "solo_sessions": [
+    "1.3198",
+    "1.3019"
+   ]
+  },
+  "Neulaser-768": {
+   "site_gm": 1.1045,
+   "solo_gm": 1.1305,
+   "solo_sessions": [
+    "1.1128",
+    "1.1482"
+   ]
+  },
+  "Neulaser-1024": {
+   "site_gm": 1.2583,
+   "solo_gm": 1.234,
+   "solo_sessions": [
+    "1.2125",
+    "1.2554"
+   ]
+  },
+  "Pavelor-1024": {
+   "site_gm": 1.1002,
+   "solo_gm": 1.1635,
+   "solo_sessions": [
+    "1.1646",
+    "1.1624"
+   ]
+  },
+  "Pavelor-512": {
+   "site_gm": 1.0872,
+   "solo_gm": 1.1593,
+   "solo_sessions": [
+    "1.1675",
+    "1.1511"
+   ]
+  },
+  "Pavelor-768": {
+   "site_gm": 1.0899,
+   "solo_gm": 1.1214,
+   "solo_sessions": [
+    "1.0683",
+    "1.1745"
+   ]
+  },
+  "QILIN-512": {
+   "site_gm": 1.2097,
+   "solo_gm": 1.1927,
+   "solo_sessions": [
+    "1.1846",
+    "1.2008"
+   ]
+  },
+  "QILIN-768": {
+   "site_gm": 1.27,
+   "solo_gm": 1.1932,
+   "solo_sessions": [
+    "1.2089",
+    "1.1775"
+   ]
+  },
+  "QILIN-1024": {
+   "site_gm": 1.2302,
+   "solo_gm": 1.1872,
+   "solo_sessions": [
+    "1.1977",
+    "1.1768"
+   ]
+  },
+  "QSH-512": {
+   "site_gm": 1.0843,
+   "solo_gm": 1.1104,
+   "solo_sessions": [
+    "1.1149",
+    "1.1058"
+   ]
+  },
+  "QSH-768": {
+   "site_gm": 1.0968,
+   "solo_gm": 1.1165,
+   "solo_sessions": [
+    "1.1173",
+    "1.1158"
+   ]
+  },
+  "QSH-1024": {
+   "site_gm": 1.1075,
+   "solo_gm": 1.1053,
+   "solo_sessions": [
+    "1.1113",
+    "1.0993"
+   ]
+  },
+  "TaiChi-512": {
+   "site_gm": 1.1276,
+   "solo_gm": 1.1766,
+   "solo_sessions": [
+    "1.1911",
+    "1.1621"
+   ]
+  },
+  "TaiChi-1024": {
+   "site_gm": 1.0627,
+   "solo_gm": 1.0722,
+   "solo_sessions": [
+    "1.0854",
+    "1.0589"
+   ]
+  },
+  "TaiChi-768": {
+   "site_gm": 1.0969,
+   "solo_gm": 1.0508,
+   "solo_sessions": [
+    "1.0126",
+    "1.0890"
+   ]
+  },
+  "Vedak-1024": {
+   "site_gm": 1.1203,
+   "solo_gm": 1.1077,
+   "solo_sessions": [
+    "1.1029",
+    "1.1126"
+   ]
+  },
+  "Vedak-768": {
+   "site_gm": 1.1253,
+   "solo_gm": 1.0891,
+   "solo_sessions": [
+    "1.0882",
+    "1.0900"
+   ]
+  },
+  "Vedak-512": {
+   "site_gm": 1.136,
+   "solo_gm": 1.1318,
+   "solo_sessions": [
+    "1.1135",
+    "1.1500"
+   ]
+  },
+  "XRH-2-768": {
+   "site_gm": 1.0442,
+   "solo_gm": 1.0669,
+   "solo_sessions": [
+    "1.0599",
+    "1.0739"
+   ]
+  },
+  "XRH-2-1024": {
+   "site_gm": 1.058,
+   "solo_gm": 1.0983,
+   "solo_sessions": [
+    "1.0990",
+    "1.0975"
+   ]
+  },
+  "ZC-DMC-1536-512": {
+   "site_gm": 2.9129,
+   "solo_gm": 2.9601,
+   "solo_sessions": [
+    "2.9289",
+    "2.9914"
+   ]
+  },
+  "ZC-DMC-1536-768": {
+   "site_gm": 2.8504,
+   "solo_gm": 2.8615,
+   "solo_sessions": [
+    "2.8473",
+    "2.8756"
+   ]
+  },
+  "ZC-DMC-1536-1024": {
+   "site_gm": 2.8393,
+   "solo_gm": 2.9546,
+   "solo_sessions": [
+    "2.9515",
+    "2.9578"
+   ]
+  },
+  "ZC-DMC-1280-512": {
+   "site_gm": 1.0656,
+   "solo_gm": 1.057,
+   "solo_sessions": [
+    "1.0696",
+    "1.0444"
+   ]
+  },
+  "ZC-DMC-1280-768": {
+   "site_gm": 1.0184,
+   "solo_gm": 1.0374,
+   "solo_sessions": [
+    "1.0400",
+    "1.0348"
+   ]
+  },
+  "ZC-DMC-1280-1024": {
+   "site_gm": 1.1269,
+   "solo_gm": 1.0499,
+   "solo_sessions": [
+    "1.0329",
+    "1.0669"
+   ]
+  },
+  "ZC-EDMC-1536-512": {
+   "site_gm": 2.6255,
+   "solo_gm": 2.5763,
+   "solo_sessions": [
+    "2.5786",
+    "2.5741"
+   ]
+  },
+  "ZC-EDMC-1536-768": {
+   "site_gm": 2.5003,
+   "solo_gm": 2.4441,
+   "solo_sessions": [
+    "2.4902",
+    "2.3981"
+   ]
+  },
+  "ZC-EDMC-1536-1024": {
+   "site_gm": 2.5721,
+   "solo_gm": 2.4857,
+   "solo_sessions": [
+    "2.4628",
+    "2.5086"
+   ]
+  },
+  "ZC-EDMC-1280-512": {
+   "site_gm": 1.1664,
+   "solo_gm": 1.1979,
+   "solo_sessions": [
+    "1.1839",
+    "1.2119"
+   ]
+  },
+  "ZC-EDMC-1280-768": {
+   "site_gm": 1.1063,
+   "solo_gm": 1.0952,
+   "solo_sessions": [
+    "1.0992",
+    "1.0912"
+   ]
+  },
+  "ZC-EDMC-1280-1024": {
+   "site_gm": 1.1659,
+   "solo_gm": 1.1113,
+   "solo_sessions": [
+    "1.0920",
+    "1.1307"
+   ]
+  },
+  "ZC-DM-1536-512": {
+   "site_gm": 3.0022,
+   "solo_gm": 3.1062,
+   "solo_sessions": [
+    "3.1134",
+    "3.0990"
+   ]
+  },
+  "ZC-DM-1536-768": {
+   "site_gm": 2.9203,
+   "solo_gm": 2.8892,
+   "solo_sessions": [
+    "2.8217",
+    "2.9567"
+   ]
+  },
+  "ZC-DM-1536-1024": {
+   "site_gm": 2.8975,
+   "solo_gm": 2.8476,
+   "solo_sessions": [
+    "2.7950",
+    "2.9002"
+   ]
+  },
+  "ZC-DM-1280-512": {
+   "site_gm": 1.2216,
+   "solo_gm": 1.2139,
+   "solo_sessions": [
+    "1.2233",
+    "1.2045"
+   ]
+  },
+  "ZC-DM-1280-768": {
+   "site_gm": 1.108,
+   "solo_gm": 1.0895,
+   "solo_sessions": [
+    "1.0806",
+    "1.0984"
+   ]
+  },
+  "ZC-DM-1280-1024": {
+   "site_gm": 1.1223,
+   "solo_gm": 1.1091,
+   "solo_sessions": [
+    "1.0973",
+    "1.1209"
+   ]
+  },
+  "Wish1024": {
+   "site_gm": 1.1993,
+   "solo_gm": 1.2624,
+   "solo_sessions": [
+    "1.2413",
+    "1.2834"
+   ]
+  },
+  "Wish512": {
+   "site_gm": 1.2738,
+   "solo_gm": 1.2494,
+   "solo_sessions": [
+    "1.2519",
+    "1.2470"
+   ]
+  },
+  "Laurus-XOF": {
+   "site_gm": 1.1004,
+   "solo_gm": 1.103,
+   "solo_sessions": [
+    "1.0912",
+    "1.1147"
+   ]
+  },
+  "MOZI-384-XOF-256": {
+   "site_gm": 4.2562,
+   "solo_gm": 4.9669,
+   "solo_sessions": [
+    "5.1254",
+    "4.8084"
+   ]
+  },
+  "MOZI-384-XOF-1024": {
+   "site_gm": 4.2578,
+   "solo_gm": 4.8318,
+   "solo_sessions": [
+    "4.9661",
+    "4.6976"
+   ]
+  },
+  "MOZI-384-XOF-2048": {
+   "site_gm": 4.056,
+   "solo_gm": 4.8543,
+   "solo_sessions": [
+    "4.7880",
+    "4.9205"
+   ]
+  },
+  "MOZI-512-XOF-256": {
+   "site_gm": 4.1462,
+   "solo_gm": 5.1534,
+   "solo_sessions": [
+    "5.0801",
+    "5.2267"
+   ]
+  },
+  "MOZI-512-XOF-1024": {
+   "site_gm": 4.087,
+   "solo_gm": 5.0714,
+   "solo_sessions": [
+    "5.0281",
+    "5.1146"
+   ]
+  },
+  "MOZI-512-XOF-2048": {
+   "site_gm": 4.0677,
+   "solo_gm": 5.0365,
+   "solo_sessions": [
+    "5.0954",
+    "4.9776"
+   ]
+  },
+  "MEGASCON-384-XOF-256": {
+   "site_gm": 3.1692,
+   "solo_gm": 2.361,
+   "solo_sessions": [
+    "2.3687",
+    "2.3534"
+   ]
+  },
+  "MEGASCON-384-XOF-1024": {
+   "site_gm": 2.9717,
+   "solo_gm": 2.3404,
+   "solo_sessions": [
+    "2.2579",
+    "2.4228"
+   ]
+  },
+  "MEGASCON-384-XOF-2048": {
+   "site_gm": 2.5746,
+   "solo_gm": 2.3786,
+   "solo_sessions": [
+    "2.3766",
+    "2.3806"
+   ]
+  },
+  "MEGASCON-512-XOF-256": {
+   "site_gm": 2.9515,
+   "solo_gm": 2.4329,
+   "solo_sessions": [
+    "2.4477",
+    "2.4181"
+   ]
+  },
+  "MEGASCON-512-XOF-1024": {
+   "site_gm": 3.0561,
+   "solo_gm": 2.364,
+   "solo_sessions": [
+    "2.3501",
+    "2.3780"
+   ]
+  },
+  "MEGASCON-512-XOF-2048": {
+   "site_gm": 2.8832,
+   "solo_gm": 2.3554,
+   "solo_sessions": [
+    "2.3216",
+    "2.3893"
+   ]
+  },
+  "Dragon-XOF-256": {
+   "site_gm": 1.1955,
+   "solo_gm": 0.9867,
+   "solo_sessions": [
+    "0.9641",
+    "1.0092"
+   ]
+  },
+  "Dragon-XOF-384": {
+   "site_gm": 1.3305,
+   "solo_gm": 1.0142,
+   "solo_sessions": [
+    "1.0130",
+    "1.0154"
+   ]
+  },
+  "Dragon-XOF-512": {
+   "site_gm": 1.4471,
+   "solo_gm": 0.9875,
+   "solo_sessions": [
+    "0.9728",
+    "1.0021"
+   ]
+  },
+  "Thunder-XOF-256": {
+   "site_gm": 1.4494,
+   "solo_gm": 1.392,
+   "solo_sessions": [
+    "1.4184",
+    "1.3655"
+   ]
+  },
+  "Thunder-XOF-384": {
+   "site_gm": 1.6411,
+   "solo_gm": 1.4456,
+   "solo_sessions": [
+    "1.4445",
+    "1.4468"
+   ]
+  },
+  "Thunder-XOF-512": {
+   "site_gm": 1.8285,
+   "solo_gm": 1.4823,
+   "solo_sessions": [
+    "1.4981",
+    "1.4665"
+   ]
+  },
+  "AXIS-1024": {
+   "site_gm": 4.2945,
+   "solo_gm": 3.7733,
+   "solo_sessions": [
+    "3.7938",
+    "3.7529"
+   ]
+  },
+  "AXIS-512": {
+   "site_gm": 2.3959,
+   "solo_gm": 2.3418,
+   "solo_sessions": [
+    "2.3285",
+    "2.3551"
+   ]
+  },
+  "AXIS-768": {
+   "site_gm": 1.9639,
+   "solo_gm": 2.5906,
+   "solo_sessions": [
+    "2.5262",
+    "2.6551"
+   ]
+  },
+  "CHAMP-1024": {
+   "site_gm": 1.7445,
+   "solo_gm": 1.6933,
+   "solo_sessions": [
+    "1.7007",
+    "1.6859"
+   ]
+  },
+  "CHAMP-512": {
+   "site_gm": 1.421,
+   "solo_gm": 1.4211,
+   "solo_sessions": [
+    "1.4082",
+    "1.4340"
+   ]
+  },
+  "Eijen-512": {
+   "site_gm": 1.2213,
+   "solo_gm": 1.4162,
+   "solo_sessions": [
+    "1.3847",
+    "1.4477"
+   ]
+  },
+  "Eijen-256": {
+   "site_gm": 1.2489,
+   "solo_gm": 1.459,
+   "solo_sessions": [
+    "1.4804",
+    "1.4377"
+   ]
+  },
+  "Eijen-384": {
+   "site_gm": 1.2945,
+   "solo_gm": 1.5005,
+   "solo_sessions": [
+    "1.5310",
+    "1.4700"
+   ]
+  },
+  "Eijen-768": {
+   "site_gm": 1.4341,
+   "solo_gm": 1.6729,
+   "solo_sessions": [
+    "1.7417",
+    "1.6042"
+   ]
+  },
+  "Eijen-1024": {
+   "site_gm": 1.261,
+   "solo_gm": 1.4393,
+   "solo_sessions": [
+    "1.4242",
+    "1.4543"
+   ]
+  },
+  "Iphe-512": {
+   "site_gm": 1.9229,
+   "solo_gm": 7.2466,
+   "solo_sessions": [
+    "7.2421",
+    "7.2511"
+   ]
+  },
+  "Iphe-768": {
+   "site_gm": 1.9477,
+   "solo_gm": 6.977,
+   "solo_sessions": [
+    "7.0139",
+    "6.9400"
+   ]
+  },
+  "Iphe-1024": {
+   "site_gm": 1.4604,
+   "solo_gm": 5.9864,
+   "solo_sessions": [
+    "5.9513",
+    "6.0216"
+   ]
+  },
+  "JuziHash-1024": {
+   "site_gm": 1.2346,
+   "solo_gm": 1.3017,
+   "solo_sessions": [
+    "1.2838",
+    "1.3197"
+   ]
+  },
+  "JuziHash-512": {
+   "site_gm": 1.6111,
+   "solo_gm": 1.6341,
+   "solo_sessions": [
+    "1.5989",
+    "1.6694"
+   ]
+  },
+  "Garnet-768": {
+   "site_gm": 3.926,
+   "solo_gm": 2.2391,
+   "solo_sessions": [
+    "2.2576",
+    "2.2205"
+   ]
+  },
+  "Garnet-512": {
+   "site_gm": 1.8431,
+   "solo_gm": 1.9217,
+   "solo_sessions": [
+    "1.9413",
+    "1.9021"
+   ]
+  },
+  "Garnet-512-Cap512": {
+   "site_gm": 1.8243,
+   "solo_gm": 1.8626,
+   "solo_sessions": [
+    "1.8750",
+    "1.8503"
+   ]
+  },
+  "Garnet-512-Cap640": {
+   "site_gm": 1.842,
+   "solo_gm": 1.8886,
+   "solo_sessions": [
+    "1.8490",
+    "1.9281"
+   ]
+  },
+  "Garnet-512-Cap768": {
+   "site_gm": 1.8009,
+   "solo_gm": 1.8799,
+   "solo_sessions": [
+    "1.8893",
+    "1.8706"
+   ]
+  },
+  "Garnet-512-Cap896": {
+   "site_gm": 1.8493,
+   "solo_gm": 1.9078,
+   "solo_sessions": [
+    "1.9457",
+    "1.8699"
+   ]
+  },
+  "Garnet-1024": {
+   "site_gm": 1.1838,
+   "solo_gm": 1.2112,
+   "solo_sessions": [
+    "1.2034",
+    "1.2190"
+   ]
+  },
+  "C-HASH-512": {
+   "site_gm": 1.2092,
+   "solo_gm": 1.1682,
+   "solo_sessions": [
+    "1.1550",
+    "1.1814"
+   ]
+  },
+  "C-HASH-1024": {
+   "site_gm": 1.3922,
+   "solo_gm": 1.3628,
+   "solo_sessions": [
+    "1.3625",
+    "1.3632"
+   ]
+  },
+  "AFS-TrEDM-512": {
+   "site_gm": 1.0683,
+   "solo_gm": 1.1859,
+   "solo_sessions": [
+    "1.2310",
+    "1.1408"
+   ]
+  },
+  "AFS-TrEDM-768": {
+   "site_gm": 1.145,
+   "solo_gm": 1.1974,
+   "solo_sessions": [
+    "1.1749",
+    "1.2198"
+   ]
+  },
+  "AFS-TrEDM-1024": {
+   "site_gm": 1.1707,
+   "solo_gm": 1.155,
+   "solo_sessions": [
+    "1.1466",
+    "1.1634"
+   ]
+  }
+ },
+ "flips": [
+  {
+   "instance": "Dragon-512",
+   "site_gm": 1.0343,
+   "site_v": "tie",
+   "solo_gm": 1.0507,
+   "solo_v": "win"
+  },
+  {
+   "instance": "Laurus-768",
+   "site_gm": 1.0674,
+   "site_v": "win",
+   "solo_gm": 1.0406,
+   "solo_v": "tie"
+  },
+  {
+   "instance": "XRH-2-768",
+   "site_gm": 1.0442,
+   "site_v": "tie",
+   "solo_gm": 1.0669,
+   "solo_v": "win"
+  },
+  {
+   "instance": "ZC-DMC-1280-1024",
+   "site_gm": 1.1269,
+   "site_v": "win",
+   "solo_gm": 1.0499,
+   "solo_v": "tie"
+  },
+  {
+   "instance": "Dragon-XOF-256",
+   "site_gm": 1.1955,
+   "site_v": "win",
+   "solo_gm": 0.9867,
+   "solo_v": "tie"
+  },
+  {
+   "instance": "Dragon-XOF-384",
+   "site_gm": 1.3305,
+   "site_v": "win",
+   "solo_gm": 1.0142,
+   "solo_v": "tie"
+  },
+  {
+   "instance": "Dragon-XOF-512",
+   "site_gm": 1.4471,
+   "site_v": "win",
+   "solo_gm": 0.9875,
+   "solo_v": "tie"
+  }
+ ],
+ "tally": {
+  "win": 95,
+  "tie": 7
+ }
+}
