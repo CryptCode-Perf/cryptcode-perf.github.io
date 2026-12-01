@@ -99,6 +99,6 @@
  "audit_closure": "2026-11-29",
  "sanitizer_uri": "data/evidence/sanitizer_index.json",
  "sanitizer_note": "C-only ASan/UBSan harness used; official C++ optimized build unavailable because the WSL toolchain has no cc1plus/g++ frontend.",
- "note": "gm/verdict/sha256 reflect the .so files shipped in Mozi-1.0.4.zip (prebuilt/), measured per the package runlog (three independent rounds). Earlier delivery metadata carried results from different rebuilds (rot8/SSE bit-sliced variants, rounds 93/94); those are a different artifact set and must not be trended against these. Cross-protocol numbers (direct-pair vs in-table 8-grade cpB) are likewise not comparable.",
+ "note": "gm/verdict/sha256 reflect the .so files shipped in Mozi-1.0.5.zip (prebuilt/), measured per the package runlog (AB/BA interleaved, 60 rounds x 3 reps; MOZI-512 additionally re-verified solo, median 1.0617 win).",
  "notes": "1.0.5: MOZI-512/768/1024 implementation replaced by single-TU SSE bit-slice core (AVX2 VEX encoding, palignr rotations); remeasured under AB/BA interleaved protocol (60 rounds x 3 reps) vs official opt: 512 gm 1.0467 tie, 768 gm 1.0683 win, 1024 gm 1.0688 win. Sequential-harness order bias (+-8%) documented in evidence/runlog; supersedes 1.0.4 numbers."
 }
