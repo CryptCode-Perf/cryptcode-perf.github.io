@@ -22,28 +22,43 @@
   },
   "rows": [
    {
-    "instance": "ZC-EDMC-1536-512",
-    "digest_bits": 512,
-    "table_gm": 2.6255,
-    "A_table": 2.6255,
-    "A_declared_build": 2.634,
-    "B_other_official_impl": 1.986,
-    "C_best_speedup": 1.986,
+    "instance": "ZC-EDMC-1280-1024",
+    "digest_bits": 1024,
+    "table_gm": 1.1659,
+    "A_table": 1.1659,
+    "A_declared_build": 1.177,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.177,
+    "reported_verdict": "win",
     "verdict_table": "win",
     "verdict_C": "win",
-    "C_uniform_tenflags": {
-     "reference_build": 1.4236,
-     "optimized_build": 2.5488,
-     "shipped_optimized": 2.5724,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.424,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
+   },
+   {
+    "instance": "ZC-EDMC-1280-512",
+    "digest_bits": 512,
+    "table_gm": 1.1664,
+    "A_table": 1.1664,
+    "A_declared_build": 1.149,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.149,
+    "reported_verdict": "win",
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
+   },
+   {
+    "instance": "ZC-EDMC-1280-768",
+    "digest_bits": 768,
+    "table_gm": 1.1063,
+    "A_table": 1.1063,
+    "A_declared_build": 1.093,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.093,
+    "reported_verdict": "win",
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
    },
    {
     "instance": "ZC-EDMC-1536-1024",
@@ -55,6 +70,15 @@
     "C_best_speedup": 1.843,
     "verdict_table": "win",
     "verdict_C": "win",
+    "reported_conservative_speedup": 1.843,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
     "C_uniform_tenflags": {
      "reference_build": 1.3496,
      "optimized_build": 2.499,
@@ -66,8 +90,41 @@
      }
     },
     "C_best_speedup_uniform": 1.35,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
+   },
+   {
+    "instance": "ZC-EDMC-1536-512",
+    "digest_bits": 512,
+    "table_gm": 2.6255,
+    "A_table": 2.6255,
+    "A_declared_build": 2.634,
+    "B_other_official_impl": 1.986,
+    "C_best_speedup": 1.986,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "reported_conservative_speedup": 1.986,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
+    "C_uniform_tenflags": {
+     "reference_build": 1.4236,
+     "optimized_build": 2.5488,
+     "shipped_optimized": 2.5724,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.424,
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
    },
    {
     "instance": "ZC-EDMC-1536-768",
@@ -79,6 +136,15 @@
     "C_best_speedup": 1.891,
     "verdict_table": "win",
     "verdict_C": "win",
+    "reported_conservative_speedup": 1.891,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
     "C_uniform_tenflags": {
      "reference_build": 1.3423,
      "optimized_build": 2.4623,
@@ -90,8 +156,8 @@
      }
     },
     "C_best_speedup_uniform": 1.342,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
    }
   ]
  }

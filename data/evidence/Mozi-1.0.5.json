@@ -126,7 +126,9 @@
     "B_other_official_impl": 4.099,
     "C_best_speedup": 4.099,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.099,
+    "reported_verdict": "win"
    },
    {
     "instance": "MOZI-384-XOF-256",
@@ -137,7 +139,9 @@
     "B_other_official_impl": 4.256,
     "C_best_speedup": 4.256,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.256,
+    "reported_verdict": "win"
    },
    {
     "instance": "MOZI-512-XOF-256",
@@ -148,7 +152,9 @@
     "B_other_official_impl": 4.138,
     "C_best_speedup": 4.138,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.138,
+    "reported_verdict": "win"
    },
    {
     "instance": "MOZI-512-XOF-1024",
@@ -159,7 +165,9 @@
     "B_other_official_impl": 4.043,
     "C_best_speedup": 4.043,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.043,
+    "reported_verdict": "win"
    },
    {
     "instance": "MOZI-512-XOF-2048",
@@ -170,7 +178,9 @@
     "B_other_official_impl": 4.099,
     "C_best_speedup": 4.099,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.099,
+    "reported_verdict": "win"
    },
    {
     "instance": "MOZI-384-XOF-2048",
@@ -181,7 +191,9 @@
     "B_other_official_impl": 4.049,
     "C_best_speedup": 4.049,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 4.049,
+    "reported_verdict": "win"
    }
   ]
  }

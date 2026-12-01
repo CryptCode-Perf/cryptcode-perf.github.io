@@ -31,7 +31,9 @@
     "B_other_official_impl": 2.192,
     "C_best_speedup": 2.192,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.192,
+    "reported_verdict": "win"
    }
   ]
  }

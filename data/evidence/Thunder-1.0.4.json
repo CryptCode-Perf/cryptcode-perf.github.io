@@ -30,7 +30,9 @@
     "B_other_official_impl": 1.822,
     "C_best_speedup": 1.361,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 1.361,
+    "reported_verdict": "win"
    },
    {
     "instance": "Thunder-XOF-384",
@@ -41,7 +43,9 @@
     "B_other_official_impl": 1.634,
     "C_best_speedup": 1.308,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 1.308,
+    "reported_verdict": "win"
    },
    {
     "instance": "Thunder-XOF-256",
@@ -52,7 +56,9 @@
     "B_other_official_impl": 1.494,
     "C_best_speedup": 1.302,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 1.302,
+    "reported_verdict": "win"
    }
   ]
  }

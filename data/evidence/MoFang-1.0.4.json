@@ -31,7 +31,9 @@
     "B_other_official_impl": 4.223,
     "C_best_speedup": 2.865,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.865,
+    "reported_verdict": "win"
    },
    {
     "instance": "MoFang-512",
@@ -42,7 +44,9 @@
     "B_other_official_impl": 4.348,
     "C_best_speedup": 2.811,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.811,
+    "reported_verdict": "win"
    },
    {
     "instance": "MoFang-256",
@@ -53,7 +57,9 @@
     "B_other_official_impl": 4.326,
     "C_best_speedup": 2.77,
     "verdict_table": "win",
-    "verdict_C": "win"
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.77,
+    "reported_verdict": "win"
    }
   ]
  }

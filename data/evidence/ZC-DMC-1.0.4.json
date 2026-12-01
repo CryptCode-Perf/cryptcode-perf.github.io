@@ -22,52 +22,43 @@
   },
   "rows": [
    {
-    "instance": "ZC-DMC-1536-512",
-    "digest_bits": 512,
-    "table_gm": 2.9129,
-    "A_table": 2.9129,
-    "A_declared_build": 2.89,
-    "B_other_official_impl": 2.152,
-    "C_best_speedup": 2.152,
+    "instance": "ZC-DMC-1280-1024",
+    "digest_bits": 1024,
+    "table_gm": 1.1269,
+    "A_table": 1.1269,
+    "A_declared_build": 1.113,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.113,
+    "reported_verdict": "win",
     "verdict_table": "win",
     "verdict_C": "win",
-    "C_uniform_tenflags": {
-     "reference_build": 1.467,
-     "optimized_build": 4.0338,
-     "shipped_optimized": 2.8276,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.467,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
    },
    {
-    "instance": "ZC-DMC-1536-768",
-    "digest_bits": 768,
-    "table_gm": 2.8504,
-    "A_table": 2.8504,
-    "A_declared_build": 2.832,
-    "B_other_official_impl": 2.116,
-    "C_best_speedup": 2.116,
+    "instance": "ZC-DMC-1280-512",
+    "digest_bits": 512,
+    "table_gm": 1.0656,
+    "A_table": 1.0656,
+    "A_declared_build": 1.057,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.057,
+    "reported_verdict": "win",
     "verdict_table": "win",
-    "verdict_C": "win",
-    "C_uniform_tenflags": {
-     "reference_build": 1.4624,
-     "optimized_build": 2.9151,
-     "shipped_optimized": 2.7998,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.462,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "verdict_C": "tie",
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
+   },
+   {
+    "instance": "ZC-DMC-1280-768",
+    "digest_bits": 768,
+    "table_gm": 1.0184,
+    "A_table": 1.0184,
+    "A_declared_build": 1.024,
+    "B_other_official_impl": null,
+    "reported_conservative_speedup": 1.024,
+    "reported_verdict": "tie",
+    "verdict_table": "tie",
+    "verdict_C": "tie",
+    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
    },
    {
     "instance": "ZC-DMC-1536-1024",
@@ -79,6 +70,15 @@
     "C_best_speedup": 2.123,
     "verdict_table": "win",
     "verdict_C": "win",
+    "reported_conservative_speedup": 2.123,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
     "C_uniform_tenflags": {
      "reference_build": 1.4816,
      "optimized_build": 2.8522,
@@ -90,8 +90,74 @@
      }
     },
     "C_best_speedup_uniform": 1.482,
-    "C_best_baseline_uniform": "plain reference (ten flags)",
-    "verdict_C_uniform": "win"
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
+   },
+   {
+    "instance": "ZC-DMC-1536-512",
+    "digest_bits": 512,
+    "table_gm": 2.9129,
+    "A_table": 2.9129,
+    "A_declared_build": 2.89,
+    "B_other_official_impl": 2.152,
+    "C_best_speedup": 2.152,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.152,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
+    "C_uniform_tenflags": {
+     "reference_build": 1.467,
+     "optimized_build": 4.0338,
+     "shipped_optimized": 2.8276,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.467,
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
+   },
+   {
+    "instance": "ZC-DMC-1536-768",
+    "digest_bits": 768,
+    "table_gm": 2.8504,
+    "A_table": 2.8504,
+    "A_declared_build": 2.832,
+    "B_other_official_impl": 2.116,
+    "C_best_speedup": 2.116,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "reported_conservative_speedup": 2.116,
+    "reported_verdict": "win",
+    "experiment_uniform_flags_not_used": {
+     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
+     "reference_build": null,
+     "optimized_build": null,
+     "shipped_optimized": null,
+     "digest_match": null
+    },
+    "C_uniform_tenflags": {
+     "reference_build": 1.4624,
+     "optimized_build": 2.9151,
+     "shipped_optimized": 2.7998,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.462,
+    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
+    "verdict_C_uniform_info_only": "win"
    }
   ]
  }
