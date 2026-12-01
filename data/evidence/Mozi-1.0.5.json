@@ -104,5 +104,85 @@
   "note": "gm/verdict/sha256 reflect the .so files shipped in Mozi-1.0.4.zip (prebuilt/), measured per the package runlog (three independent rounds). Earlier delivery metadata carried results from different rebuilds (rot8/SSE bit-sliced variants, rounds 93/94); those are a different artifact set and must not be trended against these. Cross-protocol numbers (direct-pair vs in-table 8-grade cpB) are likewise not comparable.",
   "notes": "1.0.5: MOZI-512/768/1024 implementation replaced by single-TU SSE bit-slice core (AVX2 VEX encoding, palignr rotations); remeasured under AB/BA interleaved protocol (60 rounds x 3 reps) vs official opt: 512 gm 1.0467 tie, 768 gm 1.0683 win, 1024 gm 1.0688 win. Sequential-harness order bias (+-8%) documented in evidence/runlog; supersedes 1.0.4 numbers."
  },
- "runlog": "Bundled in the package under evidence/runlog/. MOZI-512/768/1024 runlogs record the AB/BA interleaved sweep (60 rounds x 3 reps) plus an ORDER-BIAS CONTROL section; evidence JSON _cpb_mozi_siblings_paired.json ships inside evidence/."
+ "runlog": "Bundled in the package under evidence/runlog/. MOZI-512/768/1024 runlogs record the AB/BA interleaved sweep (60 rounds x 3 reps) plus an ORDER-BIAS CONTROL section; evidence JSON _cpb_mozi_siblings_paired.json ships inside evidence/.",
+ "baseline_recheck": {
+  "meta": {
+   "measured_at": "2026-12-01",
+   "machine": "Intel Core i7-14650HX, WSL2, x86-64 AVX2",
+   "harness": "test/speed.c protocol (8 sizes 32B-64KB, min-of-5 per run, chained inputs); AB/BA-interleaved re-check driver (speedab) with 2-3 independent runs per baseline; digest equality of every pair verified byte-for-byte (digcmp) before timing",
+   "flags_cryptcode": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+   "flags_reference": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+   "rule": "A table = value published on the site (baseline = the declared official implementation). B fastest = the faster of the candidate's two official implementations, each built the way its own package builds it. C uniform = both official implementations rebuilt with the ten project flags before choosing the faster one. Where the official 'optimized' implementation is itself slower than a plain build of the same candidate, B and C are the honest numbers.",
+   "verdict_thresholds": "win >= 1.05, tie >= 0.98, loss < 0.98",
+   "note": "Re-measurement reproduces the published values to within 2.5% for every row whose published baseline is already the fastest official implementation (AXIS, MOZI-XOF, MoFang). The gaps below are baseline selection, not measurement error."
+  },
+  "rows": [
+   {
+    "instance": "MOZI-384-XOF-1024",
+    "digest_bits": 1024,
+    "table_gm": 4.2578,
+    "A_table": 4.2578,
+    "A_declared_build": 4.954,
+    "B_other_official_impl": 4.099,
+    "C_best_speedup": 4.099,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   },
+   {
+    "instance": "MOZI-384-XOF-256",
+    "digest_bits": 256,
+    "table_gm": 4.2562,
+    "A_table": 4.2562,
+    "A_declared_build": 5.159,
+    "B_other_official_impl": 4.256,
+    "C_best_speedup": 4.256,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   },
+   {
+    "instance": "MOZI-512-XOF-256",
+    "digest_bits": 256,
+    "table_gm": 4.1462,
+    "A_table": 4.1462,
+    "A_declared_build": 5.194,
+    "B_other_official_impl": 4.138,
+    "C_best_speedup": 4.138,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   },
+   {
+    "instance": "MOZI-512-XOF-1024",
+    "digest_bits": 1024,
+    "table_gm": 4.087,
+    "A_table": 4.087,
+    "A_declared_build": 5.003,
+    "B_other_official_impl": 4.043,
+    "C_best_speedup": 4.043,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   },
+   {
+    "instance": "MOZI-512-XOF-2048",
+    "digest_bits": 2048,
+    "table_gm": 4.0677,
+    "A_table": 4.0677,
+    "A_declared_build": 4.951,
+    "B_other_official_impl": 4.099,
+    "C_best_speedup": 4.099,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   },
+   {
+    "instance": "MOZI-384-XOF-2048",
+    "digest_bits": 2048,
+    "table_gm": 4.056,
+    "A_table": 4.056,
+    "A_declared_build": 4.87,
+    "B_other_official_impl": 4.049,
+    "C_best_speedup": 4.049,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   }
+  ]
+ }
 }

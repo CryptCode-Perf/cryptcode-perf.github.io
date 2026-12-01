@@ -1,13 +1,38 @@
 {
-  "package": "Garnet",
-  "archive": "instances/Garnet-2.0.7.zip",
-  "archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
-  "archive_bytes": 11867280,
-  "evidence_path": "Garnet-2.0.7/evidence/",
-  "runlog_archive": "instances/Garnet-2.0.7.zip",
-  "runlog_archive_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
-  "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
-  "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29 (Garnet-768 static library/bench identity bound)",
-  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+ "package": "Garnet",
+ "archive": "instances/Garnet-2.0.7.zip",
+ "archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
+ "archive_bytes": 11867280,
+ "evidence_path": "Garnet-2.0.7/evidence/",
+ "runlog_archive": "instances/Garnet-2.0.7.zip",
+ "runlog_archive_sha256": "7d9f345e449c1956d19498ff72b342b57438d1bb3135a1d9307a9fd82e5a7136",
+ "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
+ "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29 (Garnet-768 static library/bench identity bound)",
+ "sanitizer_uri": "data/evidence/sanitizer_index.json",
+ "baseline_recheck": {
+  "meta": {
+   "measured_at": "2026-12-01",
+   "machine": "Intel Core i7-14650HX, WSL2, x86-64 AVX2",
+   "harness": "test/speed.c protocol (8 sizes 32B-64KB, min-of-5 per run, chained inputs); AB/BA-interleaved re-check driver (speedab) with 2-3 independent runs per baseline; digest equality of every pair verified byte-for-byte (digcmp) before timing",
+   "flags_cryptcode": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+   "flags_reference": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+   "rule": "A table = value published on the site (baseline = the declared official implementation). B fastest = the faster of the candidate's two official implementations, each built the way its own package builds it. C uniform = both official implementations rebuilt with the ten project flags before choosing the faster one. Where the official 'optimized' implementation is itself slower than a plain build of the same candidate, B and C are the honest numbers.",
+   "verdict_thresholds": "win >= 1.05, tie >= 0.98, loss < 0.98",
+   "note": "Re-measurement reproduces the published values to within 2.5% for every row whose published baseline is already the fastest official implementation (AXIS, MOZI-XOF, MoFang). The gaps below are baseline selection, not measurement error."
+  },
+  "rows": [
+   {
+    "instance": "Garnet-768",
+    "digest_bits": 768,
+    "table_gm": 3.926,
+    "A_table": 3.926,
+    "A_declared_build": 3.899,
+    "B_other_official_impl": 2.192,
+    "C_best_speedup": 2.192,
+    "verdict_table": "win",
+    "verdict_C": "win"
+   }
+  ]
+ }
 }

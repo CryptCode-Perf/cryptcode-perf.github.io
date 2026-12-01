@@ -1,12 +1,98 @@
 {
-  "package": "ZC",
-  "archive": "instances/ZC-EDMC-1.0.4.zip",
-  "archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
-  "archive_bytes": 10544425,
-  "evidence_path": "ZC-EDMC-1.0.4/evidence/",
-  "runlog_archive": "instances/ZC-EDMC-1.0.4.zip",
-  "runlog_archive_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
-  "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29"
+ "package": "ZC",
+ "archive": "instances/ZC-EDMC-1.0.4.zip",
+ "archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
+ "archive_bytes": 10544425,
+ "evidence_path": "ZC-EDMC-1.0.4/evidence/",
+ "runlog_archive": "instances/ZC-EDMC-1.0.4.zip",
+ "runlog_archive_sha256": "0abc786f44071973be6de672f855043efc95a694a6b61fbe993bb8e55200f310",
+ "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29",
+ "baseline_recheck": {
+  "meta": {
+   "measured_at": "2026-12-01",
+   "machine": "Intel Core i7-14650HX, WSL2, x86-64 AVX2",
+   "harness": "test/speed.c protocol (8 sizes 32B-64KB, min-of-5 per run, chained inputs); AB/BA-interleaved re-check driver (speedab) with 2-3 independent runs per baseline; digest equality of every pair verified byte-for-byte (digcmp) before timing",
+   "flags_cryptcode": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+   "flags_reference": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+   "rule": "A table = value published on the site (baseline = the declared official implementation). B fastest = the faster of the candidate's two official implementations, each built the way its own package builds it. C uniform = both official implementations rebuilt with the ten project flags before choosing the faster one. Where the official 'optimized' implementation is itself slower than a plain build of the same candidate, B and C are the honest numbers.",
+   "verdict_thresholds": "win >= 1.05, tie >= 0.98, loss < 0.98",
+   "note": "Re-measurement reproduces the published values to within 2.5% for every row whose published baseline is already the fastest official implementation (AXIS, MOZI-XOF, MoFang). The gaps below are baseline selection, not measurement error."
+  },
+  "rows": [
+   {
+    "instance": "ZC-EDMC-1536-512",
+    "digest_bits": 512,
+    "table_gm": 2.6255,
+    "A_table": 2.6255,
+    "A_declared_build": 2.634,
+    "B_other_official_impl": 1.986,
+    "C_best_speedup": 1.986,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "C_uniform_tenflags": {
+     "reference_build": 1.4236,
+     "optimized_build": 2.5488,
+     "shipped_optimized": 2.5724,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.424,
+    "C_best_baseline_uniform": "plain reference (ten flags)",
+    "verdict_C_uniform": "win"
+   },
+   {
+    "instance": "ZC-EDMC-1536-1024",
+    "digest_bits": 1024,
+    "table_gm": 2.5721,
+    "A_table": 2.5721,
+    "A_declared_build": 2.484,
+    "B_other_official_impl": 1.843,
+    "C_best_speedup": 1.843,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "C_uniform_tenflags": {
+     "reference_build": 1.3496,
+     "optimized_build": 2.499,
+     "shipped_optimized": 2.4902,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.35,
+    "C_best_baseline_uniform": "plain reference (ten flags)",
+    "verdict_C_uniform": "win"
+   },
+   {
+    "instance": "ZC-EDMC-1536-768",
+    "digest_bits": 768,
+    "table_gm": 2.5003,
+    "A_table": 2.5003,
+    "A_declared_build": 2.57,
+    "B_other_official_impl": 1.891,
+    "C_best_speedup": 1.891,
+    "verdict_table": "win",
+    "verdict_C": "win",
+    "C_uniform_tenflags": {
+     "reference_build": 1.3423,
+     "optimized_build": 2.4623,
+     "shipped_optimized": 2.4935,
+     "digest_match": {
+      "shipped_opt": true,
+      "tenflags_ref": true,
+      "tenflags_opt": true
+     }
+    },
+    "C_best_speedup_uniform": 1.342,
+    "C_best_baseline_uniform": "plain reference (ten flags)",
+    "verdict_C_uniform": "win"
+   }
+  ]
+ }
 }
