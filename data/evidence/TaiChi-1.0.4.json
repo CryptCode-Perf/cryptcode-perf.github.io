@@ -1,12 +1,12 @@
 {
-  "package": "TaiChi",
-  "archive": "instances/TaiChi-1.0.4.zip",
-  "archive_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
-  "archive_bytes": 5229275,
-  "evidence_path": "TaiChi-1.0.4/evidence/",
-  "runlog_archive": "instances/TaiChi-1.0.4.zip",
-  "runlog_archive_sha256": "d0c145b9a5b45bd426862328a490c4315468b76c7f5bf649cc109f933e95ca49",
-  "runlog_uri": "data/evidence/TaiChi-1.0.4.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29"
+ "package": "TaiChi",
+ "archive": "instances/TaiChi-1.0.4.zip",
+ "archive_sha256": "1acdb1ce5943193315f40f4ebba273ca603f0cfc6c71ee1791fa0e73dafa8fb3",
+ "archive_bytes": 5228142,
+ "evidence_path": "TaiChi-1.0.4/evidence/",
+ "runlog_archive": "instances/TaiChi-1.0.4.zip",
+ "runlog_archive_sha256": "d0c145b9a5b45bd426862328a490c4315468b76c7f5bf649cc109f933e95ca49",
+ "runlog_uri": "data/evidence/TaiChi-1.0.4.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29"
 }

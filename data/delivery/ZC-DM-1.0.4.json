@@ -1,54 +1,59 @@
 {
-  "algorithm": "ZC-DM",
-  "version": "1.0.4",
-  "kind": "algorithm-group CAP package",
-  "zip": "instances/ZC-DM-1.0.4.zip",
-  "zip_sha256": "5c24e2f774d44f222dd9300d68e6c4482505e16327a5d7ff7c2855fcd0381a45",
-  "zip_mb": 10.02,
-  "instances": [
-    {
-      "instance": "ZC-DM-1536-512",
-      "bits": 512,
-      "gm_ours_over_official_opt": 1.5271,
-      "sha256_so": "8411bf58fbca3300a78dd55b89f8b25ee933cc24b04da632aee4cd45bd776d05"
-    },
-    {
-      "instance": "ZC-DM-1536-768",
-      "bits": 768,
-      "gm_ours_over_official_opt": 1.2675,
-      "sha256_so": "8411bf58fbca3300a78dd55b89f8b25ee933cc24b04da632aee4cd45bd776d05"
-    },
-    {
-      "instance": "ZC-DM-1536-1024",
-      "bits": 1024,
-      "gm_ours_over_official_opt": 1.175,
-      "sha256_so": "8411bf58fbca3300a78dd55b89f8b25ee933cc24b04da632aee4cd45bd776d05"
-    },
-    {
-      "instance": "ZC-DM-1280-512",
-      "bits": 512,
-      "gm_ours_over_official_opt": 1.1446,
-      "sha256_so": "57a4a95c5cd21f5c72ba61ff22e502d5779850d6d5954fe918da96d7c331a211"
-    },
-    {
-      "instance": "ZC-DM-1280-768",
-      "bits": 768,
-      "gm_ours_over_official_opt": 1.0689,
-      "sha256_so": "57a4a95c5cd21f5c72ba61ff22e502d5779850d6d5954fe918da96d7c331a211"
-    }
-  ],
-  "tiers_in_package_not_on_public_table": [],
-  "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
-  "acceptance": {
-    "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
-    "kat_groups": "18 groups x 4097 vectors, all pass",
-    "differential": "test/differential.py passed",
-    "guard": "guard_check passed for every tier"
+ "algorithm": "ZC-DM",
+ "version": "1.0.4",
+ "kind": "algorithm-group CAP package",
+ "zip": "instances/ZC-DM-1.0.4.zip",
+ "zip_sha256": "f355105ce936f71a1a533b6cdae46133d841eb2dced5df6af220f909be2bc027",
+ "zip_mb": 10.51,
+ "instances": [
+  {
+   "instance": "ZC-DM-1536-512",
+   "bits": 512,
+   "gm_ours_over_official_opt": 2.3857,
+   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   },
-  "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
-  "rebuilt_in_clean_dir": true,
-  "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
-  
-  "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
-  "audit_closure": "2026-11-29"
+  {
+   "instance": "ZC-DM-1536-768",
+   "bits": 768,
+   "gm_ours_over_official_opt": 2.2203,
+   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+  },
+  {
+   "instance": "ZC-DM-1536-1024",
+   "bits": 1024,
+   "gm_ours_over_official_opt": 2.1665,
+   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+  },
+  {
+   "instance": "ZC-DM-1280-512",
+   "bits": 512,
+   "gm_ours_over_official_opt": 1.1871,
+   "sha256_so": "1fc03a4e0863f82af6d7d9c2c84d146d52f935c543cc77fa4feaa3192e8b1bdb",
+   "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+  },
+  {
+   "instance": "ZC-DM-1280-768",
+   "bits": 768,
+   "gm_ours_over_official_opt": 1.0891,
+   "sha256_so": "1fc03a4e0863f82af6d7d9c2c84d146d52f935c543cc77fa4feaa3192e8b1bdb",
+   "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+  }
+ ],
+ "tiers_in_package_not_on_public_table": [],
+ "packaging": "Reference / Optimized / CryptCode implemented in separate directories; CryptCode is built from the shipped JIR-generated assembly + glue by CryptCode_Implementation/<width>/build.sh.",
+ "acceptance": {
+  "clean_dir_build_and_verify": "RC=0 (see acceptance.log)",
+  "kat_groups": "18 groups x 4097 vectors, all pass",
+  "differential": "test/differential.py passed",
+  "guard": "guard_check passed for every tier"
+ },
+ "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
+ "rebuilt_in_clean_dir": true,
+ "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
+ "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
+ "audit_closure": "2026-11-29",
+ "baseline_switch_audit": "2026-12-01: ZC-DM-1280-512, ZC-DM-1280-768, ZC-DM-1536-1024, ZC-DM-1536-512, ZC-DM-1536-768 — comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
 }

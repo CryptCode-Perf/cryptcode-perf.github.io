@@ -1,55 +1,55 @@
 {
-  "algorithm": "QILIN",
-  "version": "1.0.5",
-  "candidate_id": "hash-23",
-  "zip": "instances/QILIN-1.0.5.zip",
-  "zip_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
-  "zip_mb": 5.0,
-  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
-  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
-  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
-  "instances": [
-    {
-      "instance": "QILIN-512",
-      "digest_bits": 512,
-      "gm_ours_vs_official_opt": 1.209687,
-      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
-    },
-    {
-      "instance": "QILIN-768",
-      "digest_bits": 768,
-      "gm_ours_vs_official_opt": 1.269953,
-      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
-    },
-    {
-      "instance": "QILIN-1024",
-      "digest_bits": 1024,
-      "gm_ours_vs_official_opt": 1.230217,
-      "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
-    }
-  ],
-  "acceptance": {
-    "clean_dir_build_and_verify": "passed (RC=0)",
-    "steps": [
-      "three-way build with the package's own flags",
-      "22 padding-boundary lengths, byte-exact diff vs official reference",
-      "golden vectors frozen from the official reference at packaging time",
-      "4097 KAT records x 3 implementations per instance",
-      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
-    ],
-    "reverified_from_zip": true,
-    "sha256sums_checked": true
+ "algorithm": "QILIN",
+ "version": "1.0.5",
+ "candidate_id": "hash-23",
+ "zip": "instances/QILIN-1.0.5.zip",
+ "zip_sha256": "ff28e5266a3d38feaee4a3e8abef5337ac5243cff41f54c699c8494823eebe57",
+ "zip_mb": 5.24,
+ "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+ "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+ "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+ "instances": [
+  {
+   "instance": "QILIN-512",
+   "digest_bits": 512,
+   "gm_ours_vs_official_opt": 1.209687,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
   },
-  "gm_rows": [
-    "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
-    "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
-    "QILIN-512,1.1036",
-    "QILIN-768,1.1292",
-    "QILIN-1024,1.1536"
+  {
+   "instance": "QILIN-768",
+   "digest_bits": 768,
+   "gm_ours_vs_official_opt": 1.269953,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
+  },
+  {
+   "instance": "QILIN-1024",
+   "digest_bits": 1024,
+   "gm_ours_vs_official_opt": 1.230217,
+   "prebuilt_sha256": "0e13a5c27f6a2540202a782e614c4646d53efbc3f054239af5c7ed62cf44a944"
+  }
+ ],
+ "acceptance": {
+  "clean_dir_build_and_verify": "passed (RC=0)",
+  "steps": [
+   "three-way build with the package's own flags",
+   "22 padding-boundary lengths, byte-exact diff vs official reference",
+   "golden vectors frozen from the official reference at packaging time",
+   "4097 KAT records x 3 implementations per instance",
+   "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
   ],
-  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
-  "evidence_uri": "data/evidence/QILIN-1.0.2.json",
-  "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
-  "audit_closure": "2026-11-29",
-  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+  "reverified_from_zip": true,
+  "sha256sums_checked": true
+ },
+ "gm_rows": [
+  "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
+  "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
+  "QILIN-512,1.1036",
+  "QILIN-768,1.1292",
+  "QILIN-1024,1.1536"
+ ],
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+ "evidence_uri": "data/evidence/QILIN-1.0.2.json",
+ "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
+ "audit_closure": "2026-11-29",
+ "sanitizer_uri": "data/evidence/sanitizer_index.json"
 }

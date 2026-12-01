@@ -1,12 +1,12 @@
 {
-  "package": "Pavelor",
-  "archive": "instances/Pavelor-1.0.4.zip",
-  "archive_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
-  "archive_bytes": 5265778,
-  "evidence_path": "Pavelor-1.0.4/evidence/",
-  "runlog_archive": "instances/Pavelor-1.0.4.zip",
-  "runlog_archive_sha256": "7f3688cf42248a5fae2a3f276cc7fdc076b4c791ba19945670ef43f63d1f093e",
-  "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29"
+ "package": "Pavelor",
+ "archive": "instances/Pavelor-1.0.4.zip",
+ "archive_sha256": "27d042e48937f611707826b74d176093c4f45cff591797eb9d99e5190dc02ad3",
+ "archive_bytes": 5264433,
+ "evidence_path": "Pavelor-1.0.4/evidence/",
+ "runlog_archive": "instances/Pavelor-1.0.4.zip",
+ "runlog_archive_sha256": "7f3688cf42248a5fae2a3f276cc7fdc076b4c791ba19945670ef43f63d1f093e",
+ "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29"
 }

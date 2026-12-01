@@ -1,30 +1,31 @@
 {
-  "algorithm": "CHAMP",
-  "version": "1.0.4",
-  "archive": "instances/CHAMP-1.0.4.zip",
-  "archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
-  "instances": {
-    "CHAMP-512": {
-      "ref": "102.817",
-      "opt": "22.784",
-      "our": "17.503",
-      "gm": "1.43",
-      "s4": "1.30",
-      "sha": "d318a504d0dc2fec"
-    },
-    "CHAMP-1024": {
-      "ref": "410.226",
-      "opt": "87.662",
-      "our": "47.526",
-      "gm": "1.73",
-      "s4": "1.84",
-      "sha": "f46983e0ba7b8555"
-    }
+ "algorithm": "CHAMP",
+ "version": "1.0.4",
+ "archive": "instances/CHAMP-1.0.4.zip",
+ "archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
+ "instances": {
+  "CHAMP-512": {
+   "ref": "102.817",
+   "opt": "22.784",
+   "our": "17.503",
+   "gm": "1.43",
+   "s4": "1.30",
+   "sha": "d318a504d0dc2fec"
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
-  "api": "Each implementation is fixed to its named output size and ignores the digest length argument, as documented in the ZIP.",
-  "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
-  
-  "runlog_uri": "data/evidence/CHAMP-1.0.4.json#runlog",
-  "audit_closure": "2026-11-29"
+  "CHAMP-1024": {
+   "ref": "410.226",
+   "opt": "87.662",
+   "our": "47.526",
+   "gm": "1.73",
+   "s4": "1.84",
+   "sha": "f46983e0ba7b8555"
+  }
+ },
+ "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+ "api": "Each implementation is fixed to its named output size and ignores the digest length argument, as documented in the ZIP.",
+ "evidence_uri": "data/evidence/CHAMP-1.0.1.json",
+ "runlog_uri": "data/evidence/CHAMP-1.0.4.json#runlog",
+ "audit_closure": "2026-11-29",
+ "zip_sha256": "5eea55429749a3b0a2a52cb1d2d1bb90ddd4dc344b8e6d471d2a14b8963e8029",
+ "zip_mb": 3.78
 }

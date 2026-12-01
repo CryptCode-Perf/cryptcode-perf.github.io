@@ -1,12 +1,12 @@
 {
-  "package": "Vedak",
-  "archive": "instances/Vedak-1.0.4.zip",
-  "archive_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
-  "archive_bytes": 5319710,
-  "evidence_path": "Vedak-1.0.4/evidence/",
-  "runlog_archive": "instances/Vedak-1.0.4.zip",
-  "runlog_archive_sha256": "46371bc3f46acdae1bfbba8e9ae719debfb082ec0d169e045004901f30e24abc",
-  "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29"
+ "package": "Vedak",
+ "archive": "instances/Vedak-1.0.4.zip",
+ "archive_sha256": "d74f0cc902ff67c81706d6c1bc06b090fe3d61be3a4da9b248af988374bca1ce",
+ "archive_bytes": 5317795,
+ "evidence_path": "Vedak-1.0.4/evidence/",
+ "runlog_archive": "instances/Vedak-1.0.4.zip",
+ "runlog_archive_sha256": "46371bc3f46acdae1bfbba8e9ae719debfb082ec0d169e045004901f30e24abc",
+ "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29"
 }

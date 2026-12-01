@@ -1,37 +1,38 @@
 {
-  "algorithm": "AFS-TrEDM",
-  "version": "1.0.4",
-  "archive": "instances/AFS-TrEDM-1.0.4.zip",
-  "archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
-  "instances": {
-    "AFS-TrEDM-512": {
-      "ref": "18.633",
-      "opt": "5.434",
-      "our": "4.450",
-      "gm": "1.21",
-      "s4": "1.22",
-      "sha": "8f09e3b681795e49"
-    },
-    "AFS-TrEDM-768": {
-      "ref": "40.249",
-      "opt": "11.378",
-      "our": "9.277",
-      "gm": "1.21",
-      "s4": "1.23",
-      "sha": "0a6b5280739c7ef1"
-    },
-    "AFS-TrEDM-1024": {
-      "ref": "70.794",
-      "opt": "19.341",
-      "our": "16.183",
-      "gm": "1.19",
-      "s4": "1.20",
-      "sha": "eaf4dfd0f466e04f"
-    }
+ "algorithm": "AFS-TrEDM",
+ "version": "1.0.4",
+ "archive": "instances/AFS-TrEDM-1.0.4.zip",
+ "archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
+ "instances": {
+  "AFS-TrEDM-512": {
+   "ref": "18.633",
+   "opt": "5.434",
+   "our": "4.450",
+   "gm": "1.21",
+   "s4": "1.22",
+   "sha": "8f09e3b681795e49"
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-selected. GM is the three-round eight-size geometric mean for official-vs-selected. See ZIP results for raw data.",
-  "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
-  
-  "runlog_uri": "data/evidence/AFS-TrEDM-1.0.4.json#runlog",
-  "audit_closure": "2026-11-29"
+  "AFS-TrEDM-768": {
+   "ref": "40.249",
+   "opt": "11.378",
+   "our": "9.277",
+   "gm": "1.21",
+   "s4": "1.23",
+   "sha": "0a6b5280739c7ef1"
+  },
+  "AFS-TrEDM-1024": {
+   "ref": "70.794",
+   "opt": "19.341",
+   "our": "16.183",
+   "gm": "1.19",
+   "s4": "1.20",
+   "sha": "eaf4dfd0f466e04f"
+  }
+ },
+ "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-selected. GM is the three-round eight-size geometric mean for official-vs-selected. See ZIP results for raw data.",
+ "evidence_uri": "data/evidence/AFS-TrEDM-1.0.1.json",
+ "runlog_uri": "data/evidence/AFS-TrEDM-1.0.4.json#runlog",
+ "audit_closure": "2026-11-29",
+ "zip_sha256": "56c731d5593ce0e490c03fa94a8a4363862517792d7fd3f147d730e4a9972fd8",
+ "zip_mb": 6.16
 }

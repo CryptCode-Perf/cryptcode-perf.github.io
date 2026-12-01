@@ -1,55 +1,54 @@
 {
-  "algorithm": "Vedak",
-  "version": "1.0.4",
-  "candidate_id": "hash-27",
-  "zip": "instances/Vedak-1.0.4.zip",
-  "zip_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
-  "zip_mb": 5.07,
-  "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
-  "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
-  "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
-  "instances": [
-    {
-      "instance": "Vedak-512",
-      "digest_bits": 512,
-      "gm_ours_vs_official_opt": 1.1323,
-      "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
-    },
-    {
-      "instance": "Vedak-768",
-      "digest_bits": 768,
-      "gm_ours_vs_official_opt": 1.1044,
-      "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
-    },
-    {
-      "instance": "Vedak-1024",
-      "digest_bits": 1024,
-      "gm_ours_vs_official_opt": 1.0913,
-      "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
-    }
-  ],
-  "acceptance": {
-    "clean_dir_build_and_verify": "passed (RC=0)",
-    "steps": [
-      "three-way build with the package's own flags",
-      "22 padding-boundary lengths, byte-exact diff vs official reference",
-      "golden vectors frozen from the official reference at packaging time",
-      "4097 KAT records x 3 implementations per instance",
-      "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
-    ],
-    "reverified_from_zip": true,
-    "sha256sums_checked": true
+ "algorithm": "Vedak",
+ "version": "1.0.4",
+ "candidate_id": "hash-27",
+ "zip": "instances/Vedak-1.0.4.zip",
+ "zip_sha256": "d74f0cc902ff67c81706d6c1bc06b090fe3d61be3a4da9b248af988374bca1ce",
+ "zip_mb": 5.32,
+ "packaging": "CAP layout: Reference_Implementation / Optimized_Implementation / CryptCode_Implementation per instance, official KAT, test/{vec,speed,kat_check,golden} and build_and_verify.sh",
+ "official_ten_flags": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra",
+ "reference_flags": "-std=c99 -Wpedantic -Wall -Wextra -O2",
+ "instances": [
+  {
+   "instance": "Vedak-512",
+   "digest_bits": 512,
+   "gm_ours_vs_official_opt": 1.1323,
+   "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
   },
-  "gm_rows": [
-    "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
-    "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
-    "Vedak-512,1.1323",
-    "Vedak-768,1.1044",
-    "Vedak-1024,1.0913"
+  {
+   "instance": "Vedak-768",
+   "digest_bits": 768,
+   "gm_ours_vs_official_opt": 1.1044,
+   "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
+  },
+  {
+   "instance": "Vedak-1024",
+   "digest_bits": 1024,
+   "gm_ours_vs_official_opt": 1.0913,
+   "prebuilt_sha256": "b6be104e76805ba20553610b6db2ab1562e8954d3339a9236f537db311c7982d"
+  }
+ ],
+ "acceptance": {
+  "clean_dir_build_and_verify": "passed (RC=0)",
+  "steps": [
+   "three-way build with the package's own flags",
+   "22 padding-boundary lengths, byte-exact diff vs official reference",
+   "golden vectors frozen from the official reference at packaging time",
+   "4097 KAT records x 3 implementations per instance",
+   "speed measurement (TSC ticks/B, min-of-5, 3 repetitions)"
   ],
-  "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
-  "evidence_uri": "data/evidence/Vedak-1.0.1.json",
-  
-  "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
-  "audit_closure": "2026-11-29"
+  "reverified_from_zip": true,
+  "sha256sums_checked": true
+ },
+ "gm_rows": [
+  "speedup = official_optimized_time / cryptcode_time, per grade S1..S8 (32 B .. 65536 B).",
+  "GM = geometric mean over the eight grades. Win line 1.05, tie band 0.98-1.05",
+  "Vedak-512,1.1323",
+  "Vedak-768,1.1044",
+  "Vedak-1024,1.0913"
+ ],
+ "provenance_uri": "https://github.com/CryptCode-Perf/cryptcode-perf.github.io",
+ "evidence_uri": "data/evidence/Vedak-1.0.1.json",
+ "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
+ "audit_closure": "2026-11-29"
 }

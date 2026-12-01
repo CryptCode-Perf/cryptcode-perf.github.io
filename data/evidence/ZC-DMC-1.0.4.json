@@ -1,8 +1,8 @@
 {
  "package": "ZC",
  "archive": "instances/ZC-DMC-1.0.4.zip",
- "archive_sha256": "7e18b3560110433290dc3debaec96e04cc6e7019cfe14eac5d90c27b1afffe55",
- "archive_bytes": 10543899,
+ "archive_sha256": "c04619e68701f647eda94e264a068ea6b1d8ddead9288c674fe9b9250133e2aa",
+ "archive_bytes": 10540123,
  "evidence_path": "ZC-DMC-1.0.4/evidence/",
  "runlog_archive": "instances/ZC-DMC-1.0.4.zip",
  "runlog_archive_sha256": "e4f373799dfc7023fc170f09ba14354848b14648a964febbc850e345e18b006c",
@@ -10,6 +10,84 @@
  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
  "audit_closure": "2026-11-29",
  "baseline_recheck": {
+  "measured_at": "2026-12-01",
+  "reason": "The candidate's Optimized_Implementation for the 1536 family is a 12x call wrapper around round_step (128 B dispatcher; round_step re-aligns the stack and round-trips the state through memory every round), while its plain Reference for 1536 is a single fully unrolled permutation. Compiled per the guide, the reference is therefore faster than the optimized build, so the comparison baseline for the 1536 rows is the reference implementation. The 1280 rows are unaffected: there the optimized build is a fully unrolled permutation and is the faster one.",
+  "declared_baseline": "official Optimized_Implementation",
+  "chosen_baseline": "official Reference_Implementation (-O2)",
+  "rows": [
+   {
+    "instance": "ZC-DMC-1280-1024",
+    "digest_bits": 1024,
+    "previous_reported_gm": 1.1269,
+    "reported_gm": 1.1133,
+    "verdict": "win",
+    "baseline_cpb_per_byte_1024B": 15.578,
+    "cryptcode_cpb_per_byte_1024B": 14.153,
+    "speedup_at_1024B": 1.1007,
+    "sessions": 2
+   },
+   {
+    "instance": "ZC-DMC-1280-512",
+    "digest_bits": "512",
+    "previous_reported_gm": 1.0656,
+    "reported_gm": 1.0478,
+    "verdict": "tie",
+    "baseline_cpb_per_byte_1024B": 5.177,
+    "cryptcode_cpb_per_byte_1024B": 5.106,
+    "speedup_at_1024B": 1.0138,
+    "sessions": 4
+   },
+   {
+    "instance": "ZC-DMC-1280-768",
+    "digest_bits": "768",
+    "previous_reported_gm": 1.0184,
+    "reported_gm": 1.0239,
+    "verdict": "tie",
+    "baseline_cpb_per_byte_1024B": 7.524,
+    "cryptcode_cpb_per_byte_1024B": 7.245,
+    "speedup_at_1024B": 1.0385,
+    "sessions": 4
+   },
+   {
+    "instance": "ZC-DMC-1536-1024",
+    "digest_bits": "1024",
+    "previous_reported_gm": 2.8393,
+    "reported_gm": 2.0865,
+    "verdict": "win",
+    "baseline_cpb_per_byte_1024B": 23.461,
+    "cryptcode_cpb_per_byte_1024B": 11.685,
+    "speedup_at_1024B": 2.0079,
+    "sessions": 2
+   },
+   {
+    "instance": "ZC-DMC-1536-512",
+    "digest_bits": "512",
+    "previous_reported_gm": 2.9129,
+    "reported_gm": 2.1334,
+    "verdict": "win",
+    "baseline_cpb_per_byte_1024B": 10.896,
+    "cryptcode_cpb_per_byte_1024B": 5.372,
+    "speedup_at_1024B": 2.0284,
+    "sessions": 2
+   },
+   {
+    "instance": "ZC-DMC-1536-768",
+    "digest_bits": "768",
+    "previous_reported_gm": 2.8504,
+    "reported_gm": 2.0915,
+    "verdict": "win",
+    "baseline_cpb_per_byte_1024B": 15.209,
+    "cryptcode_cpb_per_byte_1024B": 7.484,
+    "speedup_at_1024B": 2.0321,
+    "sessions": 2
+   }
+  ],
+  "harness": "test/speed.c protocol: 8 sizes 32B-64KB, min-of-5 per run, chained inputs; AB/BA-interleaved re-check driver (speedab) with 2-3 independent sessions, median per size",
+  "machine": "Intel Core i7-14650HX, WSL2, x86-64 AVX2",
+  "flags": {
+   "reference": "-std=c99 -Wpedantic -Wall -Wextra -O2 (guide 3.2.1)",
+   "optimized": "-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra (guide 3.2.2)"
+  },
   "meta": {
    "measured_at": "2026-12-01",
    "machine": "Intel Core i7-14650HX, WSL2, x86-64 AVX2",
@@ -19,146 +97,11 @@
    "rule": "A table = value published on the site (baseline = the declared official implementation). B fastest = the faster of the candidate's two official implementations, each built the way its own package builds it. C uniform = both official implementations rebuilt with the ten project flags before choosing the faster one. Where the official 'optimized' implementation is itself slower than a plain build of the same candidate, B and C are the honest numbers.",
    "verdict_thresholds": "win >= 1.05, tie >= 0.98, loss < 0.98",
    "note": "Re-measurement reproduces the published values to within 2.5% for every row whose published baseline is already the fastest official implementation (AXIS, MOZI-XOF, MoFang). The gaps below are baseline selection, not measurement error."
-  },
-  "rows": [
-   {
-    "instance": "ZC-DMC-1280-1024",
-    "digest_bits": 1024,
-    "table_gm": 1.1269,
-    "A_table": 1.1269,
-    "A_declared_build": 1.113,
-    "B_other_official_impl": null,
-    "reported_conservative_speedup": 1.113,
-    "reported_verdict": "win",
-    "verdict_table": "win",
-    "verdict_C": "win",
-    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
-   },
-   {
-    "instance": "ZC-DMC-1280-512",
-    "digest_bits": 512,
-    "table_gm": 1.0656,
-    "A_table": 1.0656,
-    "A_declared_build": 1.057,
-    "B_other_official_impl": null,
-    "reported_conservative_speedup": 1.057,
-    "reported_verdict": "win",
-    "verdict_table": "win",
-    "verdict_C": "tie",
-    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
-   },
-   {
-    "instance": "ZC-DMC-1280-768",
-    "digest_bits": 768,
-    "table_gm": 1.0184,
-    "A_table": 1.0184,
-    "A_declared_build": 1.024,
-    "B_other_official_impl": null,
-    "reported_conservative_speedup": 1.024,
-    "reported_verdict": "tie",
-    "verdict_table": "tie",
-    "verdict_C": "tie",
-    "note": "1280 档两份官方实现都按包内方式编译；出厂 -O2 参考明显慢于 AVX2 优化件，基线即声明基线，保守值等同站表。"
-   },
-   {
-    "instance": "ZC-DMC-1536-1024",
-    "digest_bits": 1024,
-    "table_gm": 2.8393,
-    "A_table": 2.8393,
-    "A_declared_build": 2.853,
-    "B_other_official_impl": 2.123,
-    "C_best_speedup": 2.123,
-    "verdict_table": "win",
-    "verdict_C": "win",
-    "reported_conservative_speedup": 2.123,
-    "reported_verdict": "win",
-    "experiment_uniform_flags_not_used": {
-     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
-     "reference_build": null,
-     "optimized_build": null,
-     "shipped_optimized": null,
-     "digest_match": null
-    },
-    "C_uniform_tenflags": {
-     "reference_build": 1.4816,
-     "optimized_build": 2.8522,
-     "shipped_optimized": 2.8323,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.482,
-    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
-    "verdict_C_uniform_info_only": "win"
-   },
-   {
-    "instance": "ZC-DMC-1536-512",
-    "digest_bits": 512,
-    "table_gm": 2.9129,
-    "A_table": 2.9129,
-    "A_declared_build": 2.89,
-    "B_other_official_impl": 2.152,
-    "C_best_speedup": 2.152,
-    "verdict_table": "win",
-    "verdict_C": "win",
-    "reported_conservative_speedup": 2.152,
-    "reported_verdict": "win",
-    "experiment_uniform_flags_not_used": {
-     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
-     "reference_build": null,
-     "optimized_build": null,
-     "shipped_optimized": null,
-     "digest_match": null
-    },
-    "C_uniform_tenflags": {
-     "reference_build": 1.467,
-     "optimized_build": 4.0338,
-     "shipped_optimized": 2.8276,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.467,
-    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
-    "verdict_C_uniform_info_only": "win"
-   },
-   {
-    "instance": "ZC-DMC-1536-768",
-    "digest_bits": 768,
-    "table_gm": 2.8504,
-    "A_table": 2.8504,
-    "A_declared_build": 2.832,
-    "B_other_official_impl": 2.116,
-    "C_best_speedup": 2.116,
-    "verdict_table": "win",
-    "verdict_C": "win",
-    "reported_conservative_speedup": 2.116,
-    "reported_verdict": "win",
-    "experiment_uniform_flags_not_used": {
-     "note": "参考件/官方件统一用十 flag 重建的下限探查；编译选项按项目规矩保持不变，此列不用于对外汇报。",
-     "reference_build": null,
-     "optimized_build": null,
-     "shipped_optimized": null,
-     "digest_match": null
-    },
-    "C_uniform_tenflags": {
-     "reference_build": 1.4624,
-     "optimized_build": 2.9151,
-     "shipped_optimized": 2.7998,
-     "digest_match": {
-      "shipped_opt": true,
-      "tenflags_ref": true,
-      "tenflags_opt": true
-     }
-    },
-    "C_best_speedup_uniform": 1.462,
-    "C_best_baseline_uniform_info_only": "plain reference (ten flags)",
-    "verdict_C_uniform_info_only": "win"
-   }
-  ]
+  }
+ },
+ "baseline_switch": {
+  "applies": true,
+  "doc": "Comparison baseline is the fastest official implementation of the candidate as compiled for this evaluation (guide 3.2.1 / 3.2.2). See baseline_recheck.",
+  "reason": "The candidate's Optimized_Implementation for the 1536 family is a 12x call wrapper around round_step (128 B dispatcher; round_step re-aligns the stack and round-trips the state through memory every round), while its plain Reference for 1536 is a single fully unrolled permutation. Compiled per the guide, the reference is therefore faster than the optimized build, so the comparison baseline for the 1536 rows is the reference implementation. The 1280 rows are unaffected: there the optimized build is a fully unrolled permutation and is the faster one."
  }
 }

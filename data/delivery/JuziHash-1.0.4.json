@@ -1,29 +1,30 @@
 {
-  "algorithm": "JuziHash",
-  "version": "1.0.4",
-  "archive": "instances/JuziHash-1.0.4.zip",
-  "archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
-  "instances": {
-    "JuziHash-512": {
-      "ref": "57.176",
-      "opt": "3.781",
-      "our": "2.425",
-      "gm": "1.56",
-      "s4": "1.56",
-      "sha": "7cb46cdc560d9d19"
-    },
-    "JuziHash-1024": {
-      "ref": "58.846",
-      "opt": "3.853",
-      "our": "3.168",
-      "gm": "1.21",
-      "s4": "1.22",
-      "sha": "18ade378b81f94ba"
-    }
+ "algorithm": "JuziHash",
+ "version": "1.0.4",
+ "archive": "instances/JuziHash-1.0.4.zip",
+ "archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
+ "instances": {
+  "JuziHash-512": {
+   "ref": "57.176",
+   "opt": "3.781",
+   "our": "2.425",
+   "gm": "1.56",
+   "s4": "1.56",
+   "sha": "7cb46cdc560d9d19"
   },
-  "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
-  "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
-  
-  "runlog_uri": "data/evidence/JuziHash-1.0.4.json#runlog",
-  "audit_closure": "2026-11-29"
+  "JuziHash-1024": {
+   "ref": "58.846",
+   "opt": "3.853",
+   "our": "3.168",
+   "gm": "1.21",
+   "s4": "1.22",
+   "sha": "18ade378b81f94ba"
+  }
+ },
+ "method": "Elapsed nanoseconds per byte at 1024-byte input; reference-vs-official sampled separately from official-vs-CryptCode. GM is the three-round eight-size geometric mean. See ZIP results for raw data.",
+ "evidence_uri": "data/evidence/JuziHash-1.0.1.json",
+ "runlog_uri": "data/evidence/JuziHash-1.0.4.json#runlog",
+ "audit_closure": "2026-11-29",
+ "zip_sha256": "58528a4b072df82b19991da9309544885c74189b1b9388a057b399cfe71e7af1",
+ "zip_mb": 3.82
 }

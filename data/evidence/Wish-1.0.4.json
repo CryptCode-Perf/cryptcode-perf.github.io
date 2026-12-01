@@ -1,12 +1,12 @@
 {
-  "package": "Wish",
-  "archive": "instances/Wish-1.0.4.zip",
-  "archive_sha256": "c91b3f08149e7d7a8b09679b105a5e47cb5ab012d850e916dcbf988f64d10136",
-  "archive_bytes": 6912600,
-  "evidence_path": "Wish-1.0.4/evidence/",
-  "runlog_archive": "instances/Wish-1.0.4.zip",
-  "runlog_archive_sha256": "548b9da3ebb2e5d6cc5bf34a412092412ca1de5e78db078d96f2fb4f3514385c",
-  "runlog_uri": "data/evidence/Wish-1.0.4.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29"
+ "package": "Wish",
+ "archive": "instances/Wish-1.0.4.zip",
+ "archive_sha256": "caa0cf4bcac0da731cfb309fa1c86ba27e90383c428d5845577d3efb8a009a30",
+ "archive_bytes": 6911461,
+ "evidence_path": "Wish-1.0.4/evidence/",
+ "runlog_archive": "instances/Wish-1.0.4.zip",
+ "runlog_archive_sha256": "548b9da3ebb2e5d6cc5bf34a412092412ca1de5e78db078d96f2fb4f3514385c",
+ "runlog_uri": "data/evidence/Wish-1.0.4.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29"
 }

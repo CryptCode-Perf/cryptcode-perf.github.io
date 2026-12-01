@@ -1,13 +1,13 @@
 {
-  "package": "QILIN",
-  "archive": "instances/QILIN-1.0.5.zip",
-  "archive_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
-  "archive_bytes": 5245997,
-  "evidence_path": "QILIN-1.0.5/evidence/",
-  "runlog_archive": "instances/QILIN-1.0.5.zip",
-  "runlog_archive_sha256": "e4c033dcd3774af3d14eb4eb620e1a07d623721d2be85f3ce8a18646b8d02dfc",
-  "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
-  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-  "audit_closure": "2026-11-29",
-  "sanitizer_uri": "data/evidence/sanitizer_index.json"
+ "package": "QILIN",
+ "archive": "instances/QILIN-1.0.5.zip",
+ "archive_sha256": "ff28e5266a3d38feaee4a3e8abef5337ac5243cff41f54c699c8494823eebe57",
+ "archive_bytes": 5244729,
+ "evidence_path": "QILIN-1.0.5/evidence/",
+ "runlog_archive": "instances/QILIN-1.0.5.zip",
+ "runlog_archive_sha256": "e4c033dcd3774af3d14eb4eb620e1a07d623721d2be85f3ce8a18646b8d02dfc",
+ "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-11-29",
+ "sanitizer_uri": "data/evidence/sanitizer_index.json"
 }

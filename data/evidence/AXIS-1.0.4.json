@@ -1,8 +1,8 @@
 {
  "package": "AXIS",
  "archive": "instances/AXIS-1.0.4.zip",
- "archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
- "archive_bytes": 6007177,
+ "archive_sha256": "138e38e7caf0ab59188fc15f29a888a3c6e6bf15d4e6b3820df5c8fb57422788",
+ "archive_bytes": 5997437,
  "evidence_path": "AXIS-1.0.4/evidence/",
  "runlog_archive": "instances/AXIS-1.0.4.zip",
  "runlog_archive_sha256": "29bff3994d5c7e9098ae21b69dd81b155d435dedffa46ef551b02c07fa2419fa",
