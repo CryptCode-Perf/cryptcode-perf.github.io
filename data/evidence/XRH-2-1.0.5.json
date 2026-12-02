@@ -1,0 +1,13 @@
+{
+ "package": "XRH",
+ "archive": "instances/XRH-2-1.0.5.zip",
+ "archive_sha256": "ee258b9ab39d8a824b44155c01f95c66708ec35247c050aace0e5a27979b2d06",
+ "archive_bytes": 3778579,
+ "evidence_path": "XRH-2-1.0.5/evidence/",
+ "runlog_archive": "instances/XRH-2-1.0.5.zip",
+ "runlog_archive_sha256": "5e92c14a70c715ccc37e72f96c3c84ce6821934980f109238810a203c26442e6",
+ "runlog_uri": "data/evidence/XRH-2-1.0.5.json#runlog",
+ "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+ "audit_closure": "2026-12-02",
+ "addendum_2026_12_02": "XRH-2 tiers re-built with a scratch-resident state layout: absorb, feed-forward and squeeze all operate on the 4x5 vector layout, removing the two transposes that used to bracket every permutation. Full official KAT 4097/4097 per tier, differential 2880 cases against both official builds, ASan+UBSan clean; GM re-measured over three sessions."
+}
