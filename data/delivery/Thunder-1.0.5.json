@@ -36,5 +36,9 @@
  "zip_mb": 6.03,
  "evidence_uri": "data/evidence/Thunder-1.0.1.json",
  "runlog_uri": "data/evidence/Thunder-1.0.4.json#runlog",
- "audit_closure": "2026-11-29"
+ "audit_closure": "2026-11-29",
+ "package": "Thunder-1.0.5",
+ "addendum_2026_12_02": {
+  "note": "new non-XOF tiers added to this package: ; each passes full KAT 4097, differential 2896 cases against both official builds, and ASan+UBSan 2880 cases"
+ }
 }

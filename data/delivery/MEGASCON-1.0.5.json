@@ -64,5 +64,9 @@
  "evidence_uri": "data/evidence/MEGASCON-1.0.1.json",
  "runlog_uri": "data/evidence/MEGASCON-1.0.4.json#runlog",
  "audit_closure": "2026-11-29",
- "baseline_switch_audit": "2026-12-01: MEGASCON-384-XOF-1024, MEGASCON-384-XOF-2048, MEGASCON-384-XOF-256, MEGASCON-512-XOF-1024, MEGASCON-512-XOF-2048, MEGASCON-512-XOF-256 — comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+ "baseline_switch_audit": "2026-12-01: MEGASCON-384-XOF-1024, MEGASCON-384-XOF-2048, MEGASCON-384-XOF-256, MEGASCON-512-XOF-1024, MEGASCON-512-XOF-2048, MEGASCON-512-XOF-256 — comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)",
+ "package": "MEGASCON-1.0.5",
+ "addendum_2026_12_02": {
+  "note": "new non-XOF tiers added to this package: ; each passes full KAT 4097, differential 2896 cases against both official builds, and ASan+UBSan 2880 cases"
+ }
 }
