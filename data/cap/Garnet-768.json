@@ -164,5 +164,6 @@
     "one algorithm-version package covers the accepted instanceo longer referenced by the table",
     "builds run under WSL gcc 14.2.0 on Linux 6.18 (WSL2), Intel i7-14650HX; MinGW cannot assemble the vendor .S",
     "prebuilt libraries are hash-bound to source and flags; only freshly built libraries were measured"
-  ]
+  ],
+  "baseline_switch": "declared baseline = official Optimized_Implementation; effective baseline = official Reference_Implementation (-O2), because the .S optimized port has aesenc = 0 and is 1.81x slower than the reference once both are compiled per the guide. gm versus the baseline = 2.1711 (s4 2.067); gm versus the official optimized build would be 3.9318 (s4 3.75) and is kept only as provenance."
 }

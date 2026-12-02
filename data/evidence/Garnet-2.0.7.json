@@ -20,12 +20,13 @@
     "instance": "Garnet-768",
     "digest_bits": 768,
     "previous_reported_gm": 3.926,
-    "reported_gm": 2.192,
+    "reported_gm": 2.1711,
     "verdict": "win",
-    "baseline_cpb_per_byte_1024B": null,
-    "cryptcode_cpb_per_byte_1024B": null,
-    "speedup_at_1024B": null,
-    "sessions": 2
+    "baseline_cpb_per_byte_1024B": 31,
+    "cryptcode_cpb_per_byte_1024B": 15,
+    "speedup_at_1024B": 2.067,
+    "sessions": 5,
+    "note": "source: Garnet-768-tier/results/perf_raw.csv shipped in the package (3 rounds x 8 sizes, TSC ticks/byte), medians per size; GM(reference/cryptcode) = 2.1711, GM(official/cryptcode) = 3.9260, GM(official/reference) = 1.8083. Independent re-check 2026-12-02 on the same prebuilt bench binaries, 5 sessions: GM 2.2291 (sessions 2.2291/2.1440/2.3043/2.2228/2.2932), s4 median 2.286, cpB@1024 ref 48 / official 81 / ours 20 — same direction, every session above 1.05. The two perf_raw.csv copies inside the package (tier/results and evidence/) differ by less than 1% and both give GM(reference/cryptcode) = 2.17."
    }
   ],
   "harness": "test/speed.c protocol: 8 sizes 32B-64KB, min-of-5 per run, chained inputs; AB/BA-interleaved re-check driver (speedab) with 2-3 independent sessions, median per size",
