@@ -1,44 +1,44 @@
 {
- "algorithm": "ZC-DM",
- "version": "1.0.4",
+ "algorithm": "ZC-DMC",
+ "version": "1.0.5",
  "kind": "algorithm-group CAP package",
- "zip": "instances/ZC-DM-1.0.4.zip",
- "zip_sha256": "f355105ce936f71a1a533b6cdae46133d841eb2dced5df6af220f909be2bc027",
- "zip_mb": 10.51,
+ "zip": "instances/ZC-DMC-1.0.5.zip",
+ "zip_sha256": "129bbc758b670ed0d5459c890ce4999d0fd87791c46811808faa79257e95922f",
+ "zip_mb": 10.55,
  "instances": [
   {
-   "instance": "ZC-DM-1536-512",
-   "bits": 512,
-   "gm_ours_over_official_opt": 2.3857,
-   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "instance": "ZC-DMC-1536-512",
+   "bits": null,
+   "gm_ours_over_official_opt": 2.9129,
+   "sha256_so": "e1f6ec7dd738ec01b9646afa7e1a27f26b75fa031769982fcf7addcca69347e1",
    "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   },
   {
-   "instance": "ZC-DM-1536-768",
-   "bits": 768,
-   "gm_ours_over_official_opt": 2.2203,
-   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "instance": "ZC-DMC-1536-768",
+   "bits": null,
+   "gm_ours_over_official_opt": 2.8504,
+   "sha256_so": "e1f6ec7dd738ec01b9646afa7e1a27f26b75fa031769982fcf7addcca69347e1",
    "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   },
   {
-   "instance": "ZC-DM-1536-1024",
-   "bits": 1024,
-   "gm_ours_over_official_opt": 2.1665,
-   "sha256_so": "fadc98d39190f756c042e5be5ee5d313e5729b47e6bb930bb030bf11f5696576",
+   "instance": "ZC-DMC-1536-1024",
+   "bits": null,
+   "gm_ours_over_official_opt": 2.8393,
+   "sha256_so": "e1f6ec7dd738ec01b9646afa7e1a27f26b75fa031769982fcf7addcca69347e1",
    "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   },
   {
-   "instance": "ZC-DM-1280-512",
-   "bits": 512,
-   "gm_ours_over_official_opt": 1.1871,
-   "sha256_so": "1fc03a4e0863f82af6d7d9c2c84d146d52f935c543cc77fa4feaa3192e8b1bdb",
+   "instance": "ZC-DMC-1280-512",
+   "bits": null,
+   "gm_ours_over_official_opt": 1.165,
+   "sha256_so": "ff56abe94aa0e72639ce0a9355d489f7d1fe2132da87b867fbf629eb879e50fa",
    "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   },
   {
-   "instance": "ZC-DM-1280-768",
-   "bits": 768,
-   "gm_ours_over_official_opt": 1.0891,
-   "sha256_so": "1fc03a4e0863f82af6d7d9c2c84d146d52f935c543cc77fa4feaa3192e8b1bdb",
+   "instance": "ZC-DMC-1280-768",
+   "bits": null,
+   "gm_ours_over_official_opt": 1.1124,
+   "sha256_so": "ff56abe94aa0e72639ce0a9355d489f7d1fe2132da87b867fbf629eb879e50fa",
    "baseline": "comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
   }
  ],
@@ -52,8 +52,8 @@
  },
  "flags": "official ten flags (-O3 -march=x86-64 -mavx2 -mtune=native -flto -fomit-frame-pointer -std=c99 -Wpedantic -Wall -Wextra)",
  "rebuilt_in_clean_dir": true,
- "evidence_uri": "data/evidence/ZC-DM-1.0.1.json",
- "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
+ "evidence_uri": "data/evidence/ZC-DMC-1.0.1.json",
+ "runlog_uri": "data/evidence/ZC-DMC-1.0.4.json#runlog",
  "audit_closure": "2026-11-29",
- "baseline_switch_audit": "2026-12-01: ZC-DM-1280-512, ZC-DM-1280-768, ZC-DM-1536-1024, ZC-DM-1536-512, ZC-DM-1536-768 — comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags)"
+ "baseline_switch_audit": "2026-12-01: ZC-DMC-1280-512, ZC-DMC-1280-768, ZC-DMC-1536-1024, ZC-DMC-1536-512, ZC-DMC-1536-768 — comparison baseline is the fastest official implementation of this candidate as compiled for the evaluation (guide 3.2.1 reference flags / 3.2.2 optimized flags) 2026-12-02: 1280 tiers rebuilt with the fused absorb kernel; GM re-measured over three sessions."
 }

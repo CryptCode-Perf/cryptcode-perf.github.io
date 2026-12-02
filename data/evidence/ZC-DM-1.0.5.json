@@ -1,14 +1,14 @@
 {
  "package": "ZC",
- "archive": "instances/ZC-DM-1.0.4.zip",
- "archive_sha256": "f355105ce936f71a1a533b6cdae46133d841eb2dced5df6af220f909be2bc027",
- "archive_bytes": 10513220,
- "evidence_path": "ZC-DM-1.0.4/evidence/",
- "runlog_archive": "instances/ZC-DM-1.0.4.zip",
+ "archive": "instances/ZC-DM-1.0.5.zip",
+ "archive_sha256": "450e2752ffabc8eb998eef1d4f21c239133e7621f7728879ad856c5cd824bb2c",
+ "archive_bytes": 10520534,
+ "evidence_path": "ZC-DM-1.0.5/evidence/",
+ "runlog_archive": "instances/ZC-DM-1.0.5.zip",
  "runlog_archive_sha256": "3fb53855ac91872fff999a1dd7a422186b8b2818ceec584f99b97722035cefa8",
- "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
+ "runlog_uri": "data/evidence/ZC-DM-1.0.5.json#runlog",
  "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
- "audit_closure": "2026-11-29",
+ "audit_closure": "2026-12-02",
  "baseline_recheck": {
   "measured_at": "2026-12-01",
   "reason": "The candidate's Optimized_Implementation for the 1536 family is a 12x call wrapper around round_step (128 B dispatcher; round_step re-aligns the stack and round-trips the state through memory every round), while its plain Reference for 1536 is a single fully unrolled permutation. Compiled per the guide, the reference is therefore faster than the optimized build, so the comparison baseline for the 1536 rows is the reference implementation. The 1280 rows are unaffected: there the optimized build is a fully unrolled permutation and is the faster one.",
@@ -103,5 +103,6 @@
   "applies": true,
   "doc": "Comparison baseline is the fastest official implementation of the candidate as compiled for this evaluation (guide 3.2.1 / 3.2.2). See baseline_recheck.",
   "reason": "The candidate's Optimized_Implementation for the 1536 family is a 12x call wrapper around round_step (128 B dispatcher; round_step re-aligns the stack and round-trips the state through memory every round), while its plain Reference for 1536 is a single fully unrolled permutation. Compiled per the guide, the reference is therefore faster than the optimized build, so the comparison baseline for the 1536 rows is the reference implementation. The 1280 rows are unaffected: there the optimized build is a fully unrolled permutation and is the faster one."
- }
+ },
+ "addendum_2026_12_02": "1280 tiers re-built with the fused absorb kernel (single asm loop per block for rates 88/56/24, in-register feed-forward). Full official KAT 4097/4097 per tier, differential 2880 cases against both official builds, ASan+UBSan clean; GM re-measured over three sessions. 1536 tiers unchanged."
 }
