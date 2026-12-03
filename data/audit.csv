@@ -1,106 +1,106 @@
 instance,algorithm,digest_bits,site_gm,solo_gm,delta,site_verdict,solo_verdict,form,zip
-Iphe-512,Iphe,512,1.9229,7.2466,5.3237,win,win,AVX2 C,instances/Iphe-1.0.4.zip
-Iphe-768,Iphe,768,1.9477,6.977,5.0293,win,win,AVX2 C,instances/Iphe-1.0.4.zip
-Iphe-1024,Iphe,1024,1.4604,5.9864,4.526,win,win,AVX2 C,instances/Iphe-1.0.4.zip
-MOZI-512-XOF-256,MOZI,256,4.1462,5.1534,1.0072,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-MOZI-512-XOF-1024,MOZI,1024,4.087,5.0714,0.9844,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-MOZI-512-XOF-2048,MOZI,2048,4.0677,5.0365,0.9688,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-MOZI-384-XOF-256,MOZI,256,4.2562,4.9669,0.7107,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-MOZI-384-XOF-2048,MOZI,2048,4.056,4.8543,0.7983,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-MOZI-384-XOF-1024,MOZI,1024,4.2578,4.8318,0.574,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
-AXIS-1024,AXIS,1024,4.2945,3.7733,-0.5212,win,win,AVX2 C,instances/AXIS-1.0.4.zip
-ZC-DM-1536-512,ZC-DM,512,3.0022,3.1062,0.104,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-ZC-DMC-1536-512,ZC-DMC,512,2.9129,2.9601,0.0472,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-ZC-DMC-1536-1024,ZC-DMC,1024,2.8393,2.9546,0.1153,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-ZC-DM-1536-768,ZC-DM,768,2.9203,2.8892,-0.0311,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-ZC-DMC-1536-768,ZC-DMC,768,2.8504,2.8615,0.0111,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-ZC-DM-1536-1024,ZC-DM,1024,2.8975,2.8476,-0.0499,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-AXIS-768,AXIS,768,1.9639,2.5906,0.6267,win,win,AVX2 C,instances/AXIS-1.0.4.zip
-ZC-EDMC-1536-512,ZC-EDMC,512,2.6255,2.5763,-0.0492,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-MoFang-256,MoFang,256,2.7986,2.5742,-0.2244,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-MoFang-512,MoFang,512,2.821,2.503,-0.318,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-ZC-EDMC-1536-1024,ZC-EDMC,1024,2.5721,2.4857,-0.0864,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-MoFang-256-XOF,MoFang,256,2.9363,2.4555,-0.4808,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-ZC-EDMC-1536-768,ZC-EDMC,768,2.5003,2.4441,-0.0562,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-MEGASCON-512-XOF-256,MEGASCON,256,2.9515,2.4329,-0.5186,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-MEGASCON-384-XOF-2048,MEGASCON,2048,2.5746,2.3786,-0.196,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-MEGASCON-512-XOF-1024,MEGASCON,1024,3.0561,2.364,-0.6921,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-MEGASCON-384-XOF-256,MEGASCON,256,3.1692,2.361,-0.8082,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-MEGASCON-512-XOF-2048,MEGASCON,2048,2.8832,2.3554,-0.5278,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-AXIS-512,AXIS,512,2.3959,2.3418,-0.0541,win,win,AVX2 C,instances/AXIS-1.0.4.zip
-MEGASCON-384-XOF-1024,MEGASCON,1024,2.9717,2.3404,-0.6313,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
-Garnet-768,Garnet,768,3.926,2.2391,-1.6869,win,win,AES-NI C,instances/Garnet-2.0.7.zip
-Garnet-512,Garnet,512,1.8431,1.9217,0.0786,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
-Garnet-512-Cap896,Garnet,512,1.8493,1.9078,0.0585,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
-MoFang-768,MoFang,768,1.9443,1.9065,-0.0378,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-Garnet-512-Cap640,Garnet,512,1.842,1.8886,0.0466,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
-Garnet-512-Cap768,Garnet,512,1.8009,1.8799,0.079,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
-Garnet-512-Cap512,Garnet,512,1.8243,1.8626,0.0383,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
-MoFang-1024,MoFang,1024,1.9664,1.8467,-0.1197,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-MoFang-768-XOF,MoFang,768,1.8296,1.7428,-0.0868,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
-CHAMP-1024,CHAMP,1024,1.7445,1.6933,-0.0512,win,win,标量 C,instances/CHAMP-1.0.4.zip
-Eijen-768,Eijen,768,1.4341,1.6729,0.2388,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-JuziHash-512,JuziHash,512,1.6111,1.6341,0.023,win,win,AVX2 C,instances/JuziHash-1.0.4.zip
-Eijen-384,Eijen,384,1.2945,1.5005,0.206,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-Thunder-XOF-512,Thunder,1024,1.8285,1.4823,-0.3462,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
-Eijen-256,Eijen,256,1.2489,1.459,0.2101,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-Thunder-XOF-384,Thunder,1152,1.6411,1.4456,-0.1955,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
-Eijen-1024,Eijen,1024,1.261,1.4393,0.1783,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-CHAMP-512,CHAMP,512,1.421,1.4211,0.0001,win,win,标量 C,instances/CHAMP-1.0.4.zip
-Eijen-512,Eijen,512,1.2213,1.4162,0.1949,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-Thunder-XOF-256,Thunder,1280,1.4494,1.392,-0.0574,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
-C-HASH-1024,C-HASH,1024,1.3922,1.3628,-0.0294,win,win,AVX2 C,instances/C-HASH-1.0.4.zip
-Neulaser-512,Neulaser,512,1.3216,1.3109,-0.0107,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
-JuziHash-1024,JuziHash,1024,1.2346,1.3017,0.0671,win,win,AVX2 C,instances/JuziHash-1.0.4.zip
-Wish1024,Wish,1024,1.1993,1.2624,0.0631,win,win,"<span class=""zh"">AVX2 打包 + AES-NI（官方配方自带 -maes）</span><span class=""en"">AVX2 packing + AES-NI (vendor recipe already uses -maes)</span>",instances/Wish-1.0.4.zip
-Wish512,Wish,512,1.2738,1.2494,-0.0244,win,win,AVX2 打包 + AES-NI（官方配方自带 -maes）,instances/Wish-1.0.4.zip
-Neulaser-1024,Neulaser,1024,1.2583,1.234,-0.0243,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
-ZC-DM-1280-512,ZC-DM,512,1.2216,1.2139,-0.0077,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-Garnet-1024,Garnet,1024,1.1838,1.2112,0.0274,win,win,"<span class=""zh"">标量 C（L1 表查表 subword）</span><span class=""en"">scalar C (L1 table-lookup subword)</span>",instances/Garnet-2.0.7.zip
-ZC-EDMC-1280-512,ZC-EDMC,512,1.1664,1.1979,0.0315,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-AFS-TrEDM-768,AFS-TrEDM,768,1.145,1.1974,0.0524,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
-QILIN-768,QILIN,768,1.27,1.1932,-0.0768,win,win,标量 C,instances/QILIN-1.0.5.zip
-QILIN-512,QILIN,512,1.2097,1.1927,-0.017,win,win,标量 C,instances/QILIN-1.0.5.zip
-LLH-1024,LLH,1024,1.2048,1.1905,-0.0143,win,win,AVX2 C,instances/LLH-1.0.4.zip
-QILIN-1024,QILIN,1024,1.2302,1.1872,-0.043,win,win,标量 C,instances/QILIN-1.0.5.zip
-AFS-TrEDM-512,AFS-TrEDM,512,1.0683,1.1859,0.1176,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
-TaiChi-512,TaiChi,512,1.1276,1.1766,0.049,win,win,标量 C,instances/TaiChi-1.0.4.zip
-C-HASH-512,C-HASH,512,1.2092,1.1682,-0.041,win,win,AVX2 C,instances/C-HASH-1.0.4.zip
-Pavelor-1024,Pavelor,1024,1.1002,1.1635,0.0633,win,win,标量 C,instances/Pavelor-1.0.4.zip
-Pavelor-512,Pavelor,512,1.0872,1.1593,0.0721,win,win,标量 C,instances/Pavelor-1.0.4.zip
 AFS-TrEDM-1024,AFS-TrEDM,1024,1.1707,1.155,-0.0157,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
-Vedak-512,Vedak,512,1.136,1.1318,-0.0042,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
-Neulaser-768,Neulaser,768,1.1045,1.1305,0.026,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
-Pavelor-768,Pavelor,768,1.0899,1.1214,0.0315,win,win,标量 C,instances/Pavelor-1.0.4.zip
-QSH-768,QSH,768,1.0968,1.1165,0.0197,win,win,AVX2 C,instances/QSH-1.0.4.zip
-MOZI-384,Mozi,384,1.0842,1.1157,0.0315,win,win,AVX2 汇编（256 位打包核 + 官方参考驱动）,instances/Mozi-1.0.4.zip
-ZC-EDMC-1280-1024,ZC-EDMC,768,1.1659,1.1113,-0.0546,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-QSH-512,QSH,512,1.0843,1.1104,0.0261,win,win,AVX2 C,instances/QSH-1.0.4.zip
-ZC-DM-1280-1024,ZC-DM,768,1.1223,1.1091,-0.0132,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-Vedak-1024,Vedak,1024,1.1203,1.1077,-0.0126,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
-QSH-1024,QSH,768,1.1075,1.1053,-0.0022,win,win,AVX2 C,instances/QSH-1.0.4.zip
-Laurus-XOF,Laurus,2048,1.1004,1.103,0.0026,win,win,标量 C + 长度 shim,instances/Laurus-1.0.4.zip
-XRH-2-1024,XRH-2,1024,1.058,1.0983,0.0403,win,win,AVX2 汇编,instances/XRH-2-1.0.4.zip
-MOZI-1024,Mozi,1024,1.0688,1.0972,0.0284,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
-ZC-EDMC-1280-768,ZC-EDMC,768,1.1063,1.0952,-0.0111,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
-MOZI-768,Mozi,768,1.0683,1.0931,0.0248,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
-ZC-DM-1280-768,ZC-DM,768,1.108,1.0895,-0.0185,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
-Vedak-768,Vedak,768,1.1253,1.0891,-0.0362,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
-TaiChi-1024,TaiChi,1024,1.0627,1.0722,0.0095,win,win,标量 C,instances/TaiChi-1.0.4.zip
-MOZI-512,Mozi,512,1.0617,1.0719,0.0102,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
-XRH-2-768,XRH-2,768,1.0442,1.0669,0.0227,tie,win,AVX2 汇编,instances/XRH-2-1.0.4.zip
-LLH-512,LLH,512,1.0568,1.0574,0.0006,win,win,AVX2 四行打包（24 行 / 6 个 ymm）,instances/LLH-1.0.4.zip
-ZC-DMC-1280-512,ZC-DMC,512,1.0656,1.057,-0.0086,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-Laurus-512,Laurus,512,1.0909,1.0547,-0.0362,win,win,标量 C,instances/Laurus-1.0.4.zip
-TaiChi-768,TaiChi,768,1.0969,1.0508,-0.0461,win,win,标量 C,instances/TaiChi-1.0.4.zip
+AFS-TrEDM-512,AFS-TrEDM,512,1.0683,1.1859,0.1176,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
+AFS-TrEDM-768,AFS-TrEDM,768,1.145,1.1974,0.0524,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
+AXIS-1024,AXIS,1024,4.2945,3.7733,-0.5212,win,win,AVX2 C,instances/AXIS-1.0.4.zip
+AXIS-512,AXIS,512,2.3959,2.3418,-0.0541,win,win,AVX2 C,instances/AXIS-1.0.4.zip
+AXIS-768,AXIS,768,1.9639,2.5906,0.6267,win,win,AVX2 C,instances/AXIS-1.0.4.zip
+C-HASH-1024,C-HASH,1024,1.3922,1.3628,-0.0294,win,win,AVX2 C,instances/C-HASH-1.0.4.zip
+C-HASH-512,C-HASH,512,1.2092,1.1682,-0.041,win,win,AVX2 C,instances/C-HASH-1.0.4.zip
+CHAMP-1024,CHAMP,1024,1.7445,1.6933,-0.0512,win,win,标量 C,instances/CHAMP-1.0.4.zip
+CHAMP-512,CHAMP,512,1.421,1.4211,0.0001,win,win,标量 C,instances/CHAMP-1.0.4.zip
 Dragon-512,Dragon,512,1.0343,1.0507,0.0164,tie,win,标量 C glue + 标量汇编 baseline 核,instances/Dragon-1.0.4.zip
-ZC-DMC-1280-1024,ZC-DMC,768,1.1269,1.0499,-0.077,win,tie,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-Laurus-768,Laurus,768,1.0674,1.0406,-0.0268,win,tie,标量 C,instances/Laurus-1.0.4.zip
-ZC-DMC-1280-768,ZC-DMC,768,1.0184,1.0374,0.019,tie,tie,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
-Dragon-XOF-384,Dragon,1152,1.3305,1.0142,-0.3163,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
-Laurus-1024,Laurus,1024,1.0237,1.0054,-0.0183,tie,tie,标量 C,instances/Laurus-1.0.4.zip
-Dragon-XOF-512,Dragon,1024,1.4471,0.9875,-0.4596,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
 Dragon-XOF-256,Dragon,1280,1.1955,0.9867,-0.2088,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
+Dragon-XOF-384,Dragon,1152,1.3305,1.0142,-0.3163,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
+Dragon-XOF-512,Dragon,1024,1.4471,0.9875,-0.4596,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
+Eijen-1024,Eijen,1024,1.261,1.4393,0.1783,win,win,AVX2 C,instances/Eijen-1.0.4.zip
+Eijen-256,Eijen,256,1.2489,1.459,0.2101,win,win,AVX2 C,instances/Eijen-1.0.4.zip
+Eijen-384,Eijen,384,1.2945,1.5005,0.206,win,win,AVX2 C,instances/Eijen-1.0.4.zip
+Eijen-512,Eijen,512,1.2213,1.4162,0.1949,win,win,AVX2 C,instances/Eijen-1.0.4.zip
+Eijen-768,Eijen,768,1.4341,1.6729,0.2388,win,win,AVX2 C,instances/Eijen-1.0.4.zip
 FEILIAN-1024,FEILIAN,1024,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
 FEILIAN-512,FEILIAN,512,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
 FEILIAN-768,FEILIAN,768,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
+Garnet-1024,Garnet,1024,1.1838,1.2112,0.0274,win,win,"<span class=""zh"">标量 C（L1 表查表 subword）</span><span class=""en"">scalar C (L1 table-lookup subword)</span>",instances/Garnet-2.0.7.zip
+Garnet-512,Garnet,512,1.8431,1.9217,0.0786,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
+Garnet-512-Cap512,Garnet,512,1.8243,1.8626,0.0383,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
+Garnet-512-Cap640,Garnet,512,1.842,1.8886,0.0466,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
+Garnet-512-Cap768,Garnet,512,1.8009,1.8799,0.079,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
+Garnet-512-Cap896,Garnet,512,1.8493,1.9078,0.0585,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
+Garnet-768,Garnet,768,3.926,2.2391,-1.6869,win,win,AES-NI C,instances/Garnet-2.0.7.zip
+Iphe-1024,Iphe,1024,1.4604,5.9864,4.526,win,win,AVX2 C,instances/Iphe-1.0.4.zip
+Iphe-512,Iphe,512,1.9229,7.2466,5.3237,win,win,AVX2 C,instances/Iphe-1.0.4.zip
+Iphe-768,Iphe,768,1.9477,6.977,5.0293,win,win,AVX2 C,instances/Iphe-1.0.4.zip
+JuziHash-1024,JuziHash,1024,1.2346,1.3017,0.0671,win,win,AVX2 C,instances/JuziHash-1.0.4.zip
+JuziHash-512,JuziHash,512,1.6111,1.6341,0.023,win,win,AVX2 C,instances/JuziHash-1.0.4.zip
+LLH-1024,LLH,1024,1.2048,1.1905,-0.0143,win,win,AVX2 C,instances/LLH-1.0.4.zip
+LLH-512,LLH,512,1.0568,1.0574,0.0006,win,win,AVX2 四行打包（24 行 / 6 个 ymm）,instances/LLH-1.0.4.zip
+Laurus-1024,Laurus,1024,1.0237,1.0054,-0.0183,tie,tie,标量 C,instances/Laurus-1.0.4.zip
+Laurus-512,Laurus,512,1.0909,1.0547,-0.0362,win,win,标量 C,instances/Laurus-1.0.4.zip
+Laurus-768,Laurus,768,1.0674,1.0406,-0.0268,win,tie,标量 C,instances/Laurus-1.0.4.zip
+Laurus-XOF,Laurus,2048,1.1004,1.103,0.0026,win,win,标量 C + 长度 shim,instances/Laurus-1.0.4.zip
+MEGASCON-384-XOF-1024,MEGASCON,1024,2.9717,2.3404,-0.6313,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MEGASCON-384-XOF-2048,MEGASCON,2048,2.5746,2.3786,-0.196,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MEGASCON-384-XOF-256,MEGASCON,256,3.1692,2.361,-0.8082,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MEGASCON-512-XOF-1024,MEGASCON,1024,3.0561,2.364,-0.6921,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MEGASCON-512-XOF-2048,MEGASCON,2048,2.8832,2.3554,-0.5278,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MEGASCON-512-XOF-256,MEGASCON,256,2.9515,2.4329,-0.5186,win,win,AVX2 15轮置换核 + 参考 sponge 语义,instances/MEGASCON-1.0.4.zip
+MOZI-1024,Mozi,1024,1.0688,1.0972,0.0284,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
+MOZI-384,Mozi,384,1.0842,1.1157,0.0315,win,win,AVX2 汇编（256 位打包核 + 官方参考驱动）,instances/Mozi-1.0.4.zip
+MOZI-384-XOF-1024,MOZI,1024,4.2578,4.8318,0.574,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-384-XOF-2048,MOZI,2048,4.056,4.8543,0.7983,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-384-XOF-256,MOZI,256,4.2562,4.9669,0.7107,win,win,AVX2 置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-512,Mozi,512,1.0617,1.0719,0.0102,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
+MOZI-512-XOF-1024,MOZI,1024,4.087,5.0714,0.9844,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-512-XOF-2048,MOZI,2048,4.0677,5.0365,0.9688,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-512-XOF-256,MOZI,256,4.1462,5.1534,1.0072,win,win,AVX2 20轮置换核 + 参考 sponge 语义,instances/Mozi-1.0.4.zip
+MOZI-768,Mozi,768,1.0683,1.0931,0.0248,win,win,SSE 位切片置换核（AVX2 VEX 编码，palignr 旋转）+ 官方外壳（单文件 C）,instances/Mozi-1.0.5.zip
+MoFang-1024,MoFang,1024,1.9664,1.8467,-0.1197,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+MoFang-256,MoFang,256,2.7986,2.5742,-0.2244,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+MoFang-256-XOF,MoFang,256,2.9363,2.4555,-0.4808,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+MoFang-512,MoFang,512,2.821,2.503,-0.318,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+MoFang-768,MoFang,768,1.9443,1.9065,-0.0378,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+MoFang-768-XOF,MoFang,768,1.8296,1.7428,-0.0868,win,win,标量 C glue + 手写 AVX2 汇编核（keys/state v3）,instances/MoFang-1.0.4.zip
+Neulaser-1024,Neulaser,1024,1.2583,1.234,-0.0243,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
+Neulaser-512,Neulaser,512,1.3216,1.3109,-0.0107,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
+Neulaser-768,Neulaser,768,1.1045,1.1305,0.026,win,win,标量 C 核 + volatile 写回（禁 SLP 合并），S 盒 __m256i 搬运包裹,instances/Neulaser-1.0.4.zip
+Pavelor-1024,Pavelor,1024,1.1002,1.1635,0.0633,win,win,标量 C,instances/Pavelor-1.0.4.zip
+Pavelor-512,Pavelor,512,1.0872,1.1593,0.0721,win,win,标量 C,instances/Pavelor-1.0.4.zip
+Pavelor-768,Pavelor,768,1.0899,1.1214,0.0315,win,win,标量 C,instances/Pavelor-1.0.4.zip
+QILIN-1024,QILIN,1024,1.2302,1.1872,-0.043,win,win,标量 C,instances/QILIN-1.0.5.zip
+QILIN-512,QILIN,512,1.2097,1.1927,-0.017,win,win,标量 C,instances/QILIN-1.0.5.zip
+QILIN-768,QILIN,768,1.27,1.1932,-0.0768,win,win,标量 C,instances/QILIN-1.0.5.zip
+QSH-1024,QSH,768,1.1075,1.1053,-0.0022,win,win,AVX2 C,instances/QSH-1.0.4.zip
+QSH-512,QSH,512,1.0843,1.1104,0.0261,win,win,AVX2 C,instances/QSH-1.0.4.zip
+QSH-768,QSH,768,1.0968,1.1165,0.0197,win,win,AVX2 C,instances/QSH-1.0.4.zip
+TaiChi-1024,TaiChi,1024,1.0627,1.0722,0.0095,win,win,标量 C,instances/TaiChi-1.0.4.zip
+TaiChi-512,TaiChi,512,1.1276,1.1766,0.049,win,win,标量 C,instances/TaiChi-1.0.4.zip
+TaiChi-768,TaiChi,768,1.0969,1.0508,-0.0461,win,win,标量 C,instances/TaiChi-1.0.4.zip
+Thunder-XOF-256,Thunder,1280,1.4494,1.392,-0.0574,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
+Thunder-XOF-384,Thunder,1152,1.6411,1.4456,-0.1955,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
+Thunder-XOF-512,Thunder,1024,1.8285,1.4823,-0.3462,win,win,快置换(tmacro 12轮) + 参考 sponge 语义,instances/Thunder-1.0.4.zip
+Vedak-1024,Vedak,1024,1.1203,1.1077,-0.0126,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
+Vedak-512,Vedak,512,1.136,1.1318,-0.0042,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
+Vedak-768,Vedak,768,1.1253,1.0891,-0.0362,win,win,AVX2 打包半字节,instances/Vedak-1.0.4.zip
+Wish1024,Wish,1024,1.1993,1.2624,0.0631,win,win,"<span class=""zh"">AVX2 打包 + AES-NI（官方配方自带 -maes）</span><span class=""en"">AVX2 packing + AES-NI (vendor recipe already uses -maes)</span>",instances/Wish-1.0.4.zip
+Wish512,Wish,512,1.2738,1.2494,-0.0244,win,win,AVX2 打包 + AES-NI（官方配方自带 -maes）,instances/Wish-1.0.4.zip
+XRH-2-1024,XRH-2,1024,1.058,1.0983,0.0403,win,win,AVX2 汇编,instances/XRH-2-1.0.4.zip
+XRH-2-768,XRH-2,768,1.0442,1.0669,0.0227,tie,win,AVX2 汇编,instances/XRH-2-1.0.4.zip
+ZC-DM-1280-1024,ZC-DM,768,1.1223,1.1091,-0.0132,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DM-1280-512,ZC-DM,512,1.2216,1.2139,-0.0077,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DM-1280-768,ZC-DM,768,1.108,1.0895,-0.0185,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DM-1536-1024,ZC-DM,1024,2.8975,2.8476,-0.0499,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DM-1536-512,ZC-DM,512,3.0022,3.1062,0.104,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DM-1536-768,ZC-DM,768,2.9203,2.8892,-0.0311,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DM-1.0.4.zip
+ZC-DMC-1280-1024,ZC-DMC,768,1.1269,1.0499,-0.077,win,tie,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-DMC-1280-512,ZC-DMC,512,1.0656,1.057,-0.0086,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-DMC-1280-768,ZC-DMC,768,1.0184,1.0374,0.019,tie,tie,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-DMC-1536-1024,ZC-DMC,1024,2.8393,2.9546,0.1153,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-DMC-1536-512,ZC-DMC,512,2.9129,2.9601,0.0472,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-DMC-1536-768,ZC-DMC,768,2.8504,2.8615,0.0111,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-DMC-1.0.4.zip
+ZC-EDMC-1280-1024,ZC-EDMC,768,1.1659,1.1113,-0.0546,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
+ZC-EDMC-1280-512,ZC-EDMC,512,1.1664,1.1979,0.0315,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
+ZC-EDMC-1280-768,ZC-EDMC,768,1.1063,1.0952,-0.0111,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
+ZC-EDMC-1536-1024,ZC-EDMC,1024,2.5721,2.4857,-0.0864,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
+ZC-EDMC-1536-512,ZC-EDMC,512,2.6255,2.5763,-0.0492,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
+ZC-EDMC-1536-768,ZC-EDMC,768,2.5003,2.4441,-0.0562,win,win,AVX2 汇编融合核（absorb+permute）+ C glue,instances/ZC-EDMC-1.0.4.zip
