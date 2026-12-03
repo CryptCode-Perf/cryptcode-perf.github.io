@@ -1,499 +1,516 @@
 {
- "generated": "2026-12-01",
- "note": "Current evidence-inclusive package versions only. Reproduction run logs are bundled in evidence/runlog/ inside each package; they are NOT original publication-time logs. Each package also bundles ASan/UBSan verification evidence in sanitizer/.",
- "packages": [
-  {
-   "package": "AFS-TrEDM-1.0.4",
-   "archive": "instances/AFS-TrEDM-1.0.4.zip",
-   "archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
-   "archive_bytes": 6171301,
-   "evidence_path": "AFS-TrEDM-1.0.4/evidence/",
-   "instances": [
-    "AFS-TrEDM-1024",
-    "AFS-TrEDM-512",
-    "AFS-TrEDM-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/AFS-TrEDM-1.0.4.zip",
-   "runlog_archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
-   "runlog_uri": "data/evidence/AFS-TrEDM-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "AXIS-1.0.4",
-   "archive": "instances/AXIS-1.0.4.zip",
-   "archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
-   "archive_bytes": 6007177,
-   "evidence_path": "AXIS-1.0.4/evidence/",
-   "instances": [
-    "AXIS-1024",
-    "AXIS-512",
-    "AXIS-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/AXIS-1.0.4.zip",
-   "runlog_archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
-   "runlog_uri": "data/evidence/AXIS-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "C-HASH-1.0.4",
-   "archive": "instances/C-HASH-1.0.4.zip",
-   "archive_sha256": "b46634ed32c36e37c182292874720c214339ed5d065ce05da9c6191a524de822",
-   "archive_bytes": 3916046,
-   "evidence_path": "C-HASH-1.0.4/evidence/",
-   "instances": [
-    "C-HASH-1024",
-    "C-HASH-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/C-HASH-1.0.4.zip",
-   "runlog_archive_sha256": "b46634ed32c36e37c182292874720c214339ed5d065ce05da9c6191a524de822",
-   "runlog_uri": "data/evidence/C-HASH-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "CHAMP-1.0.4",
-   "archive": "instances/CHAMP-1.0.4.zip",
-   "archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
-   "archive_bytes": 3782469,
-   "evidence_path": "CHAMP-1.0.4/evidence/",
-   "instances": [
-    "CHAMP-1024",
-    "CHAMP-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/CHAMP-1.0.4.zip",
-   "runlog_archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
-   "runlog_uri": "data/evidence/CHAMP-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Dragon-1.0.4",
-   "archive": "instances/Dragon-1.0.4.zip",
-   "archive_sha256": "230824dc17b73a2da1c1c4b4938be1852c81efacac7189d07451495543fd8268",
-   "archive_bytes": 9158082,
-   "evidence_path": "Dragon-1.0.4/evidence/",
-   "instances": [
-    "Dragon-512",
-    "Dragon-XOF-256",
-    "Dragon-XOF-384",
-    "Dragon-XOF-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Dragon-1.0.4.zip",
-   "runlog_archive_sha256": "230824dc17b73a2da1c1c4b4938be1852c81efacac7189d07451495543fd8268",
-   "runlog_uri": "data/evidence/Dragon-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Eijen-1.0.4",
-   "archive": "instances/Eijen-1.0.4.zip",
-   "archive_sha256": "abeb008a384bbad0a17e51e2a200d8f7d62ff4429b56019ab46ea7e2fab33a58",
-   "archive_bytes": 10077853,
-   "evidence_path": "Eijen-1.0.4/evidence/",
-   "instances": [
-    "Eijen-1024",
-    "Eijen-256",
-    "Eijen-384",
-    "Eijen-512",
-    "Eijen-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Eijen-1.0.4.zip",
-   "runlog_archive_sha256": "abeb008a384bbad0a17e51e2a200d8f7d62ff4429b56019ab46ea7e2fab33a58",
-   "runlog_uri": "data/evidence/Eijen-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Garnet-2.0.7",
-   "archive": "instances/Garnet-2.0.7.zip",
-   "archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
-   "archive_bytes": 11867280,
-   "evidence_path": "Garnet-2.0.7/evidence/",
-   "instances": [
-    "Garnet-1024",
-    "Garnet-512",
-    "Garnet-512-Cap512",
-    "Garnet-512-Cap640",
-    "Garnet-512-Cap768",
-    "Garnet-512-Cap896",
-    "Garnet-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Garnet-2.0.7.zip",
-   "runlog_archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
-   "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
-   "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Iphe-1.0.4",
-   "archive": "instances/Iphe-1.0.4.zip",
-   "archive_sha256": "20c994788030d801cb8d829d80120b312d702772951727cd1b5d6d540dcc0187",
-   "archive_bytes": 5811041,
-   "evidence_path": "Iphe-1.0.4/evidence/",
-   "instances": [
-    "Iphe-1024",
-    "Iphe-512",
-    "Iphe-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Iphe-1.0.4.zip",
-   "runlog_archive_sha256": "20c994788030d801cb8d829d80120b312d702772951727cd1b5d6d540dcc0187",
-   "runlog_uri": "data/evidence/Iphe-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "JuziHash-1.0.4",
-   "archive": "instances/JuziHash-1.0.4.zip",
-   "archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
-   "archive_bytes": 3825512,
-   "evidence_path": "JuziHash-1.0.4/evidence/",
-   "instances": [
-    "JuziHash-1024",
-    "JuziHash-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/JuziHash-1.0.4.zip",
-   "runlog_archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
-   "runlog_uri": "data/evidence/JuziHash-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "LLH-1.0.4",
-   "archive": "instances/LLH-1.0.4.zip",
-   "archive_sha256": "787a8df322529ed2ecb23deb9177cf419aff1d582bfa6fe234029916e47d9658",
-   "archive_bytes": 3609985,
-   "evidence_path": "LLH-1.0.4/evidence/",
-   "instances": [
-    "LLH-1024",
-    "LLH-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/LLH-1.0.4.zip",
-   "runlog_archive_sha256": "787a8df322529ed2ecb23deb9177cf419aff1d582bfa6fe234029916e47d9658",
-   "runlog_uri": "data/evidence/LLH-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Laurus-1.0.4",
-   "archive": "instances/Laurus-1.0.4.zip",
-   "archive_sha256": "67ed49e0a942216e27222699298fdc7bce0ec311c4c6ba70ffe934e3c37b690b",
-   "archive_bytes": 7811285,
-   "evidence_path": "Laurus-1.0.4/evidence/",
-   "instances": [
-    "Laurus-1024",
-    "Laurus-512",
-    "Laurus-768",
-    "Laurus-XOF"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Laurus-1.0.4.zip",
-   "runlog_archive_sha256": "67ed49e0a942216e27222699298fdc7bce0ec311c4c6ba70ffe934e3c37b690b",
-   "runlog_uri": "data/evidence/Laurus-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "MEGASCON-1.0.4",
-   "archive": "instances/MEGASCON-1.0.4.zip",
-   "archive_sha256": "df131572bd4459ea872adfbe6c40836284e2f02cfcd4109802e3cbdf5d032af4",
-   "archive_bytes": 11576658,
-   "evidence_path": "MEGASCON-1.0.4/evidence/",
-   "instances": [
-    "MEGASCON-384-XOF-1024",
-    "MEGASCON-384-XOF-2048",
-    "MEGASCON-384-XOF-256",
-    "MEGASCON-512-XOF-1024",
-    "MEGASCON-512-XOF-2048",
-    "MEGASCON-512-XOF-256"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/MEGASCON-1.0.4.zip",
-   "runlog_archive_sha256": "df131572bd4459ea872adfbe6c40836284e2f02cfcd4109802e3cbdf5d032af4",
-   "runlog_uri": "data/evidence/MEGASCON-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "MoFang-1.0.4",
-   "archive": "instances/MoFang-1.0.4.zip",
-   "archive_sha256": "0ae435fe08afb99b677f4166d81a964b805d334d967b08980d96ddb313be5d3c",
-   "archive_bytes": 9942731,
-   "evidence_path": "MoFang-1.0.4/evidence/",
-   "instances": [
-    "MoFang-1024",
-    "MoFang-256",
-    "MoFang-256-XOF",
-    "MoFang-512",
-    "MoFang-768",
-    "MoFang-768-XOF"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/MoFang-1.0.4.zip",
-   "runlog_archive_sha256": "0ae435fe08afb99b677f4166d81a964b805d334d967b08980d96ddb313be5d3c",
-   "runlog_uri": "data/evidence/MoFang-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Mozi-1.0.5",
-   "archive": "instances/Mozi-1.0.5.zip",
-   "archive_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
-   "archive_bytes": 18413319,
-   "evidence_path": "Mozi-1.0.5/evidence/",
-   "instances": [
-    "MOZI-1024",
-    "MOZI-384",
-    "MOZI-384-XOF-1024",
-    "MOZI-384-XOF-2048",
-    "MOZI-384-XOF-256",
-    "MOZI-512",
-    "MOZI-512-XOF-1024",
-    "MOZI-512-XOF-2048",
-    "MOZI-512-XOF-256",
-    "MOZI-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Mozi-1.0.5.zip",
-   "runlog_archive_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
-   "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
-   "runlog_note": "Audit closure: AB/BA interleaved same-process sweep (60 rounds x 3 reps) for MOZI-512/768/1024 with order-bias control bundled in runlogs; other tiers keep three independent timed rounds with per-round stdout and exit code. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)",
-   "note": "1.0.5: MOZI-512/768/1024 implementations replaced with the single-TU SSE bit-slice cores; remeasured under AB/BA interleaved protocol; order-bias control bundled in runlogs. Reproduction logs are NOT the original publication-time logs."
-  },
-  {
-   "package": "Neulaser-1.0.4",
-   "archive": "instances/Neulaser-1.0.4.zip",
-   "archive_sha256": "c409a2eda431a239f8dbdd2368acf7744fc8791c9f0c6c4fa8d6d8d5f0d7ddd1",
-   "archive_bytes": 5290491,
-   "evidence_path": "Neulaser-1.0.4/evidence/",
-   "instances": [
-    "Neulaser-1024",
-    "Neulaser-512",
-    "Neulaser-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Neulaser-1.0.4.zip",
-   "runlog_archive_sha256": "c409a2eda431a239f8dbdd2368acf7744fc8791c9f0c6c4fa8d6d8d5f0d7ddd1",
-   "runlog_uri": "data/evidence/Neulaser-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Pavelor-1.0.4",
-   "archive": "instances/Pavelor-1.0.4.zip",
-   "archive_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
-   "archive_bytes": 5265778,
-   "evidence_path": "Pavelor-1.0.4/evidence/",
-   "instances": [
-    "Pavelor-1024",
-    "Pavelor-512",
-    "Pavelor-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Pavelor-1.0.4.zip",
-   "runlog_archive_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
-   "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "QILIN-1.0.5",
-   "archive": "instances/QILIN-1.0.5.zip",
-   "archive_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
-   "archive_bytes": 5245997,
-   "evidence_path": "QILIN-1.0.5/evidence/",
-   "instances": [
-    "QILIN-1024",
-    "QILIN-512",
-    "QILIN-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/QILIN-1.0.5.zip",
-   "runlog_archive_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
-   "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "QSH-1.0.4",
-   "archive": "instances/QSH-1.0.4.zip",
-   "archive_sha256": "b3a66e62960835ae5c74d7cc1a3b6e5c26724cc96e2511e7cdec5568237b0f63",
-   "archive_bytes": 5299234,
-   "evidence_path": "QSH-1.0.4/evidence/",
-   "instances": [
-    "QSH-1024",
-    "QSH-512",
-    "QSH-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/QSH-1.0.4.zip",
-   "runlog_archive_sha256": "b3a66e62960835ae5c74d7cc1a3b6e5c26724cc96e2511e7cdec5568237b0f63",
-   "runlog_uri": "data/evidence/QSH-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "TaiChi-1.0.4",
-   "archive": "instances/TaiChi-1.0.4.zip",
-   "archive_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
-   "archive_bytes": 5229275,
-   "evidence_path": "TaiChi-1.0.4/evidence/",
-   "instances": [
-    "TaiChi-1024",
-    "TaiChi-512",
-    "TaiChi-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/TaiChi-1.0.4.zip",
-   "runlog_archive_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
-   "runlog_uri": "data/evidence/TaiChi-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Thunder-1.0.4",
-   "archive": "instances/Thunder-1.0.4.zip",
-   "archive_sha256": "70be568a99df6302620d1d039d4f59c3ca4a51c1c1fe7518c81de9baf97d7c4b",
-   "archive_bytes": 6032295,
-   "evidence_path": "Thunder-1.0.4/evidence/",
-   "instances": [
-    "Thunder-XOF-256",
-    "Thunder-XOF-384",
-    "Thunder-XOF-512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Thunder-1.0.4.zip",
-   "runlog_archive_sha256": "70be568a99df6302620d1d039d4f59c3ca4a51c1c1fe7518c81de9baf97d7c4b",
-   "runlog_uri": "data/evidence/Thunder-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Vedak-1.0.4",
-   "archive": "instances/Vedak-1.0.4.zip",
-   "archive_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
-   "archive_bytes": 5319710,
-   "evidence_path": "Vedak-1.0.4/evidence/",
-   "instances": [
-    "Vedak-1024",
-    "Vedak-512",
-    "Vedak-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Vedak-1.0.4.zip",
-   "runlog_archive_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
-   "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "Wish-1.0.4",
-   "archive": "instances/Wish-1.0.4.zip",
-   "archive_sha256": "c91b3f08149e7d7a8b09679b105a5e47cb5ab012d850e916dcbf988f64d10136",
-   "archive_bytes": 6912600,
-   "evidence_path": "Wish-1.0.4/evidence/",
-   "instances": [
-    "Wish1024",
-    "Wish512"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/Wish-1.0.4.zip",
-   "runlog_archive_sha256": "c91b3f08149e7d7a8b09679b105a5e47cb5ab012d850e916dcbf988f64d10136",
-   "runlog_uri": "data/evidence/Wish-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "XRH-2-1.0.4",
-   "archive": "instances/XRH-2-1.0.4.zip",
-   "archive_sha256": "ee220ad51144ef59d66e124010fab1e64892406b748feadd7a3e1e06d303d869",
-   "archive_bytes": 3790798,
-   "evidence_path": "XRH-2-1.0.4/evidence/",
-   "instances": [
-    "XRH-2-1024",
-    "XRH-2-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/XRH-2-1.0.4.zip",
-   "runlog_archive_sha256": "ee220ad51144ef59d66e124010fab1e64892406b748feadd7a3e1e06d303d869",
-   "runlog_uri": "data/evidence/XRH-2-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "ZC-DM-1.0.4",
-   "archive": "instances/ZC-DM-1.0.4.zip",
-   "archive_sha256": "5c24e2f774d44f222dd9300d68e6c4482505e16327a5d7ff7c2855fcd0381a45",
-   "archive_bytes": 10516755,
-   "evidence_path": "ZC-DM-1.0.4/evidence/",
-   "instances": [
-    "ZC-DM-1280-1024",
-    "ZC-DM-1280-512",
-    "ZC-DM-1280-768",
-    "ZC-DM-1536-1024",
-    "ZC-DM-1536-512",
-    "ZC-DM-1536-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/ZC-DM-1.0.4.zip",
-   "runlog_archive_sha256": "5c24e2f774d44f222dd9300d68e6c4482505e16327a5d7ff7c2855fcd0381a45",
-   "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "ZC-DMC-1.0.4",
-   "archive": "instances/ZC-DMC-1.0.4.zip",
-   "archive_sha256": "7e18b3560110433290dc3debaec96e04cc6e7019cfe14eac5d90c27b1afffe55",
-   "archive_bytes": 10543899,
-   "evidence_path": "ZC-DMC-1.0.4/evidence/",
-   "instances": [
-    "ZC-DMC-1280-1024",
-    "ZC-DMC-1280-512",
-    "ZC-DMC-1280-768",
-    "ZC-DMC-1536-1024",
-    "ZC-DMC-1536-512",
-    "ZC-DMC-1536-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/ZC-DMC-1.0.4.zip",
-   "runlog_archive_sha256": "7e18b3560110433290dc3debaec96e04cc6e7019cfe14eac5d90c27b1afffe55",
-   "runlog_uri": "data/evidence/ZC-DMC-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  },
-  {
-   "package": "ZC-EDMC-1.0.4",
-   "archive": "instances/ZC-EDMC-1.0.4.zip",
-   "archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
-   "archive_bytes": 10544425,
-   "evidence_path": "ZC-EDMC-1.0.4/evidence/",
-   "instances": [
-    "ZC-EDMC-1280-1024",
-    "ZC-EDMC-1280-512",
-    "ZC-EDMC-1280-768",
-    "ZC-EDMC-1536-1024",
-    "ZC-EDMC-1536-512",
-    "ZC-EDMC-1536-768"
-   ],
-   "run_log_gap": "See evidence/README.md.",
-   "runlog_archive": "instances/ZC-EDMC-1.0.4.zip",
-   "runlog_archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
-   "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
-   "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
-   "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
-  }
- ]
+  "generated": "2026-12-03",
+  "note": "Current evidence-inclusive package versions only. Reproduction run logs are bundled in evidence/runlog/ inside each package; they are NOT original publication-time logs. Each package also bundles ASan/UBSan verification evidence in sanitizer/.",
+  "packages": [
+    {
+      "package": "AFS-TrEDM-1.0.4",
+      "archive": "instances/AFS-TrEDM-1.0.4.zip",
+      "archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
+      "archive_bytes": 6171301,
+      "evidence_path": "AFS-TrEDM-1.0.4/evidence/",
+      "instances": [
+        "AFS-TrEDM-1024",
+        "AFS-TrEDM-512",
+        "AFS-TrEDM-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/AFS-TrEDM-1.0.4.zip",
+      "runlog_archive_sha256": "f49b431004a8c21276691cb16a8fe6c07a6b3a0fc73bdaf47290f728daa5c492",
+      "runlog_uri": "data/evidence/AFS-TrEDM-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "AXIS-1.0.4",
+      "archive": "instances/AXIS-1.0.4.zip",
+      "archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
+      "archive_bytes": 6007177,
+      "evidence_path": "AXIS-1.0.4/evidence/",
+      "instances": [
+        "AXIS-1024",
+        "AXIS-512",
+        "AXIS-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/AXIS-1.0.4.zip",
+      "runlog_archive_sha256": "0e5b409cb98056a7c6636a5e2081fc2e100ceecd1583a7c112b61537e2787540",
+      "runlog_uri": "data/evidence/AXIS-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "C-HASH-1.0.4",
+      "archive": "instances/C-HASH-1.0.4.zip",
+      "archive_sha256": "b46634ed32c36e37c182292874720c214339ed5d065ce05da9c6191a524de822",
+      "archive_bytes": 3916046,
+      "evidence_path": "C-HASH-1.0.4/evidence/",
+      "instances": [
+        "C-HASH-1024",
+        "C-HASH-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/C-HASH-1.0.4.zip",
+      "runlog_archive_sha256": "b46634ed32c36e37c182292874720c214339ed5d065ce05da9c6191a524de822",
+      "runlog_uri": "data/evidence/C-HASH-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "CHAMP-1.0.4",
+      "archive": "instances/CHAMP-1.0.4.zip",
+      "archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
+      "archive_bytes": 3782469,
+      "evidence_path": "CHAMP-1.0.4/evidence/",
+      "instances": [
+        "CHAMP-1024",
+        "CHAMP-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/CHAMP-1.0.4.zip",
+      "runlog_archive_sha256": "7bb79738fa94a315e9f43562c2eb70a99c7e29a25bae86ebaf68957d8ea5dd2f",
+      "runlog_uri": "data/evidence/CHAMP-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Dragon-1.0.4",
+      "archive": "instances/Dragon-1.0.4.zip",
+      "archive_sha256": "230824dc17b73a2da1c1c4b4938be1852c81efacac7189d07451495543fd8268",
+      "archive_bytes": 9158082,
+      "evidence_path": "Dragon-1.0.4/evidence/",
+      "instances": [
+        "Dragon-512",
+        "Dragon-XOF-256",
+        "Dragon-XOF-384",
+        "Dragon-XOF-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Dragon-1.0.4.zip",
+      "runlog_archive_sha256": "230824dc17b73a2da1c1c4b4938be1852c81efacac7189d07451495543fd8268",
+      "runlog_uri": "data/evidence/Dragon-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Eijen-1.0.4",
+      "archive": "instances/Eijen-1.0.4.zip",
+      "archive_sha256": "abeb008a384bbad0a17e51e2a200d8f7d62ff4429b56019ab46ea7e2fab33a58",
+      "archive_bytes": 10077853,
+      "evidence_path": "Eijen-1.0.4/evidence/",
+      "instances": [
+        "Eijen-1024",
+        "Eijen-256",
+        "Eijen-384",
+        "Eijen-512",
+        "Eijen-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Eijen-1.0.4.zip",
+      "runlog_archive_sha256": "abeb008a384bbad0a17e51e2a200d8f7d62ff4429b56019ab46ea7e2fab33a58",
+      "runlog_uri": "data/evidence/Eijen-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Garnet-2.0.7",
+      "archive": "instances/Garnet-2.0.7.zip",
+      "archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
+      "archive_bytes": 11867280,
+      "evidence_path": "Garnet-2.0.7/evidence/",
+      "instances": [
+        "Garnet-1024",
+        "Garnet-512",
+        "Garnet-512-Cap512",
+        "Garnet-512-Cap640",
+        "Garnet-512-Cap768",
+        "Garnet-512-Cap896",
+        "Garnet-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Garnet-2.0.7.zip",
+      "runlog_archive_sha256": "9e2e031cda2bcaccf4686734931587e8f4c744a0d8dc0ad9a9658eedc58fd62c",
+      "runlog_uri": "data/evidence/Garnet-2.0.7.json#runlog",
+      "runlog_note": "Garnet-768 static-bench identity fix: package ships the exact prebuilt static archives and bench executables recorded in the run log; run log records bench executable SHA-256 as well as archive SHA-256. Three fresh distinct invocations with exit_code=0; reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Iphe-1.0.4",
+      "archive": "instances/Iphe-1.0.4.zip",
+      "archive_sha256": "20c994788030d801cb8d829d80120b312d702772951727cd1b5d6d540dcc0187",
+      "archive_bytes": 5811041,
+      "evidence_path": "Iphe-1.0.4/evidence/",
+      "instances": [
+        "Iphe-1024",
+        "Iphe-512",
+        "Iphe-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Iphe-1.0.4.zip",
+      "runlog_archive_sha256": "20c994788030d801cb8d829d80120b312d702772951727cd1b5d6d540dcc0187",
+      "runlog_uri": "data/evidence/Iphe-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "JuziHash-1.0.4",
+      "archive": "instances/JuziHash-1.0.4.zip",
+      "archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
+      "archive_bytes": 3825512,
+      "evidence_path": "JuziHash-1.0.4/evidence/",
+      "instances": [
+        "JuziHash-1024",
+        "JuziHash-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/JuziHash-1.0.4.zip",
+      "runlog_archive_sha256": "6f5f822b307450905cf7a394dfb602534aa74a80c863e271a5ed05f0a348a458",
+      "runlog_uri": "data/evidence/JuziHash-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "LLH-1.0.4",
+      "archive": "instances/LLH-1.0.4.zip",
+      "archive_sha256": "787a8df322529ed2ecb23deb9177cf419aff1d582bfa6fe234029916e47d9658",
+      "archive_bytes": 3609985,
+      "evidence_path": "LLH-1.0.4/evidence/",
+      "instances": [
+        "LLH-1024",
+        "LLH-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/LLH-1.0.4.zip",
+      "runlog_archive_sha256": "787a8df322529ed2ecb23deb9177cf419aff1d582bfa6fe234029916e47d9658",
+      "runlog_uri": "data/evidence/LLH-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Laurus-1.0.4",
+      "archive": "instances/Laurus-1.0.4.zip",
+      "archive_sha256": "67ed49e0a942216e27222699298fdc7bce0ec311c4c6ba70ffe934e3c37b690b",
+      "archive_bytes": 7811285,
+      "evidence_path": "Laurus-1.0.4/evidence/",
+      "instances": [
+        "Laurus-1024",
+        "Laurus-512",
+        "Laurus-768",
+        "Laurus-XOF"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Laurus-1.0.4.zip",
+      "runlog_archive_sha256": "67ed49e0a942216e27222699298fdc7bce0ec311c4c6ba70ffe934e3c37b690b",
+      "runlog_uri": "data/evidence/Laurus-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "MEGASCON-1.0.4",
+      "archive": "instances/MEGASCON-1.0.4.zip",
+      "archive_sha256": "df131572bd4459ea872adfbe6c40836284e2f02cfcd4109802e3cbdf5d032af4",
+      "archive_bytes": 11576658,
+      "evidence_path": "MEGASCON-1.0.4/evidence/",
+      "instances": [
+        "MEGASCON-384-XOF-1024",
+        "MEGASCON-384-XOF-2048",
+        "MEGASCON-384-XOF-256",
+        "MEGASCON-512-XOF-1024",
+        "MEGASCON-512-XOF-2048",
+        "MEGASCON-512-XOF-256"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/MEGASCON-1.0.4.zip",
+      "runlog_archive_sha256": "df131572bd4459ea872adfbe6c40836284e2f02cfcd4109802e3cbdf5d032af4",
+      "runlog_uri": "data/evidence/MEGASCON-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "MoFang-1.0.4",
+      "archive": "instances/MoFang-1.0.4.zip",
+      "archive_sha256": "0ae435fe08afb99b677f4166d81a964b805d334d967b08980d96ddb313be5d3c",
+      "archive_bytes": 9942731,
+      "evidence_path": "MoFang-1.0.4/evidence/",
+      "instances": [
+        "MoFang-1024",
+        "MoFang-256",
+        "MoFang-256-XOF",
+        "MoFang-512",
+        "MoFang-768",
+        "MoFang-768-XOF"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/MoFang-1.0.4.zip",
+      "runlog_archive_sha256": "0ae435fe08afb99b677f4166d81a964b805d334d967b08980d96ddb313be5d3c",
+      "runlog_uri": "data/evidence/MoFang-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Mozi-1.0.5",
+      "archive": "instances/Mozi-1.0.5.zip",
+      "archive_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
+      "archive_bytes": 18413319,
+      "evidence_path": "Mozi-1.0.5/evidence/",
+      "instances": [
+        "MOZI-1024",
+        "MOZI-384",
+        "MOZI-384-XOF-1024",
+        "MOZI-384-XOF-2048",
+        "MOZI-384-XOF-256",
+        "MOZI-512",
+        "MOZI-512-XOF-1024",
+        "MOZI-512-XOF-2048",
+        "MOZI-512-XOF-256",
+        "MOZI-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Mozi-1.0.5.zip",
+      "runlog_archive_sha256": "497592f050e3423a43b2d9626efee7fa2c94ed1db4db68ca065db9e167ea8897",
+      "runlog_uri": "data/evidence/Mozi-1.0.5.json#runlog",
+      "runlog_note": "Audit closure: AB/BA interleaved same-process sweep (60 rounds x 3 reps) for MOZI-512/768/1024 with order-bias control bundled in runlogs; other tiers keep three independent timed rounds with per-round stdout and exit code. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)",
+      "note": "1.0.5: MOZI-512/768/1024 implementations replaced with the single-TU SSE bit-slice cores; remeasured under AB/BA interleaved protocol; order-bias control bundled in runlogs. Reproduction logs are NOT the original publication-time logs."
+    },
+    {
+      "package": "Neulaser-1.0.4",
+      "archive": "instances/Neulaser-1.0.4.zip",
+      "archive_sha256": "c409a2eda431a239f8dbdd2368acf7744fc8791c9f0c6c4fa8d6d8d5f0d7ddd1",
+      "archive_bytes": 5290491,
+      "evidence_path": "Neulaser-1.0.4/evidence/",
+      "instances": [
+        "Neulaser-1024",
+        "Neulaser-512",
+        "Neulaser-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Neulaser-1.0.4.zip",
+      "runlog_archive_sha256": "c409a2eda431a239f8dbdd2368acf7744fc8791c9f0c6c4fa8d6d8d5f0d7ddd1",
+      "runlog_uri": "data/evidence/Neulaser-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Pavelor-1.0.4",
+      "archive": "instances/Pavelor-1.0.4.zip",
+      "archive_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
+      "archive_bytes": 5265778,
+      "evidence_path": "Pavelor-1.0.4/evidence/",
+      "instances": [
+        "Pavelor-1024",
+        "Pavelor-512",
+        "Pavelor-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Pavelor-1.0.4.zip",
+      "runlog_archive_sha256": "72a159a7453cf26c08327ed8b842b9375ecbe49b556aa1499b8911696570c241",
+      "runlog_uri": "data/evidence/Pavelor-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "QILIN-1.0.5",
+      "archive": "instances/QILIN-1.0.5.zip",
+      "archive_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
+      "archive_bytes": 5245997,
+      "evidence_path": "QILIN-1.0.5/evidence/",
+      "instances": [
+        "QILIN-1024",
+        "QILIN-512",
+        "QILIN-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/QILIN-1.0.5.zip",
+      "runlog_archive_sha256": "1b11ec3b4efa9481f5f65b88c447e72ca8033a9ee901a9cf8db9c5bb572c3f0b",
+      "runlog_uri": "data/evidence/QILIN-1.0.5.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "QSH-1.0.4",
+      "archive": "instances/QSH-1.0.4.zip",
+      "archive_sha256": "b3a66e62960835ae5c74d7cc1a3b6e5c26724cc96e2511e7cdec5568237b0f63",
+      "archive_bytes": 5299234,
+      "evidence_path": "QSH-1.0.4/evidence/",
+      "instances": [
+        "QSH-1024",
+        "QSH-512",
+        "QSH-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/QSH-1.0.4.zip",
+      "runlog_archive_sha256": "b3a66e62960835ae5c74d7cc1a3b6e5c26724cc96e2511e7cdec5568237b0f63",
+      "runlog_uri": "data/evidence/QSH-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "TaiChi-1.0.4",
+      "archive": "instances/TaiChi-1.0.4.zip",
+      "archive_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
+      "archive_bytes": 5229275,
+      "evidence_path": "TaiChi-1.0.4/evidence/",
+      "instances": [
+        "TaiChi-1024",
+        "TaiChi-512",
+        "TaiChi-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/TaiChi-1.0.4.zip",
+      "runlog_archive_sha256": "8b47a97767445d2161fb5cf903a5c532a89b38ea018fb03ff9d7bde8bc5c635d",
+      "runlog_uri": "data/evidence/TaiChi-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Thunder-1.0.4",
+      "archive": "instances/Thunder-1.0.4.zip",
+      "archive_sha256": "70be568a99df6302620d1d039d4f59c3ca4a51c1c1fe7518c81de9baf97d7c4b",
+      "archive_bytes": 6032295,
+      "evidence_path": "Thunder-1.0.4/evidence/",
+      "instances": [
+        "Thunder-XOF-256",
+        "Thunder-XOF-384",
+        "Thunder-XOF-512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Thunder-1.0.4.zip",
+      "runlog_archive_sha256": "70be568a99df6302620d1d039d4f59c3ca4a51c1c1fe7518c81de9baf97d7c4b",
+      "runlog_uri": "data/evidence/Thunder-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Vedak-1.0.4",
+      "archive": "instances/Vedak-1.0.4.zip",
+      "archive_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
+      "archive_bytes": 5319710,
+      "evidence_path": "Vedak-1.0.4/evidence/",
+      "instances": [
+        "Vedak-1024",
+        "Vedak-512",
+        "Vedak-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Vedak-1.0.4.zip",
+      "runlog_archive_sha256": "801fea9fb33bf79e282077dc7e81af393375ca853e9ff4cfc106e894b8d7eec8",
+      "runlog_uri": "data/evidence/Vedak-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "Wish-1.0.4",
+      "archive": "instances/Wish-1.0.4.zip",
+      "archive_sha256": "c91b3f08149e7d7a8b09679b105a5e47cb5ab012d850e916dcbf988f64d10136",
+      "archive_bytes": 6912600,
+      "evidence_path": "Wish-1.0.4/evidence/",
+      "instances": [
+        "Wish1024",
+        "Wish512"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/Wish-1.0.4.zip",
+      "runlog_archive_sha256": "c91b3f08149e7d7a8b09679b105a5e47cb5ab012d850e916dcbf988f64d10136",
+      "runlog_uri": "data/evidence/Wish-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "XRH-2-1.0.4",
+      "archive": "instances/XRH-2-1.0.4.zip",
+      "archive_sha256": "ee220ad51144ef59d66e124010fab1e64892406b748feadd7a3e1e06d303d869",
+      "archive_bytes": 3790798,
+      "evidence_path": "XRH-2-1.0.4/evidence/",
+      "instances": [
+        "XRH-2-1024",
+        "XRH-2-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/XRH-2-1.0.4.zip",
+      "runlog_archive_sha256": "ee220ad51144ef59d66e124010fab1e64892406b748feadd7a3e1e06d303d869",
+      "runlog_uri": "data/evidence/XRH-2-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "ZC-DM-1.0.4",
+      "archive": "instances/ZC-DM-1.0.4.zip",
+      "archive_sha256": "5c24e2f774d44f222dd9300d68e6c4482505e16327a5d7ff7c2855fcd0381a45",
+      "archive_bytes": 10516755,
+      "evidence_path": "ZC-DM-1.0.4/evidence/",
+      "instances": [
+        "ZC-DM-1280-1024",
+        "ZC-DM-1280-512",
+        "ZC-DM-1280-768",
+        "ZC-DM-1536-1024",
+        "ZC-DM-1536-512",
+        "ZC-DM-1536-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-DM-1.0.4.zip",
+      "runlog_archive_sha256": "5c24e2f774d44f222dd9300d68e6c4482505e16327a5d7ff7c2855fcd0381a45",
+      "runlog_uri": "data/evidence/ZC-DM-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "ZC-DMC-1.0.4",
+      "archive": "instances/ZC-DMC-1.0.4.zip",
+      "archive_sha256": "7e18b3560110433290dc3debaec96e04cc6e7019cfe14eac5d90c27b1afffe55",
+      "archive_bytes": 10543899,
+      "evidence_path": "ZC-DMC-1.0.4/evidence/",
+      "instances": [
+        "ZC-DMC-1280-1024",
+        "ZC-DMC-1280-512",
+        "ZC-DMC-1280-768",
+        "ZC-DMC-1536-1024",
+        "ZC-DMC-1536-512",
+        "ZC-DMC-1536-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-DMC-1.0.4.zip",
+      "runlog_archive_sha256": "7e18b3560110433290dc3debaec96e04cc6e7019cfe14eac5d90c27b1afffe55",
+      "runlog_uri": "data/evidence/ZC-DMC-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "ZC-EDMC-1.0.4",
+      "archive": "instances/ZC-EDMC-1.0.4.zip",
+      "archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
+      "archive_bytes": 10544425,
+      "evidence_path": "ZC-EDMC-1.0.4/evidence/",
+      "instances": [
+        "ZC-EDMC-1280-1024",
+        "ZC-EDMC-1280-512",
+        "ZC-EDMC-1280-768",
+        "ZC-EDMC-1536-1024",
+        "ZC-EDMC-1536-512",
+        "ZC-EDMC-1536-768"
+      ],
+      "run_log_gap": "See evidence/README.md.",
+      "runlog_archive": "instances/ZC-EDMC-1.0.4.zip",
+      "runlog_archive_sha256": "bc9d7c8855b202b9c46c2b7fcd91e17eaf154fb0fcc9bd823b9371c3c7b31743",
+      "runlog_uri": "data/evidence/ZC-EDMC-1.0.4.json#runlog",
+      "runlog_note": "Audit closure: three independent timed rounds with per-round stdout and exit code; XOF baseline is the declared -O2 guide reference; QILIN samples use the w10 implementation; XOF ref samples and QILIN w10 samples are bundled. Reproduction logs are NOT the original publication-time logs.",
+      "audit_closure": "2026-11-30 (ASan/UBSan verification and sanitizer evidence bundled)"
+    },
+    {
+      "package": "FEILIAN",
+      "archive": "instances/FEILIAN-1.0.4.zip",
+      "archive_sha256": "aee5e775b7425fb7e81391fe51ad61b0d132f4617b7d0667383e67d383c493ad",
+      "archive_bytes": 5486634,
+      "evidence_path": "FEILIAN-1.0.4/evidence/",
+      "instances": [
+        "FEILIAN-1024",
+        "FEILIAN-512",
+        "FEILIAN-768"
+      ],
+      "runlog_archive": "instances/FEILIAN-1.0.4.zip",
+      "runlog_archive_sha256": "aee5e775b7425fb7e81391fe51ad61b0d132f4617b7d0667383e67d383c493ad",
+      "runlog_uri": "data/evidence/FEILIAN-1.0.4.json#runlog",
+      "runlog_note": "Declared 1x registration. Gates: KAT 4097/4097, three-way differential zero failures, ASan/UBSan zero errors; no timing measurement is claimed.",
+      "audit_closure": "2026-12-03"
+    }
+  ]
 }

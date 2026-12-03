@@ -101,3 +101,6 @@ Dragon-XOF-384,Dragon,1152,1.3305,1.0142,-0.3163,win,tie,标量快置换(ARISPRD
 Laurus-1024,Laurus,1024,1.0237,1.0054,-0.0183,tie,tie,标量 C,instances/Laurus-1.0.4.zip
 Dragon-XOF-512,Dragon,1024,1.4471,0.9875,-0.4596,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
 Dragon-XOF-256,Dragon,1280,1.1955,0.9867,-0.2088,win,tie,标量快置换(ARISPRD) + 参考 sponge 语义,instances/Dragon-1.0.4.zip
+FEILIAN-1024,FEILIAN,1024,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
+FEILIAN-512,FEILIAN,512,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
+FEILIAN-768,FEILIAN,768,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip

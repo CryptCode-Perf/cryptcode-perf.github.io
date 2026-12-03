@@ -319,6 +319,17 @@
       "note": "ASan detect_leaks=0; UBSan halt_on_error=1; KAT and three-way differential checks included in package build where applicable; Mozi uses C-only sanitizer harness; all fixed source files are in the package source tree.",
       "archive_log_path": "sanitizer/asan_ubsan.log",
       "archive_driver_path": "sanitizer/san_driver.c"
+    },
+    {
+      "stem": "FEILIAN-1.0.4",
+      "log": "runs/FEILIAN-1.0.4_san.log",
+      "log_sha256": "8fa78051323f3c2fd41fa875fbff556874b1a9af3210c48ba7bb50c596b43f32",
+      "asan_ubsan_error_count": 0,
+      "source_fixes": [],
+      "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
+      "note": "FEILIAN 1x registration: sanitizer log is bundled inside instances/FEILIAN-1.0.4.zip at sanitizer/asan_ubsan.log; three digest sizes passed 22 boundary lengths each.",
+      "archive_log_path": "sanitizer/asan_ubsan.log",
+      "archive_driver_path": "sanitizer/san_driver.c"
     }
   ]
 }
