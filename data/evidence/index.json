@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "note": "Current evidence-inclusive package versions only. Reproduction run logs are bundled in evidence/runlog/ inside each package; they are NOT original publication-time logs. Each package also bundles ASan/UBSan verification evidence in sanitizer/.",
   "packages": [
     {
@@ -497,20 +497,20 @@
     },
     {
       "package": "FEILIAN",
-      "archive": "instances/FEILIAN-1.0.4.zip",
-      "archive_sha256": "aee5e775b7425fb7e81391fe51ad61b0d132f4617b7d0667383e67d383c493ad",
-      "archive_bytes": 5486634,
-      "evidence_path": "FEILIAN-1.0.4/evidence/",
+      "archive": "instances/FEILIAN-1.1.0.zip",
+      "archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+      "archive_bytes": 5587026,
+      "evidence_path": "FEILIAN-1.1.0/evidence/",
       "instances": [
         "FEILIAN-1024",
         "FEILIAN-512",
         "FEILIAN-768"
       ],
-      "runlog_archive": "instances/FEILIAN-1.0.4.zip",
-      "runlog_archive_sha256": "aee5e775b7425fb7e81391fe51ad61b0d132f4617b7d0667383e67d383c493ad",
-      "runlog_uri": "data/evidence/FEILIAN-1.0.4.json#runlog",
-      "runlog_note": "Declared 1x registration. Gates: KAT 4097/4097, three-way differential zero failures, ASan/UBSan zero errors; no timing measurement is claimed.",
-      "audit_closure": "2026-12-03"
+      "runlog_archive": "instances/FEILIAN-1.1.0.zip",
+      "runlog_archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+      "runlog_uri": "data/evidence/FEILIAN-1.1.0.json#runlog",
+      "runlog_note": "Competition-era earliest package REF/OPT vs current optimized CryptCode build OUR; digcmp/KAT, A/A, three ABBA sessions and reverse controls bundled. Website speedup is OUR vs competition-era OPT.",
+      "audit_closure": "2026-12-04"
     }
   ]
 }

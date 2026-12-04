@@ -321,15 +321,16 @@
       "archive_driver_path": "sanitizer/san_driver.c"
     },
     {
-      "stem": "FEILIAN-1.0.4",
-      "log": "runs/FEILIAN-1.0.4_san.log",
+      "stem": "FEILIAN-1.1.0",
+      "log": "runs/FEILIAN-1.1.0_san.log",
       "log_sha256": "8fa78051323f3c2fd41fa875fbff556874b1a9af3210c48ba7bb50c596b43f32",
       "asan_ubsan_error_count": 0,
       "source_fixes": [],
       "verifier": "package build_and_verify.sh under ASan+UBSan gcc shim",
-      "note": "FEILIAN 1x registration: sanitizer log is bundled inside instances/FEILIAN-1.0.4.zip at sanitizer/asan_ubsan.log; three digest sizes passed 22 boundary lengths each.",
+      "note": "FEILIAN 1.1.0 competition-baseline registration: sanitizer log is bundled inside instances/FEILIAN-1.1.0.zip at sanitizer/asan_ubsan.log; three digest sizes passed 22 boundary lengths each.",
       "archive_log_path": "sanitizer/asan_ubsan.log",
-      "archive_driver_path": "sanitizer/san_driver.c"
+      "archive_driver_path": "sanitizer/san_driver.c",
+      "archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203"
     }
   ]
 }

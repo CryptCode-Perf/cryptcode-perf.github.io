@@ -1,0 +1,12 @@
+{
+  "package": "FEILIAN",
+  "archive": "instances/FEILIAN-1.1.0.zip",
+  "archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+  "archive_bytes": 5587026,
+  "evidence_path": "FEILIAN-1.1.0/evidence/",
+  "runlog_archive": "instances/FEILIAN-1.1.0.zip",
+  "runlog_archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+  "runlog_uri": "data/evidence/FEILIAN-1.1.0.json#runlog",
+  "runlog_note": "Audit closure for competition-baseline comparison. Baseline binaries, digcmp logs, KAT logs, A/A, three ABBA sessions and reverse controls are bundled in evidence/competition_baseline, results/gates and results/timing. Website speedup is OUR vs competition-era OPT.",
+  "audit_closure": "2026-12-04"
+}

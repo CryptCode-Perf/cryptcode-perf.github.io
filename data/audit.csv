@@ -1,5 +1,4 @@
 instance,algorithm,digest_bits,site_gm,solo_gm,delta,site_verdict,solo_verdict,form,zip
-AFS-TrEDM-1024,AFS-TrEDM,1024,1.1707,1.155,-0.0157,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
 AFS-TrEDM-512,AFS-TrEDM,512,1.0683,1.1859,0.1176,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
 AFS-TrEDM-768,AFS-TrEDM,768,1.145,1.1974,0.0524,win,win,AVX2 C,instances/AFS-TrEDM-1.0.4.zip
 AXIS-1024,AXIS,1024,4.2945,3.7733,-0.5212,win,win,AVX2 C,instances/AXIS-1.0.4.zip
@@ -18,9 +17,9 @@ Eijen-256,Eijen,256,1.2489,1.459,0.2101,win,win,AVX2 C,instances/Eijen-1.0.4.zip
 Eijen-384,Eijen,384,1.2945,1.5005,0.206,win,win,AVX2 C,instances/Eijen-1.0.4.zip
 Eijen-512,Eijen,512,1.2213,1.4162,0.1949,win,win,AVX2 C,instances/Eijen-1.0.4.zip
 Eijen-768,Eijen,768,1.4341,1.6729,0.2388,win,win,AVX2 C,instances/Eijen-1.0.4.zip
-FEILIAN-1024,FEILIAN,1024,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
-FEILIAN-512,FEILIAN,512,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
-FEILIAN-768,FEILIAN,768,1,1,0.0000,tie,tie,AVX2 C,instances/FEILIAN-1.0.4.zip
+FEILIAN-1024,FEILIAN,1024,1,1,1.1500,win,win,AVX2 C,instances/FEILIAN-1.1.0.zip
+FEILIAN-512,FEILIAN,512,1,1,1.1586,win,win,AVX2 C,instances/FEILIAN-1.1.0.zip
+FEILIAN-768,FEILIAN,768,1,1,1.1558,win,win,AVX2 C,instances/FEILIAN-1.1.0.zip
 Garnet-1024,Garnet,1024,1.1838,1.2112,0.0274,win,win,"<span class=""zh"">标量 C（L1 表查表 subword）</span><span class=""en"">scalar C (L1 table-lookup subword)</span>",instances/Garnet-2.0.7.zip
 Garnet-512,Garnet,512,1.8431,1.9217,0.0786,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip
 Garnet-512-Cap512,Garnet,512,1.8243,1.8626,0.0383,win,win,"<span class=""zh"">标量 C（subword 用 aesenc，官方 .S 同款）</span><span class=""en"">scalar C (subword via aesenc, same as vendor .S)</span>",instances/Garnet-2.0.7.zip

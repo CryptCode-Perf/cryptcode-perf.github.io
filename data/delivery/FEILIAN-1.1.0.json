@@ -1,0 +1,38 @@
+{
+  "algorithm": "FEILIAN",
+  "version": "1.1.0",
+  "archive": "instances/FEILIAN-1.1.0.zip",
+  "archive_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+  "instances": {
+    "FEILIAN-512": {
+      "ref": "1",
+      "opt": "1",
+      "our": "1.1586",
+      "gm": "1.1586",
+      "s4": "1.1586",
+      "sha": "35f8292bb2f10412"
+    },
+    "FEILIAN-768": {
+      "ref": "1",
+      "opt": "1",
+      "our": "1.1558",
+      "gm": "1.1558",
+      "s4": "1.1558",
+      "sha": "068afb3c0a4947b2"
+    },
+    "FEILIAN-1024": {
+      "ref": "1",
+      "opt": "1",
+      "our": "1.1500",
+      "gm": "1.1500",
+      "s4": "1.1500",
+      "sha": "21acbf191aa71920"
+    }
+  },
+  "method": "Competition-era earliest package REF/OPT vs current optimized CryptCode build OUR; 3-session ABBA speedab2 with A/A and reverse controls; digcmp ALL MATCH and KAT 4097/4097.",
+  "evidence_uri": "data/evidence/FEILIAN-1.1.0.json",
+  "runlog_uri": "data/evidence/FEILIAN-1.1.0.json#runlog",
+  "audit_closure": "2026-12-04",
+  "zip_sha256": "c0816d471f36288325c71fea5badf215110944647ee6d63368642575f0e53203",
+  "zip_mb": 5.33
+}
