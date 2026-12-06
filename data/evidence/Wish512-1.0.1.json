@@ -1,10 +1,10 @@
 {
   "algorithm": "Wish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "instance": "Wish512",
-  "archive": "instances/Wish512-1.0.0.zip",
-  "archive_sha256": "feb9a04ad264fa32b06d4876d9cabee9710610df1aba7cfbc4dc056b4cda2a98",
-  "source_sha256": "36b016b4a42cf88151d8cf6043ee0e3f0002f3adea1d093896f710b39c0cf191",
+  "archive": "instances/Wish512-1.0.1.zip",
+  "archive_sha256": "19796c25a1da7edc6a41ba1101f76ee2d610338b26d455ed3ad8f1bbc4d6799f",
+  "source_sha256": "4af165af121c561f4e7514233a5d8fbfe97466a0e19e4441defd5be21edf0ae7",
   "binary_sha256": "2982228c91e077a2ae90e9d0c004e2e207c298226c9f1af508c3650ef2151db6",
   "performance": {
     "unit": "ns/B",
@@ -26,7 +26,7 @@
       65536
     ],
     "origin": "v13 independent results before desktop search",
-    "raw_in_archive": "implementation/evidence/counter_key_selected_v1/independent_v1/",
+    "raw_in_archive": "results/independent/",
     "hardware_core_cycles": null,
     "CPB": null
   },
@@ -34,9 +34,10 @@
     "confirmed_gain_over_parent": false,
     "source_unchanged": true,
     "original_archive_sha256": "66eeb30edf81a3177279a0e202f3a6a2f4ae9ea76e7a6d2acc250d253608c13f",
-    "original_archive_included": true,
+    "original_archive_included": false,
     "near_optimality_claim_accepted": false,
-    "global_optimum": null
+    "global_optimum": null,
+    "public_record": "results/desktop_summary.json; historical archive retained privately"
   },
   "build_profile": {
     "flags": [
@@ -93,7 +94,7 @@
   },
   "rebuild": {
     "exit_code": 0,
-    "elapsed_seconds": 24.97410685,
+    "elapsed_seconds": 23.465174893,
     "verification": {
       "passed": true,
       "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
@@ -109,9 +110,40 @@
         "KAT_2_33_Wish512.txt": "8102f91d0b09b886375380e4e903a8feaff78b796987eeb6f5d350a5c9da6fa3",
         "KAT_Loop_Wish512.txt": "b1569492865f60bdb07bef685107c548d8149499c48a2bfa79f70a401b6cdfea"
       },
-      "KAT_executable_sha256": "342703d78781fd0c097602fc0ecacc5adff5d816563d3da865f14bf540c67d03",
+      "KAT_executable_sha256": "e60e8d561a373aba58e3f0674989acbd2382a9e5b32981ff9095a2b3643a04be",
       "release_O3_guard_cases": 8193
     }
   },
-  "qualification": "Opaque ASM not sanitizer-instrumented. Tests do not prove cryptographic security. Earlier and later performance sessions must not be multiplied."
+  "qualification": "Opaque ASM not sanitizer-instrumented. Tests do not prove cryptographic security. Earlier and later performance sessions must not be multiplied.",
+  "sanitization": {
+    "version": "1.0.1",
+    "scope": "public Wish512 archive",
+    "original_archive_sha256": "feb9a04ad264fa32b06d4876d9cabee9710610df1aba7cfbc4dc056b4cda2a98",
+    "source_changes": [
+      {
+        "file": "implementation/new_best/wish.c",
+        "original_sha256": "36b016b4a42cf88151d8cf6043ee0e3f0002f3adea1d093896f710b39c0cf191",
+        "public_sha256": "4af165af121c561f4e7514233a5d8fbfe97466a0e19e4441defd5be21edf0ae7",
+        "change": "assembly source-location comment paths replaced by wish.c; instructions unchanged"
+      },
+      {
+        "file": "implementation/previous_best/wish.c",
+        "original_sha256": "47f7e6e51e20cc43d1887a5aacc25390f41b9009b16674d4d60402b3cc54559c",
+        "public_sha256": "9fe2af58ca45aac44e13fe6beaa060f88aef8bdb2e3af6aff0b2bd339b232021",
+        "change": "assembly source-location comment paths replaced by wish.c; instructions unchanged"
+      }
+    ],
+    "excluded": [
+      "historical nested archives",
+      "machine-specific paths, journals and prompts",
+      "compiled probe and sanitizer artifacts"
+    ],
+    "instruction_changes": false,
+    "private_evidence_modified": false,
+    "raw_measurement_cells_modified": false
+  },
+  "previous_public_archive": {
+    "version": "1.0.0",
+    "status": "removed from current site tree; repository history and caches may retain copies"
+  }
 }

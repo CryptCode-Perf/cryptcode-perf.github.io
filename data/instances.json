@@ -2978,17 +2978,17 @@
       "our": "0.730",
       "s4": "1.307",
       "gm": "1.3346",
-      "sha": "36b016b4a42cf88151d8cf6043ee0e3f0002f3adea1d093896f710b39c0cf191",
-      "zip": "instances/Wish512-1.0.0.zip",
-      "mb": 11.13,
+      "sha": "4af165af121c561f4e7514233a5d8fbfe97466a0e19e4441defd5be21edf0ae7",
+      "zip": "instances/Wish512-1.0.1.zip",
+      "mb": 1.4,
       "alg": "Wish",
       "db": "512",
       "metric_basis": "ns/B (elapsed time; not core cycles or TSC)",
-      "provenance_uri": "data/delivery/Wish512-1.0.0.json",
-      "evidence_uri": "data/evidence/Wish512-1.0.0.json",
-      "audit_closure_uri": "data/evidence/Wish512-1.0.0.json",
-      "runlog_uri": "data/evidence/Wish512-1.0.0.json#rebuild",
-      "zip_sha256": "feb9a04ad264fa32b06d4876d9cabee9710610df1aba7cfbc4dc056b4cda2a98"
+      "provenance_uri": "data/delivery/Wish512-1.0.1.json",
+      "evidence_uri": "data/evidence/Wish512-1.0.1.json",
+      "audit_closure_uri": "data/evidence/Wish512-1.0.1.json",
+      "runlog_uri": "data/evidence/Wish512-1.0.1.json#rebuild",
+      "zip_sha256": "19796c25a1da7edc6a41ba1101f76ee2d610338b26d455ed3ad8f1bbc4d6799f"
     }
   ]
 }
