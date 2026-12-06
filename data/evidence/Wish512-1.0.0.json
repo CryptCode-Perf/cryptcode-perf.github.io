@@ -1,0 +1,117 @@
+{
+  "algorithm": "Wish",
+  "version": "1.0.0",
+  "instance": "Wish512",
+  "archive": "instances/Wish512-1.0.0.zip",
+  "archive_sha256": "feb9a04ad264fa32b06d4876d9cabee9710610df1aba7cfbc4dc056b4cda2a98",
+  "source_sha256": "36b016b4a42cf88151d8cf6043ee0e3f0002f3adea1d093896f710b39c0cf191",
+  "binary_sha256": "2982228c91e077a2ae90e9d0c004e2e207c298226c9f1af508c3650ef2151db6",
+  "performance": {
+    "unit": "ns/B",
+    "input_bytes": 1024,
+    "baseline_ns_per_byte": 0.9546832536707824,
+    "implementation_ns_per_byte": 0.7304603939402202,
+    "GM8": 1.3345694249549782,
+    "baseline": "audited repaired official OPT",
+    "rounds": 3,
+    "samples_per_length": 101,
+    "sizes": [
+      32,
+      128,
+      512,
+      1024,
+      4096,
+      8192,
+      16384,
+      65536
+    ],
+    "origin": "v13 independent results before desktop search",
+    "raw_in_archive": "implementation/evidence/counter_key_selected_v1/independent_v1/",
+    "hardware_core_cycles": null,
+    "CPB": null
+  },
+  "desktop_search": {
+    "confirmed_gain_over_parent": false,
+    "source_unchanged": true,
+    "original_archive_sha256": "66eeb30edf81a3177279a0e202f3a6a2f4ae9ea76e7a6d2acc250d253608c13f",
+    "original_archive_included": true,
+    "near_optimality_claim_accepted": false,
+    "global_optimum": null
+  },
+  "build_profile": {
+    "flags": [
+      "-O3",
+      "-march=x86-64",
+      "-mavx2",
+      "-mtune=native",
+      "-flto",
+      "-fomit-frame-pointer",
+      "-std=c99",
+      "-Wpedantic",
+      "-Wall",
+      "-Wextra",
+      "-maes"
+    ],
+    "GCC": "gcc (Debian 14.2.0-19) 14.2.0",
+    "expected_binaries": {
+      "new_best": "2982228c91e077a2ae90e9d0c004e2e207c298226c9f1af508c3650ef2151db6",
+      "original_best": "b790800f01e655fb65dcd1f9ed9bc79d9d7424f66ca2c19ee380619abbd074fd",
+      "repaired_OPT": "91721d1f800460cba802d4c2b08e700a5f7e4d24d8687f2cf1bcdcdd9427b925",
+      "previous_best": "40efc9b3bb38b173b16ad8b145cc64f534547c0efed55d143c1ce1ba5a47825f"
+    },
+    "official_KAT_sha256": {
+      "KAT_2_12_Wish512.txt": "5f9406c0f372376392e3a5031a88bfcce55d460bb9274025ff661188ad5c2da9",
+      "KAT_2_23_Wish512.txt": "1a880a7766a086c8302947c2caf0651934ba15b8f68a62fa81fffe39aab2ce8c",
+      "KAT_2_33_Wish512.txt": "8102f91d0b09b886375380e4e903a8feaff78b796987eeb6f5d350a5c9da6fa3",
+      "KAT_Loop_Wish512.txt": "b1569492865f60bdb07bef685107c548d8149499c48a2bfa79f70a401b6cdfea"
+    }
+  },
+  "previous_website_record": {
+    "instance": "Wish512",
+    "measurement_note": "remeasured 2026-11-29 with a dedicated rdtsc harness (3 rounds x 8 sizes); baseline is the declared OPT column (official optimized, or the -O2 reference for the dagger XOF rows); evidence: cap=Wish-1.0.0, harness=delivery_cap/LLH-1.0.0/test/speed.c (dig[512]), ref_sha256=718aebbcb89f0b3dea8c123502ab26f7d341f7652f0eb1d7da286624035ee81d, opt_sha256=5f759d0befd4ce76c1d15172b91fe82435ce20f58c8989e73d866e039d0a0652, our_sha256=bf345b3fd39e07f76bfa8855fcfa7453e1b2f09129c0395346d8174735042771",
+    "algorithm": "Wish",
+    "id": "hash-35",
+    "digest_bits": "512",
+    "form": "AVX2 打包 + AES-NI（官方配方自带 -maes）",
+    "ref": "2619.126",
+    "opt": "2.342",
+    "our": "1.722",
+    "s4": "1.36",
+    "gm": "1.2738",
+    "sha": "bf345b3fd39e07f76bfa8855fcfa7453e1b2f09129c0395346d8174735042771",
+    "zip": "instances/Wish-1.0.4.zip",
+    "mb": 6.91,
+    "alg": "Wish",
+    "db": "512",
+    "metric_basis": "cpB (unified rdtsc/TSC proxy; constant_tsc 2.4192 GHz; not hardware core cycles)",
+    "provenance_uri": "data/delivery/Wish-1.0.4.json",
+    "evidence_uri": "data/evidence/Wish-1.0.4.json",
+    "audit_closure_uri": "data/evidence/Wish-1.0.4.json",
+    "runlog_uri": "data/evidence/Wish-1.0.4.json#runlog",
+    "zip_sha256": "caa0cf4bcac0da731cfb309fa1c86ba27e90383c428d5845577d3efb8a009a30",
+    "sanitizer_uri": "data/evidence/sanitizer_index.json"
+  },
+  "rebuild": {
+    "exit_code": 0,
+    "elapsed_seconds": 24.97410685,
+    "verification": {
+      "passed": true,
+      "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+      "binary_sha256": {
+        "new_best": "2982228c91e077a2ae90e9d0c004e2e207c298226c9f1af508c3650ef2151db6",
+        "original_best": "b790800f01e655fb65dcd1f9ed9bc79d9d7424f66ca2c19ee380619abbd074fd",
+        "repaired_OPT": "91721d1f800460cba802d4c2b08e700a5f7e4d24d8687f2cf1bcdcdd9427b925",
+        "previous_best": "40efc9b3bb38b173b16ad8b145cc64f534547c0efed55d143c1ce1ba5a47825f"
+      },
+      "official_KAT_sha256": {
+        "KAT_2_12_Wish512.txt": "5f9406c0f372376392e3a5031a88bfcce55d460bb9274025ff661188ad5c2da9",
+        "KAT_2_23_Wish512.txt": "1a880a7766a086c8302947c2caf0651934ba15b8f68a62fa81fffe39aab2ce8c",
+        "KAT_2_33_Wish512.txt": "8102f91d0b09b886375380e4e903a8feaff78b796987eeb6f5d350a5c9da6fa3",
+        "KAT_Loop_Wish512.txt": "b1569492865f60bdb07bef685107c548d8149499c48a2bfa79f70a401b6cdfea"
+      },
+      "KAT_executable_sha256": "342703d78781fd0c097602fc0ecacc5adff5d816563d3da865f14bf540c67d03",
+      "release_O3_guard_cases": 8193
+    }
+  },
+  "qualification": "Opaque ASM not sanitizer-instrumented. Tests do not prove cryptographic security. Earlier and later performance sessions must not be multiplied."
+}
