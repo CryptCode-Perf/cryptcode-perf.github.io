@@ -1,0 +1,99 @@
+{
+  "rows": [
+    {
+      "instance": "WChain-V1-512",
+      "package": "WChain-V1-1.0.0",
+      "gm": "1.1157",
+      "r": "1.1157314693170604",
+      "sha": "9317c450db9cc8e0f8c489323c7ef71ae55fdd24ce86d71766c102696e3d79ae"
+    },
+    {
+      "instance": "Duet-512",
+      "package": "Duet-1.0.0",
+      "gm": "1.0623",
+      "r": "1.0622628628119686",
+      "sha": "85f0323d51a960c03835aa7beda2c9aa1515fb0898a301e2597aaf7d19494a33"
+    },
+    {
+      "instance": "XRH-1-1024",
+      "package": "XRH-1-1.0.0",
+      "gm": "1.1008",
+      "r": "1.10076789743089",
+      "sha": "c4441e917831f96b0d1a0c9c836f544b56ff8e5851899e5f516730543e848ad7"
+    },
+    {
+      "instance": "XRH-1-768",
+      "package": "XRH-1-1.0.0",
+      "gm": "1.0568",
+      "r": "1.0568342970585665",
+      "sha": "d1903c27de8fb1a8605070f15b7c2ef4bf92557ee543c7e692ec759d41514014"
+    },
+    {
+      "instance": "XRH-1-512",
+      "package": "XRH-1-512-1.0.0",
+      "gm": "1.0623",
+      "r": "1.0622655239397605",
+      "sha": "58071ef744375540e5cc48129d1eb2cd30b978bdcf65759d8a55fdb67318bda0"
+    },
+    {
+      "instance": "CHIME-512",
+      "package": "CHIME-1.0.0",
+      "gm": "1.1204",
+      "r": "1.1204188028830304",
+      "sha": "db05b02723bd8dedaced3447d67eae703e0ffe1b8f8ee8ee3ec8ca9ccd08f9b8"
+    },
+    {
+      "instance": "Litchi-512",
+      "package": "Litchi-1.0.0",
+      "gm": "1.1374",
+      "r": "1.1373833250271819",
+      "sha": "8429c335f90df20918f705d9f03061da25cf1b567bb12faca73c9ada02e80c7c"
+    }
+  ],
+  "packages": {
+    "WChain-V1-1.0.0": {
+      "zip": "packages/WChain-V1-1.0.0.zip",
+      "zip_sha256": "4adcf5b933ad4036c9282e43f3d44519160b0fbb1a911c8565e368e8cbe9591a",
+      "zip_mb": 1.62,
+      "files": 34,
+      "checksum_mismatches": []
+    },
+    "Duet-1.0.0": {
+      "zip": "packages/Duet-1.0.0.zip",
+      "zip_sha256": "a13c40f7b84b384182b00110c9717eede6938c92966a78ab98d6e187c593a6f9",
+      "zip_mb": 1.59,
+      "files": 27,
+      "checksum_mismatches": []
+    },
+    "XRH-1-1.0.0": {
+      "zip": "packages/XRH-1-1.0.0.zip",
+      "zip_sha256": "da1aaad6a124679225d8ec9d7dd95ab0ea43a9abb2c6db0909bcba253d17041d",
+      "zip_mb": 3.76,
+      "files": 61,
+      "checksum_mismatches": []
+    },
+    "XRH-1-512-1.0.0": {
+      "zip": "packages/XRH-1-512-1.0.0.zip",
+      "zip_sha256": "73cf0aa543a3474b3fbba877e4d48cad3f13ec14778ac609997e05628f1c23c4",
+      "zip_mb": 1.81,
+      "files": 47,
+      "checksum_mismatches": []
+    },
+    "CHIME-1.0.0": {
+      "zip": "packages/CHIME-1.0.0.zip",
+      "zip_sha256": "5356cf1cf5b39f45146ce8ce843bea6258b9904cd17d34cb062cafbf4d6b9842",
+      "zip_mb": 1.6,
+      "files": 26,
+      "checksum_mismatches": []
+    },
+    "Litchi-1.0.0": {
+      "zip": "packages/Litchi-1.0.0.zip",
+      "zip_sha256": "139ff06a42780136bd4aa4fe30db1ed20c36a53437aa1e7bb29bbb9a57d0c82f",
+      "zip_mb": 1.58,
+      "files": 33,
+      "checksum_mismatches": []
+    }
+  },
+  "clean_rebuild": "CLEAN_REBUILD_RESULT.json",
+  "gate_caveat": "v4 exclusive lease held by 8e5d1ccdafab468c9dd4ca3188996614 during 2026-12-25 clean-room rebuild; no concurrent native job overlapped"
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "cap.site_missing_family_progress_20261224_v1",
+  "created_utc": "2026-12-24T14:42:00Z",
+  "controller": "lead",
+  "method": "site flags + site 8-size TSC harness; all three-way KAT 4097/4097 and differential passed",
+  "packages": {
+    "WChain-V1-1.0.0": {
+      "files": 39,
+      "sha256sums_sha256": "8eaaae9a4384e05b3d73bc05f32b1dbf63cd1557bcd9b45a00195e31171bae74",
+      "instance": "WChain-V1-512",
+      "gm_official_over_ours": 1.1157314693170604
+    },
+    "XRH-1-1.0.0": {
+      "files": 84,
+      "sha256sums_sha256": "77bd2ecb349efd0c2a05f4e98ce3521256685707bb7b3e750e753a11789be30d",
+      "instances": {
+        "XRH-1-1024": 1.10076789743089,
+        "XRH-1-768": 1.0568342970585665
+      },
+      "note": "XRH-1-512 has no original reference/OPT source closure; only 768 and 1024 are qualified.",
+      "instance": "XRH-1-1024 / XRH-1-768",
+      "gm_official_over_ours": 1.10076789743089,
+      "site_publish": true
+    },
+    "Cuishen-1.0.0": {
+      "files": 45,
+      "sha256sums_sha256": "b7ea5bf0f415c34d99c09052bde041cf6f07734d0c12048900a1b3b0f3890e1a",
+      "instance": "Cuishen-512",
+      "gm_official_over_ours": 1.0306662793675745,
+      "note": "positive gain (1.030666) but below >1.05 site threshold; 32B ratio 0.9813",
+      "site_publish": false
+    },
+    "Duet-1.0.0": {
+      "files": 31,
+      "sha256sums_sha256": "fef4506272a2edd8b0a12a09cab35a2733af0dfbb959b9f213c1fa7c4ffb8f2f",
+      "instance": "Duet-512",
+      "gm_official_over_ours": 1.0622628628119686,
+      "basis": "DUET512_MICROPROBE_CONTINUE_V3_VERIFIED_WIN_20261123_V1"
+    },
+    "uHash-1.0.0": {
+      "files": 50,
+      "sha256sums_sha256": "90aaf521319c72beec81f52fb836ea36ac4490f7dc42b6d04bac053123866248",
+      "instance": "uHash-512 (candidate slow; reference/OPT portability adaptation PASS)",
+      "gm_official_over_ours": 1.0201904180483679,
+      "site_publish": false,
+      "note": "round11 hoisted 20 distinct AVX2 constants; KAT 4097/4097x3, differential 270, positive<1.05"
+    },
+    "Litchi-1.0.0": {
+      "files": 42,
+      "sha256sums_sha256": "458da45f11db24ac4a4f0854279c6b894e573ac1ad2ff54cb599c2e810d21f2b",
+      "instance": "Litchi-512 (candidate slower)",
+      "gm_official_over_ours": 1.1373833250271819,
+      "site_publish": true,
+      "note": "bswap load/store + split chi loops; independent seed 20261225 verified (269 cases, 0 failures)"
+    },
+    "CHIME-1.0.0": {
+      "files": 35,
+      "sha256sums_sha256": "d5a62a700c481648dc8e5418f5878def0be83a8b6af7fb237b60b1bb312ec01b",
+      "instance": "CHIME-512 (candidate slower)",
+      "gm_official_over_ours": 1.1204188028830304,
+      "site_publish": true,
+      "note": "unrolled copy4 + memcpy LE load/store + unrolled xor64x4; all 8 lengths >=1.0606 across both seeds",
+      "independent_seed_gm": 1.1256493568846777,
+      "status": "SITE_PUBLISH_READY"
+    },
+    "XRH-1-512-TEST_20261224_V1": {
+      "files": 55,
+      "sha256sums_sha256": "5b996d03db9e5ff4c2fb9e00a78af288f6d8accfb7834290d3dd4e689ea25a59",
+      "instance": "XRH-1-512",
+      "gm_official_over_ours": 1.0622655239397605,
+      "site_publish": true,
+      "status": "RELEASE_CANDIDATE",
+      "note": "C-backend prebuilt .so; KAT 4097/4097, differential 270+269; published binary sha in SOURCE_MANIFEST"
+    },
+    "MasterCube-1.0.0": {
+      "files": 47,
+      "sha256sums_sha256": "067cd29e628ef91b2b1365e039043bdca5ce80624c884429364911486762d6c5",
+      "instance": "MasterCube-512",
+      "gm_official_over_ours": 0.296389,
+      "site_publish": false,
+      "status": "NEGATIVE_RETAINED",
+      "additional_probe_gm": 0.9257382944839829
+    }
+  }
+}

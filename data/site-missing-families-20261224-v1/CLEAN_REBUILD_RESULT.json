@@ -1,0 +1,75 @@
+{
+  "WChain-V1-1.0.0": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 9.3,
+    "kat_ok": 3,
+    "diff_ok": 1,
+    "log_tail": [
+      "      8192          27678.0            3.379",
+      "     16384          52033.0            3.176",
+      "     65536         220865.0            3.370"
+    ]
+  },
+  "Duet-1.0.0": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 7.0,
+    "kat_ok": 3,
+    "diff_ok": 1,
+    "log_tail": [
+      "      8192         149446.0           18.243",
+      "     16384         297705.0           18.170",
+      "     65536        1192953.0           18.203"
+    ]
+  },
+  "XRH-1-1.0.0": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 10.0,
+    "kat_ok": 6,
+    "diff_ok": 0,
+    "log_tail": [
+      "KAT: checked=4097 match=4097 total_records=4097 pass=True",
+      "== [XRH-1-1024] 4/4 \u5b8c\u6210 ==",
+      "== \u9a8c\u8bc1\u5168\u90e8\u901a\u8fc7 =="
+    ],
+    "note": "22-length cmp cross-differential + 6x4097 KAT + == \u9a8c\u8bc1\u5168\u90e8\u901a\u8fc7 =="
+  },
+  "XRH-1-512-TEST_20261224_V1": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 14.5,
+    "kat_ok": 3,
+    "diff_ok": 2,
+    "log_tail": [
+      "      8192          92985.0           11.351",
+      "     16384         195997.0           11.963",
+      "     65536         741686.0           11.317"
+    ]
+  },
+  "CHIME-1.0.0": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 6.5,
+    "kat_ok": 3,
+    "diff_ok": 1,
+    "log_tail": [
+      "      8192          86119.0           10.513",
+      "     16384         172954.0           10.556",
+      "     65536         653467.0            9.971"
+    ]
+  },
+  "Litchi-1.0.0": {
+    "exit": 0,
+    "passed": true,
+    "seconds": 5.8,
+    "kat_ok": 3,
+    "diff_ok": 1,
+    "log_tail": [
+      "      8192          49368.0            6.026",
+      "     16384          91123.0            5.562",
+      "     65536         378347.0            5.773"
+    ]
+  }
+}
